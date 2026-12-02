@@ -1,0 +1,3 @@
+import {download} from '../src/acquire.ts';import {writeFile} from 'node:fs/promises';
+const log=[];for(const [id,n] of [['mobility-cuadro','6562009'],['mobility-ppt','6562008'],['mobility-pcap','6562007'],['mobility-anexos','6562010']]){const url=`https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=${n}&R01HNoPortal=true`;try{const r=await download(url);await writeFile(`evidence/raw/${id}.pdf`,r.body);log.push({id,url,status:r.status,bytes:r.body.length,at:new Date().toISOString()});}catch(e){log.push({id,url,error:String(e)});}}
+await writeFile('evidence/mobility-documents.json',JSON.stringify(log,null,2));console.log(log);

@@ -1,0 +1,1 @@
+import{readFile}from'node:fs/promises';const raw=await readFile(process.argv[2],'utf8');const pages=raw.split(/\n\nPÁGINA /);for(const n of process.argv.slice(3).map(Number))console.log('PÁGINA '+pages.find(p=>p.startsWith(n+'\n')));

@@ -1,0 +1,1 @@
+import{readFile}from'node:fs/promises';const a=JSON.parse(await readFile('evidence/recheck/monthly/agregadas-candidates-summary.json','utf8'));for(const [i,c]of a.entries())console.log(i,c.expediente,'|',c.budgetNet,'|',c.initialCN,'|',c.title.slice(0,155),'|',c.authority.slice(0,40));

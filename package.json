@@ -1,0 +1,25 @@
+{
+  "name": "licitaciones-verificadas",
+  "version": "1.0.0",
+  "description": "Observatorio local de licitaciones web, software e IA del 24/11/2026 con evidencias y cobertura parcial",
+  "engines": { "node": ">=24" },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node build/generate.js",
+    "test": "node --test --experimental-strip-types tests/rules.test.ts",
+    "start": "node scripts/server.mjs",
+    "test:browser": "node scripts/browser-test.mjs",
+    "check:sources": "node --experimental-strip-types src/acquire.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "fast-xml-parser": "^5.12.1",
+    "pdfjs-dist": "^6.5.438",
+    "typescript": "^7.0.2"
+  }
+}

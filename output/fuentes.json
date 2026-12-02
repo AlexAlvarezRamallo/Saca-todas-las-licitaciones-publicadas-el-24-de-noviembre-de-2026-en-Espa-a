@@ -1,0 +1,132 @@
+[
+  {
+    "id": "placsp",
+    "name": "PLACSP: perfiles alojados",
+    "territory": "Estatal y entidades alojadas",
+    "url": "https://contrataciondelestado.es/wps/portal/plataforma",
+    "status": "limitada",
+    "access": "Portada y datos abiertos consultados. Feed en dominio contrataciondelestado.es: timeout. Dominio alternativo oficial .gob.es: raíz recibida (183 entradas); página next: timeout. Los dos enlaces individuales revisados devolvieron Request Rejected pese a HTTP 200. Reintentos: next con 45 s e intento de ZIP mensual con 60 s agotados.",
+    "aggregation": "Perfiles alojados y agregados son conjuntos distintos según la página oficial de datos abiertos.",
+    "limitations": "Solo raíz del feed (cabecera 30/11/2026), sin completar paginación hasta el día objetivo. Dos descartes adicionales por fecha. Sin cobertura nacional acreditada."
+  },
+  {
+    "id": "agregadas",
+    "name": "PLACSP: plataformas agregadas",
+    "territory": "Interconexión autonómica",
+    "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
+    "status": "limitada",
+    "access": "Dominio original: timeout. Raíz en contrataciondelsectorpublico.gob.es recibida (161 entradas, cabecera 02/12/2026); siguiente página: timeout. Revisión ampliada: páginas incrementales 2–8 accesibles; se pasa al ZIP mensual completo, documentado como canal separado.",
+    "aggregation": "Raíz agregada recibida con identificador de agente Gobierno de Navarra. No se verificó lista completa de plataformas en páginas históricas; el conjunto excluye menores.",
+    "limitations": "Feed incremental sin agotar; ZIP mensual procesado íntegramente como fuente separada, sin equivaler a censo nacional."
+  },
+  {
+    "id": "euskadi",
+    "name": "Contratación Pública en Euskadi",
+    "territory": "País Vasco",
+    "url": "https://www.contratacion.euskadi.eus/",
+    "status": "limitada",
+    "access": "Búsquedas indexadas, perfiles, fichas PDF y pliegos descargados.",
+    "aggregation": "Hay canal agregado estatal; correspondencia de los anuncios revisados con PLACSP no contrastada.",
+    "limitations": "Revisión documental de candidatos completada; búsqueda territorial y paginación incompletas."
+  },
+  {
+    "id": "catalunya",
+    "name": "Plataforma de Serveis de Contractació Pública",
+    "territory": "Cataluña",
+    "url": "https://contractaciopublica.cat/",
+    "status": "limitada",
+    "access": "Índice web y Playwright con JavaScript; fases iniciales contrastadas en tres candidatos.",
+    "aggregation": "Interconexión prevista en marco general; transmisión efectiva del día no comprobada.",
+    "limitations": "No se completó el buscador territorial. Índice y navegador difieren una hora; zona oficial pendiente."
+  },
+  {
+    "id": "andalucia",
+    "name": "Junta de Andalucía: perfiles y licitaciones",
+    "territory": "Andalucía",
+    "url": "https://www.juntadeandalucia.es/temas/contratacion-publica/perfiles-licitaciones.html",
+    "status": "limitada",
+    "access": "Frontend público accesible. Buscador repetido incluyendo menores: RTVA localizado; perfil y anuncio confirman 25/11/2026. Consulta puntual, no cobertura territorial completa.",
+    "aggregation": "No verificada para el día solicitado.",
+    "limitations": "No se completó la búsqueda paginada ni se verificó la publicación de RTVA."
+  },
+  {
+    "id": "ugr",
+    "name": "Universidad de Granada: contratación electrónica",
+    "territory": "Universidad de Granada (no toda Andalucía)",
+    "url": "https://econtra.ugr.es/licitacion/",
+    "status": "limitada",
+    "access": "Dos fichas oficiales verificadas para descarte.",
+    "aggregation": "Ficha UGR/2026/0114 muestra enlace a PLACSP; no se verificó sincronización.",
+    "limitations": "Solo candidatos localizados; no inventario completo del día."
+  },
+  {
+    "id": "galicia",
+    "name": "Contratos Públicos de Galicia",
+    "territory": "Galicia",
+    "url": "https://contratosdegalicia.gal/",
+    "status": "limitada",
+    "access": "Portada y buscador identificados; consultas indexadas.",
+    "aggregation": "La portada oficial confirma interconexión con PLACSP.",
+    "limitations": "No se ejecutó el formulario paginado por fecha; cero candidatos indexados no equivale a cero licitaciones."
+  },
+  {
+    "id": "madrid",
+    "name": "Portal de Contratación Pública de Madrid",
+    "territory": "Comunidad de Madrid",
+    "url": "https://contratos-publicos.comunidad.madrid/",
+    "status": "limitada",
+    "access": "Portada y consulta indexada.",
+    "aggregation": "No comprobada para el día solicitado.",
+    "limitations": "El formulario requiere JavaScript; búsqueda del día incompleta."
+  },
+  {
+    "id": "navarra",
+    "name": "Portal de Contratación de Navarra",
+    "territory": "Navarra",
+    "url": "https://hacienda.navarra.es/sicpportal/",
+    "status": "limitada",
+    "access": "Acceso devolvió cero líneas legibles; búsqueda indexada sin candidato confirmado.",
+    "aggregation": "No comprobada.",
+    "limitations": "No se acreditó búsqueda ni paginación."
+  },
+  {
+    "id": "resto",
+    "name": "Resto de comunidades y ciudades autónomas",
+    "territory": "Aragón, Asturias, Illes Balears, Canarias, Cantabria, Castilla-La Mancha, Castilla y León, Comunitat Valenciana, Extremadura, La Rioja, Murcia, Ceuta y Melilla",
+    "url": "https://www.hacienda.gob.es/es-es/areas%20tematicas/contratacion/junta%20consultiva%20de%20contratacion%20administrativa/paginas/conveniosccaa.aspx",
+    "status": "no consultada",
+    "access": "Marco oficial y convenios identificados; no consulta independiente de cada portal.",
+    "aggregation": "Hacienda describe publicación directa o agregación; no prueba de entrega efectiva de cada plataforma para 24/11/2026.",
+    "limitations": "Pendiente identificar y revisar cada fuente autonómica y local relevante. No se presupone cobertura por obligación normativa."
+  },
+  {
+    "id": "placsp-agregadas-mensual",
+    "name": "PLACSP: ZIP mensual plataformas agregadas sin menores",
+    "territory": "Plataformas agregadas; alcance efectivo del archivo",
+    "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+    "status": "completa",
+    "access": "ZIP descargado, 52/52 ATOM procesados; 24.245 entradas/versiones. evidence/recheck/monthly/agregadas-coverage.json.",
+    "aggregation": "Se acredita contenido recibido en este archivo, no totalidad de obligaciones de remisión.",
+    "limitations": "Completa solo la lectura del archivo de noviembre, no el censo nacional ni el histórico de cada perfil."
+  },
+  {
+    "id": "cat-open-day",
+    "name": "Datos abiertos PSCP — consulta del día",
+    "territory": "Cataluña / conjunto y campo consultados",
+    "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json",
+    "status": "completa",
+    "access": "257/257 filas; paginación agotada. 20 filas candidatas, 19 expedientes.",
+    "aggregation": "Contrastado con XML agregado y documentos originales para los nuevos incluidos.",
+    "limitations": "Datos actualizables; fecha de anuncio puede ser rectificación. No es histórico íntegro de versiones."
+  },
+  {
+    "id": "eu-open-recent",
+    "name": "Euskadi: datos abiertos de contrataciones recientes",
+    "territory": "País Vasco / ventana reciente",
+    "url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
+    "status": "limitada",
+    "access": "524 registros leídos; 36 del 24/11. Mobility y Parlamento contrastados; nuevo caso de 190.000 € descartado.",
+    "aggregation": "Coincidencias cruzadas con ZIP agregado.",
+    "limitations": "Ventana reciente; no cubre todos los estados ni histórico completo."
+  }
+]

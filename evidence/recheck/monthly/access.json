@@ -1,0 +1,14 @@
+[
+  {
+    "id": "placsp",
+    "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
+    "at": "2026-12-02T10:12:34.600Z",
+    "error": "TimeoutError: The operation was aborted due to timeout"
+  },
+  {
+    "id": "agregadas",
+    "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+    "at": "2026-12-02T10:13:34.616Z",
+    "error": "TimeoutError: The operation was aborted due to timeout"
+  }
+]

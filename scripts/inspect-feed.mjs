@@ -1,0 +1,2 @@
+import{readFileSync}from'node:fs';import{XMLParser}from'fast-xml-parser';
+const parser=new XMLParser({ignoreAttributes:false,removeNSPrefix:true,parseTagValue:false});for(const n of ['placsp','agregadas']){const raw=readFileSync(`evidence/raw/alternate-${n}.atom`,'utf8');const feed=parser.parse(raw).feed;console.log(n,'links',feed.link,'updated',feed.updated,'entries',feed.entry.length,'last date',feed.entry.at(-1).updated,'first',JSON.stringify(feed.entry[0]).slice(0,12000));}

@@ -1,0 +1,719 @@
+[
+  {
+    "id": "Q01",
+    "source": "placsp",
+    "query": "site:contrataciondelestado.es \"24/11/2026\" software",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q02",
+    "source": "placsp",
+    "query": "\"24/11/2026\" licitación desarrollo software web inteligencia artificial",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "ugr-114"
+    ],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q03",
+    "source": "placsp",
+    "query": "\"24 de noviembre de 2026\" licitación software",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q04",
+    "source": "catalunya",
+    "query": "site:contractaciopublica.cat \"24/11/2026\" (\"desenvolupament\" OR \"web\")",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "blanes",
+      "csuc-e2688",
+      "vall-hebron"
+    ],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q05",
+    "source": "euskadi",
+    "query": "site:contratacion.euskadi.eus \"24/11/2026\" software",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "ejie-154"
+    ],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q06",
+    "source": "galicia",
+    "query": "site:contratosdegalicia.gal \"24-11-2026\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q07",
+    "source": "placsp",
+    "query": "site:contrataciondelestado.es \"24/11/2026\" \"722\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q08",
+    "source": "galicia",
+    "query": "site:contratosdegalicia.gal \"24/11/2026\" software",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q09",
+    "source": "andalucia",
+    "query": "site:juntadeandalucia.es \"24/11/2026\" \"software\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q10",
+    "source": "euskadi",
+    "query": "site:contratacion.euskadi.eus \"24/11/2026\" \"desarrollo\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q11",
+    "source": "placsp",
+    "query": "\"24/11/2026\" \"desarrollo\" \"licitación\" \"60.000\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q12",
+    "source": "placsp",
+    "query": "\"24/11/2026\" \"web\" \"licitación\" \"presupuesto\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "pv-962"
+    ],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q13",
+    "source": "placsp",
+    "query": "\"24/11/2026\" \"inteligencia artificial\" \"licitación\" España",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "ugr-114"
+    ],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q14",
+    "source": "galicia",
+    "query": "site:contratosdegalicia.gal \"24/11/2026\" \"desenvolvemento\"",
+    "pass": 1,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q15",
+    "source": "placsp",
+    "query": "\"24/11/2026\" \"desarrollo web\" licitación",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "gesplan-lead"
+    ],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q16",
+    "source": "galicia",
+    "query": "site:contratosdegalicia.gal \"24/11/2026\" (\"software\" OR \"web\" OR \"intelixencia\")",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q17",
+    "source": "madrid",
+    "query": "site:contratos-publicos.comunidad.madrid \"24/11/2026\" (\"desarrollo\" OR \"software\")",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q18",
+    "source": "navarra",
+    "query": "site:contrataciones.navarra.es \"24/11/2026\" (\"web\" OR \"software\" OR \"inteligencia\")",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q19",
+    "source": "andalucia",
+    "query": "site:juntadeandalucia.es \"24/11/2026\" (\"desarrollo de software\" OR \"desarrollo web\" OR \"inteligencia artificial\") licitación",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "rtva-404035"
+    ],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q20",
+    "source": "catalunya",
+    "query": "site:contractaciopublica.cat \"24/11/2026\" \"desenvolupament\" \"Pressupost base\"",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q21",
+    "source": "catalunya",
+    "query": "site:contractaciopublica.cat \"24/11/2026\" \"desenvolupament\" \"licitació\" \"sense IVA\"",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q22",
+    "source": "euskadi",
+    "query": "site:contratacion.euskadi.eus \"24/11/2026\" (\"programación\" OR \"adimen\" OR \"web\")",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q23",
+    "source": "galicia",
+    "query": "site:contratosdegalicia.gal \"24-11-2026\" (\"web\" OR \"software\")",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q24",
+    "source": "placsp",
+    "query": "\"24/11/2026\" \"aplicación\" \"licitación\" \"presupuesto\" España",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "burgos-lead",
+      "calvia-lead"
+    ],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q25",
+    "source": "catalunya",
+    "query": "site:contractaciopublica.cat \"24/11/2026\" \"intel·ligència artificial\" \"licitació\"",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q26",
+    "source": "placsp",
+    "query": "site:contrataciondelestado.es \"24-11-2026\" \"web\"",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q27",
+    "source": "placsp",
+    "query": "\"24/11/2026\" licitación (\"72262000\" OR \"72230000\" OR \"72413000\")",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "ugr-106",
+      "mobility-2026-02"
+    ],
+    "errors": [],
+    "channel": "descubrimiento web general"
+  },
+  {
+    "id": "Q28",
+    "source": "euskadi",
+    "query": "site:contratacion.euskadi.eus \"Mobility Lab\" \"24/11/2026\"",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "mobility-2026-02"
+    ],
+    "errors": [],
+    "channel": "buscador web sobre dominio oficial"
+  },
+  {
+    "id": "Q29",
+    "source": "placsp",
+    "query": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [
+      "Timeout tras 15 segundos; no se recibió página."
+    ],
+    "channel": "feed oficial"
+  },
+  {
+    "id": "Q30",
+    "source": "agregadas",
+    "query": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [
+      "Timeout tras 15 segundos; no se recibió página."
+    ],
+    "channel": "feed oficial"
+  },
+  {
+    "id": "Q31",
+    "source": "placsp",
+    "query": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "selae-336",
+      "selae-301"
+    ],
+    "errors": [
+      "Raíz recibida: 183 entradas; next agotó 15 s. Cabecera actualizada 30/11/2026. No se alcanzó la ventana del 24/11."
+    ],
+    "channel": "feed oficial"
+  },
+  {
+    "id": "Q32",
+    "source": "agregadas",
+    "query": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [],
+    "errors": [
+      "Raíz recibida: 161 entradas; next agotó 15 s. No se alcanzó la ventana del 24/11."
+    ],
+    "channel": "feed oficial"
+  },
+  {
+    "id": "recheck-rtva",
+    "source": "andalucia",
+    "query": "numeroExpediente 404035; todos los procedimientos, incluidos menores",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": true,
+    "candidateIds": [
+      "rtva-404035"
+    ],
+    "errors": [],
+    "channel": "Buscador oficial: 1 resultado; perfil de expediente contrastado. Completa solo esta consulta puntual."
+  },
+  {
+    "id": "recheck-archive",
+    "source": "placsp-agregadas-mensual",
+    "query": "Todos los 52 ATOM del ZIP; publicación 24/11 y CPV 48/72 o software/programari/programación/desarrollo/desenvolup/web/portal/aplicación/IA/digital/informática.",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "paginationComplete": true,
+    "candidateIds": [
+      "recheck-ag-1",
+      "recheck-ag-2",
+      "recheck-ag-3",
+      "recheck-ag-4",
+      "recheck-ag-5",
+      "recheck-ag-6",
+      "recheck-ag-7",
+      "recheck-ag-8",
+      "recheck-ag-9",
+      "recheck-ag-10",
+      "recheck-ag-11",
+      "vall-hebron",
+      "recheck-ag-12",
+      "recheck-ag-13",
+      "recheck-ag-14",
+      "recheck-ag-15",
+      "recheck-ag-16",
+      "recheck-ag-17",
+      "recheck-ag-18",
+      "recheck-ag-19",
+      "recheck-ag-20",
+      "recheck-ag-21",
+      "recheck-ag-22",
+      "recheck-ag-23",
+      "recheck-ag-24",
+      "recheck-ag-25",
+      "recheck-ag-26",
+      "ejie-154",
+      "pv-962",
+      "recheck-ag-27",
+      "recheck-ag-28",
+      "recheck-ag-29",
+      "recheck-ag-30",
+      "recheck-ag-31",
+      "recheck-ag-32",
+      "recheck-ag-33",
+      "recheck-ag-34",
+      "recheck-ag-35",
+      "recheck-ag-36",
+      "recheck-ag-37",
+      "recheck-ag-38",
+      "recheck-ag-39",
+      "recheck-ag-40",
+      "recheck-ag-41",
+      "recheck-ag-42",
+      "recheck-ag-43",
+      "recheck-ag-44",
+      "recheck-ag-45",
+      "recheck-ag-46",
+      "recheck-ag-47",
+      "recheck-ag-48",
+      "mobility-2026-02",
+      "recheck-ag-49",
+      "recheck-ag-50",
+      "recheck-ag-51",
+      "recheck-ag-52",
+      "recheck-ag-53",
+      "recheck-ag-54",
+      "recheck-ag-55",
+      "recheck-ag-56",
+      "recheck-ag-57",
+      "recheck-ag-58",
+      "recheck-ag-59",
+      "recheck-ag-60",
+      "recheck-ag-61",
+      "recheck-ag-62",
+      "recheck-ag-63",
+      "recheck-ag-64",
+      "recheck-ag-65",
+      "recheck-ag-66",
+      "recheck-ag-67",
+      "recheck-ag-68",
+      "recheck-ag-69",
+      "recheck-ag-70",
+      "recheck-ag-71",
+      "recheck-ag-72",
+      "recheck-ag-73",
+      "recheck-ag-74",
+      "recheck-ag-75",
+      "recheck-ag-76",
+      "recheck-ag-77",
+      "recheck-ag-78",
+      "recheck-ag-79",
+      "recheck-ag-80",
+      "recheck-ag-81",
+      "recheck-ag-82",
+      "recheck-ag-83",
+      "recheck-ag-84",
+      "recheck-ag-85",
+      "recheck-ag-86",
+      "recheck-ag-87",
+      "recheck-ag-88",
+      "recheck-ag-89",
+      "recheck-ag-90",
+      "recheck-ag-91",
+      "recheck-ag-92",
+      "recheck-ag-93",
+      "recheck-ag-94",
+      "recheck-ag-95",
+      "recheck-ag-96",
+      "recheck-ag-97",
+      "recheck-ag-98"
+    ],
+    "errors": [],
+    "channel": "ZIP oficial; 24.245 entradas/versiones procesadas"
+  },
+  {
+    "id": "recheck-cat",
+    "source": "cat-open-day",
+    "query": "data_publicacio_anunci >= 2026-11-24T00:00:00 AND < 2026-11-25T00:00:00; sin restricción CPV inicial; cribado posterior amplio.",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": true,
+    "candidateIds": [
+      "recheck-ag-43",
+      "recheck-ag-60",
+      "recheck-ag-64",
+      "recheck-ag-44",
+      "recheck-ag-38",
+      "recheck-ag-46",
+      "recheck-cat-99",
+      "recheck-ag-63",
+      "recheck-ag-97",
+      "recheck-cat-100",
+      "recheck-ag-45",
+      "recheck-cat-101",
+      "recheck-ag-42",
+      "recheck-ag-39",
+      "recheck-cat-102",
+      "recheck-cat-103",
+      "recheck-cat-104",
+      "recheck-cat-105",
+      "recheck-ag-96"
+    ],
+    "errors": [],
+    "channel": "Socrata oficial: count 257, limit 500, offset 0, recibidas 257"
+  },
+  {
+    "id": "recheck-eu",
+    "source": "eu-open-recent",
+    "query": "JSON completo reciente; fecha 24/11 y objetos web/software/IA.",
+    "pass": 2,
+    "date": "2026-12-02",
+    "pages": [
+      1
+    ],
+    "paginationComplete": false,
+    "candidateIds": [
+      "mobility-2026-02",
+      "pv-962",
+      "recheck-ag-92"
+    ],
+    "errors": [
+      "Fuente limitada a ventana reciente"
+    ],
+    "channel": "JSON oficial 524 registros / 36 del día"
+  }
+]

@@ -1,0 +1,1 @@
+import{readFile,writeFile}from'node:fs/promises';const p='scripts/browser-test.mjs';let s=await readFile(p,'utf8');s=s.replace(".fill('');await page.getByLabel('Estado de revisión').selectOption('todos');", ".fill('');await expect(page.locator('.card')).toHaveCount(data.counts.incluido);await page.getByLabel('Estado de revisión').selectOption('todos');");await writeFile(p,s);

@@ -1,0 +1,272 @@
+{
+  "at": "2026-12-02T10:10:51.681Z",
+  "archive": "agregadas.zip",
+  "members": 52,
+  "uncompressedBytes": 275231225,
+  "entries": 24245,
+  "candidateVersions": 114,
+  "uniqueCandidates": 102,
+  "allMembersProcessed": true,
+  "log": [
+    {
+      "member": "PlataformasAgregadasSinMenores.atom",
+      "entries": 396,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261103_030105.atom",
+      "entries": 487,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261103_030105_1.atom",
+      "entries": 430,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261104_030039.atom",
+      "entries": 489,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261104_030039_1.atom",
+      "entries": 450,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261105_030040.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261105_030040_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261105_030040_2.atom",
+      "entries": 437,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261106_030103.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261106_030103_1.atom",
+      "entries": 420,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261107_030037.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261107_030037_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261107_030037_2.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261110_030036.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261110_030036_1.atom",
+      "entries": 361,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261111_030044.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261111_030044_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261111_030044_2.atom",
+      "entries": 403,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261112_030032.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261112_030032_1.atom",
+      "entries": 447,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261113_030042.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261113_030042_1.atom",
+      "entries": 409,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261114_030035.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261114_030035_1.atom",
+      "entries": 485,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261115_030027.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261117_023200.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261117_023200_1.atom",
+      "entries": 330,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261118_030037.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261118_030037_1.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261118_030037_2.atom",
+      "entries": 430,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261120_030048.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261120_030048_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261120_030048_2.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261120_030048_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261120_030048_4.atom",
+      "entries": 415,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261121_030041.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261121_030041_1.atom",
+      "entries": 428,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261123_030030.atom",
+      "entries": 421,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261124_030042.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261124_030042_1.atom",
+      "entries": 420,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261126_030048.atom",
+      "entries": 500,
+      "hits": 2
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261126_030048_1.atom",
+      "entries": 489,
+      "hits": 9
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261126_030048_2.atom",
+      "entries": 443,
+      "hits": 38
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261126_030048_3.atom",
+      "entries": 500,
+      "hits": 36
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261126_030048_4.atom",
+      "entries": 399,
+      "hits": 16
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261127_030046.atom",
+      "entries": 499,
+      "hits": 3
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261127_030046_1.atom",
+      "entries": 428,
+      "hits": 1
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261128_030105.atom",
+      "entries": 500,
+      "hits": 5
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261128_030105_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261128_030105_2.atom",
+      "entries": 497,
+      "hits": 1
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261201_030043.atom",
+      "entries": 499,
+      "hits": 3
+    },
+    {
+      "member": "PlataformasAgregadasSinMenores_20261201_030043_1.atom",
+      "entries": 343,
+      "hits": 0
+    }
+  ]
+}

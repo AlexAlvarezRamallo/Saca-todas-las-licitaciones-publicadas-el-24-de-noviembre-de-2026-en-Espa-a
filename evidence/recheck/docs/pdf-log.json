@@ -1,0 +1,232 @@
+[
+  {
+    "exp": "CONMIX-0310/2026",
+    "name": "PCAP dilignciat.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64",
+    "file": "CONMIX-0310_2026-302831738.pdf",
+    "bytes": 628605,
+    "sha256": "74708d007fdb3580f0095068c7ac89ebc61545682ce46cdeb4c3191a205708fa",
+    "status": "superada",
+    "at": "2026-12-02T10:09:08.556Z"
+  },
+  {
+    "exp": "CONMIX-0310/2026",
+    "name": "Plec prescripcions tècniques dilig.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5",
+    "file": "CONMIX-0310_2026-302831740.pdf",
+    "bytes": 324686,
+    "sha256": "e7e4b6a8122b9c1731c34284e7f0cf54235c29fd3f1e9d655ba4710ab2a26cd3",
+    "status": "superada",
+    "at": "2026-12-02T10:09:08.687Z"
+  },
+  {
+    "exp": "006_26001719",
+    "name": "006_26001719 PCAP.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A",
+    "file": "006_26001719-302826009.pdf",
+    "bytes": 1242533,
+    "sha256": "2d651582f98ba302a5bf4170d0bfc7747a649fcccb08bfd62baec9111f94bc73",
+    "status": "superada",
+    "at": "2026-12-02T10:09:09.052Z"
+  },
+  {
+    "exp": "006_26001719",
+    "name": "006_26001719 PPT.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9",
+    "file": "006_26001719-302826013.pdf",
+    "bytes": 328704,
+    "sha256": "ab506ab987b01b9fe12f0021f4698345ab8ca9e6105e26c6eb83f4dbe6b91b12",
+    "status": "superada",
+    "at": "2026-12-02T10:09:09.352Z"
+  },
+  {
+    "exp": "067-26",
+    "name": "067-26_PCAP_Servei_allotjament_nuvol_servidor_SALTO.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831259/D2AC354C8F68399DBDED87E7EE44A799",
+    "file": "067-26-302831259.pdf",
+    "bytes": 332750,
+    "sha256": "947b1fb9f676488074f83e5b407c952e1d711cfafed7ef99150e3acfbabdf84f",
+    "status": "superada",
+    "at": "2026-12-02T10:09:09.665Z"
+  },
+  {
+    "exp": "067-26",
+    "name": "067-26_PPT_Servei_allotjament_nuvol_servidor.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831260/6FBE8050C17C5B1ADFC2595EF01A9E9E",
+    "file": "067-26-302831260.pdf",
+    "bytes": 197514,
+    "sha256": "2d021f372b36a8a51d3a100045451a2edb6948500b334aec5c32c07ba403ac75",
+    "status": "superada",
+    "at": "2026-12-02T10:09:09.791Z"
+  },
+  {
+    "exp": "067-26",
+    "name": "067-26_Annex_A_Quadre_caracteristiques_servidor.pdf",
+    "category": "/publicacio/dadesPublicacio/altresDocuments/ca/1",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831254/32CFAD3651E9040D17C5CD45A2A18187",
+    "file": "067-26-302831254.pdf",
+    "bytes": 421588,
+    "sha256": "9846f7b8acae2754a586ccccb5cd015fdc052ae16342dad65b404f15662dfff2",
+    "status": "superada",
+    "at": "2026-12-02T10:09:09.916Z"
+  },
+  {
+    "exp": "067-26",
+    "name": "067-26_Annex_C_Model_oferta_economica_i_tecnica_SALTO.docx",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831255/EB10307CE8A7EBD7C711C1791536BEB0",
+    "status": "pendiente",
+    "error": "Error: No es PDF"
+  },
+  {
+    "exp": "067-26",
+    "name": "ANNEX B_PCAP_Declaracio Respon.docx",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831256/B7DECE820FAA5A7638E534165D87FCE4",
+    "status": "pendiente",
+    "error": "Error: No es PDF"
+  },
+  {
+    "exp": "2611MS04",
+    "name": "PCA QC 2611MS04.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977",
+    "file": "2611MS04-302829724.pdf",
+    "bytes": 334872,
+    "sha256": "3434720c828382bcd7eb681b89f64540e18d59e58c5f79d3fc0066b9bf36fcd3",
+    "status": "superada",
+    "at": "2026-12-02T10:09:10.566Z"
+  },
+  {
+    "exp": "2611MS04",
+    "name": "PPT 2611MS04.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA",
+    "file": "2611MS04-302829725.pdf",
+    "bytes": 77716,
+    "sha256": "27776b906f08a9f4d3167b22c356737ae1534927b6ff5e7bef04ae950b28d594",
+    "status": "superada",
+    "at": "2026-12-02T10:09:10.680Z"
+  },
+  {
+    "exp": "8004330008-2026-0011604",
+    "name": "PCA_8004330008_2026_0011604.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB",
+    "file": "8004330008-2026-0011604-302833707.pdf",
+    "bytes": 765579,
+    "sha256": "01067031169319fec026e20f6d2cd9260ea5f1229941a664201c3028b5380229",
+    "status": "superada",
+    "at": "2026-12-02T10:09:10.825Z"
+  },
+  {
+    "exp": "8004330008-2026-0011604",
+    "name": "PPT_8004330008_2026_0011604.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3",
+    "file": "8004330008-2026-0011604-302833708.pdf",
+    "bytes": 132846,
+    "sha256": "ca254d239a1f998b7e478862a90d3d512bbd884238cf91c83e7fd8af14850f1d",
+    "status": "superada",
+    "at": "2026-12-02T10:09:10.920Z"
+  },
+  {
+    "exp": "914787/26",
+    "name": "914787-26 plec administratiu.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD",
+    "file": "914787_26-302832984.pdf",
+    "bytes": 1117139,
+    "sha256": "93b708ddf2e2646a1d563c364e29d4c619ab14e3717820450d6e1bb308944650",
+    "status": "superada",
+    "at": "2026-12-02T10:09:11.043Z"
+  },
+  {
+    "exp": "914787/26",
+    "name": "914787-26 plec tècnic.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C",
+    "file": "914787_26-302832987.pdf",
+    "bytes": 428577,
+    "sha256": "ee2b94741755138a16b16ab03fe9498d529cb1f1627f7a697147f9d464fa33c1",
+    "status": "superada",
+    "at": "2026-12-02T10:09:11.151Z"
+  },
+  {
+    "exp": "CONTR/2026/0000000550",
+    "name": "POS159-26 Plec Administratiu.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830019/2C4CDD8510C6450A483A3889AF66CDBC",
+    "file": "CONTR_2026_0000000550-302830019.pdf",
+    "bytes": 830352,
+    "sha256": "16b0e97748cbe1ed1248619571e22ac0af38b4b066b9d035f8f18eb1c96933c7",
+    "status": "superada",
+    "at": "2026-12-02T10:09:11.319Z"
+  },
+  {
+    "exp": "CONTR/2026/0000000550",
+    "name": "POS159-26 Plec Tècnic.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830020/A304CF25D586978706A1AA87E3E92514",
+    "file": "CONTR_2026_0000000550-302830020.pdf",
+    "bytes": 412337,
+    "sha256": "067645b25aaf020c76616ab13c9c251cb3416337bac19585a1f1468481c07df7",
+    "status": "superada",
+    "at": "2026-12-02T10:09:11.607Z"
+  },
+  {
+    "exp": "CONTR/2026/0000000550",
+    "name": "POS159-26 Annex 2 Plec tècnic.pdf",
+    "category": "/publicacio/dadesPublicacio/altresDocuments/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830015/9E232BB0B1A03B4E1A948E49993862AD",
+    "file": "CONTR_2026_0000000550-302830015.pdf",
+    "bytes": 1066563,
+    "sha256": "91dcdce2d2e700d6f78858c72460c582f731971f0d4638d570a51dc2c5e8b145",
+    "status": "superada",
+    "at": "2026-12-02T10:09:11.915Z"
+  },
+  {
+    "exp": "CONTR/2026/0000000550",
+    "name": "POS159-26 Annexos editables.zip",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830016/F73B1335B5EAB07BD8C8EE2876E010C5",
+    "status": "pendiente",
+    "error": "Error: No es PDF"
+  },
+  {
+    "exp": "CONTR/2026/0000000550",
+    "name": "POS159-26 Esmena PCAP - signed.pdf",
+    "category": "/publicacio/dadesPublicacio/altresDocuments/ca/2",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830021/7CD23C167B33486D474B60E4367117A9",
+    "file": "CONTR_2026_0000000550-302830021.pdf",
+    "bytes": 221390,
+    "sha256": "53ca8eefed4629e03d6980fcdd70049f12c96308f2b71e2c3024852801c5f142",
+    "status": "superada",
+    "at": "2026-12-02T10:09:12.519Z"
+  },
+  {
+    "exp": "PR-2027-50",
+    "name": "50_PCAP_S.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDeClausulesAdministratives/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830660/6B2C90BA15F109504C0E200EBCD0DB33",
+    "file": "PR-2027-50-302830660.pdf",
+    "bytes": 972263,
+    "sha256": "8fecd9ea8631a34059bb5b12d67bd9ee0d37cf2dac5fe9f9cc047b5dfd68b661",
+    "status": "superada",
+    "at": "2026-12-02T10:09:12.862Z"
+  },
+  {
+    "exp": "PR-2027-50",
+    "name": "50_PPT_S.pdf",
+    "category": "/publicacio/dadesPublicacio/plecsDePrescripcionsTecniques/ca/0",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830661/57A93D3C8158601B092856C472D42A09",
+    "file": "PR-2027-50-302830661.pdf",
+    "bytes": 247534,
+    "sha256": "d14ee9bd5e377043e7442d2f163ecb4e061e40df9c6f3ff558d4732c1251b8b6",
+    "status": "superada",
+    "at": "2026-12-02T10:09:12.960Z"
+  }
+]

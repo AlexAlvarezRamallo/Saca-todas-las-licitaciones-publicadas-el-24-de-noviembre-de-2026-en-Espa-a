@@ -1,0 +1,2 @@
+import{chromium}from'@playwright/test';import{writeFile}from'node:fs/promises';
+const b=await chromium.launch({channel:'msedge',headless:true});const p=await b.newPage();await p.goto('https://www.contratacion.euskadi.eus/hasiera/',{waitUntil:'networkidle'});console.log(await p.locator('a').evaluateAll(ns=>ns.filter(n=>/Iragarkiak bilatzea|API REST|Versión en Español/.test(n.textContent)).map(n=>({text:n.textContent,href:n.href}))));await b.close();

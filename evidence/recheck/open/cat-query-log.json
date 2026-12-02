@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-02T10:07:15.157Z",
+  "where": "data_publicacio_anunci >= '2026-11-24T00:00:00' AND data_publicacio_anunci < '2026-11-25T00:00:00'",
+  "total": 257,
+  "received": 257,
+  "paginationComplete": true,
+  "logs": [
+    {
+      "query": "count",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?%24select=count%28*%29&%24where=data_publicacio_anunci+%3E%3D+%272026-11-24T00%3A00%3A00%27+AND+data_publicacio_anunci+%3C+%272026-11-25T00%3A00%3A00%27",
+      "total": 257,
+      "at": "2026-12-02T10:07:14.832Z"
+    },
+    {
+      "offset": 0,
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json?%24where=data_publicacio_anunci+%3E%3D+%272026-11-24T00%3A00%3A00%27+AND+data_publicacio_anunci+%3C+%272026-11-25T00%3A00%3A00%27&%24select=codi_organ%2Cnom_organ%2Ccodi_expedient%2Cfase_publicacio%2Cdenominacio%2Cobjecte_contracte%2Cvalor_estimat_contracte%2Cvalor_estimat_expedient%2Cdata_publicacio_anunci%2Cdata_publicacio_adjudicacio%2Cnumero_lot%2Cdescripcio_lot%2Ccodi_cpv%2Cenllac_publicacio%2Cpressupost_licitacio_sense%2Cpressupost_licitacio_sense_1%2Cpressupost_licitacio_amb%2Cpressupost_licitacio_amb_1%2Curl_json_licitacio%2Cid_intern&%24limit=500&%24offset=0&%24order=codi_organ%2Ccodi_expedient%2Cnumero_lot%2Cid_intern",
+      "rows": 257,
+      "at": "2026-12-02T10:07:15.154Z"
+    }
+  ]
+}

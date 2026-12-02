@@ -1,0 +1,1 @@
+import{readFile}from'node:fs/promises';const raw=await readFile(process.argv[2],'utf8');const terms=process.argv.slice(3);for(const p of raw.split(/\n\nPÁGINA /)){const text=p.toLocaleLowerCase();for(const term of terms){const i=text.indexOf(term.toLocaleLowerCase());if(i>=0)console.log(p.split('\n')[0],term,p.slice(Math.max(0,i-60),i+170));}}

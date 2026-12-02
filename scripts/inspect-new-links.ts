@@ -1,0 +1,2 @@
+import{download}from'../src/acquire.ts';import{dataset}from'../src/data.ts';import{writeFile}from'node:fs/promises';
+const results=[];for(const c of dataset.candidates.filter(c=>c.id.startsWith('selae'))){try{const r=await download(c.officialUrl!);results.push({id:c.id,url:c.officialUrl,text:new TextDecoder().decode(r.body)});}catch(e){results.push({id:c.id,error:String(e)});}}await writeFile('evidence/feeds/individual-pages.json',JSON.stringify(results,null,2));console.log(results);

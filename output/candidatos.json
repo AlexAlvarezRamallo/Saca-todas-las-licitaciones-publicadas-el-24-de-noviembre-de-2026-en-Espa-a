@@ -1,0 +1,838 @@
+[
+  {
+    "id": "mobility-2026-02",
+    "expediente": "2026-02",
+    "status": "incluido",
+    "reason": "Convocatoria del día objetivo, presupuesto total sin IVA inferior al umbral y desarrollo web exigido expresamente en el PPT §3.7.",
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html"
+  },
+  {
+    "id": "pv-962",
+    "expediente": "962/2026",
+    "status": "excluido",
+    "reason": "PPT: mantenimiento de hardware, centralita y entorno de virtualización; no exige desarrollo web, software a medida ni IA.",
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html"
+  },
+  {
+    "id": "blanes",
+    "expediente": "2026/15089Q",
+    "status": "excluido",
+    "reason": "Convocatoria inicial de 23/10/2026 y PBL de 163.323,84 €; la publicación del 24/11 es la fase de evaluación.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/fe8fbff7-5ea7-4921-9a12-14f4e9994adb/300916671"
+  },
+  {
+    "id": "csuc-e2688",
+    "expediente": "E2688",
+    "status": "excluido",
+    "reason": "Anuncio inicial de 09/11/2026. El 24/11 corresponde al inicio de ejecución, no a la publicación inicial.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/04ba034e-e4fd-455b-ba5b-7969dfde14e2/300933123"
+  },
+  {
+    "id": "vall-hebron",
+    "expediente": "CSE/AH01/1101476885/26/PO",
+    "status": "excluido",
+    "reason": "La convocatoria inicial identificada en el histórico oficial es de 2026-07-20.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/7598498a-550b-41d9-8b3b-aa3e7b1e47ca/300949495"
+  },
+  {
+    "id": "ugr-114",
+    "expediente": "UGR/2026/0114",
+    "status": "excluido",
+    "reason": "PBL sin impuestos de 5.000.000 €, superior al umbral.",
+    "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392"
+  },
+  {
+    "id": "ugr-106",
+    "expediente": "UGR/2026/0106",
+    "status": "excluido",
+    "reason": "La fecha oficial de publicación es 23/11/2026; el 24/11 es inicio del plazo.",
+    "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195321"
+  },
+  {
+    "id": "ejie-154",
+    "expediente": "EJIE-2026-154",
+    "status": "excluido",
+    "reason": "PBL sin IVA de 133.391,40 €, superior al umbral.",
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766539/es_doc/adjuntos/fichaExpediente.pdf"
+  },
+  {
+    "id": "rtva-404035",
+    "expediente": "CONTR 2026 0000404035",
+    "status": "excluido",
+    "reason": "Resuelto en nueva consulta: el buscador y el perfil oficial confirman publicación inicial el 25/11/2026, no el día objetivo 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1039522"
+  },
+  {
+    "id": "burgos-lead",
+    "expediente": "2026000129/SERV/HAC (identificador pendiente de fuente oficial)",
+    "status": "pendiente",
+    "reason": "Pista de búsqueda: falta acceso al anuncio oficial y PPT para determinar si hay desarrollo; no se incluyen importes secundarios como verificados.",
+    "url": null,
+    "discoveryUrl": "https://licto.es/licitaciones/castilla-y-leon/burgos/servicio-de-mantenimiento-del-sistema-de-control-de-presencia-y-de-las-tabletas-de-firma-electronica-biometrica-2026000129servhac"
+  },
+  {
+    "id": "calvia-lead",
+    "expediente": "Sin identificar: pista Calvià A3NNUVA",
+    "status": "pendiente",
+    "reason": "Pista de búsqueda sin evidencia oficial accesible. Una licencia estándar no basta: falta comprobar si el PPT exige desarrollo.",
+    "url": null,
+    "discoveryUrl": "https://licitaciones.io/licitacion/licitacion-de-saas-gestion-rrhh-y-nominas-a3innuva-c9430bde1a52"
+  },
+  {
+    "id": "gesplan-lead",
+    "expediente": "24802/2026 (identificador pendiente de fuente oficial)",
+    "status": "pendiente",
+    "reason": "Pista secundaria informa de adjudicación publicada el 24/11, no convocatoria inicial; pendiente de contraste oficial para cerrar la clasificación.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ONOXKbqfcW8ebB%2FXTwy0A%3D%3D",
+    "discoveryUrl": "https://www.alicitar.es/licitacion/31178728/servicio-denominado-mantenimiento-de-seguridad-desarrollos-evolutivos-y-desarrol"
+  },
+  {
+    "id": "selae-336",
+    "expediente": "26/336",
+    "status": "excluido",
+    "reason": "El feed oficial sitúa la convocatoria inicial antes del día objetivo; el 24/11 corresponde a adjudicación. Descartado por fecha, sin evaluar alcance técnico.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QZI0BcodmlYZDGvgaZEVxQ%3D%3D"
+  },
+  {
+    "id": "selae-301",
+    "expediente": "26/301",
+    "status": "excluido",
+    "reason": "El feed oficial sitúa la convocatoria inicial antes del día objetivo; el 24/11 corresponde a adjudicación. Descartado por fecha, sin evaluar alcance técnico.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YCwQJ4KkzldxseVhcqrkhw%3D%3D"
+  },
+  {
+    "id": "recheck-ag-1",
+    "expediente": "1952",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-02; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso748809/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-2",
+    "expediente": "50/2026-8044F",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-10; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso758222/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-3",
+    "expediente": "CON-2026-SE-0044",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-03; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753437/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-4",
+    "expediente": "2026/02231",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-03; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026002231/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-5",
+    "expediente": "B071-2026-00019",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-01; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3663195/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-6",
+    "expediente": "EXPT26-00040",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036313"
+  },
+  {
+    "id": "recheck-ag-7",
+    "expediente": "1260/2025",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2025-10-03; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/81b7617d-6f49-4bfb-bf50-8918c7889ef6/300949889"
+  },
+  {
+    "id": "recheck-ag-8",
+    "expediente": "LAN/A-70/2025",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2025-07-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso635114/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-9",
+    "expediente": "EJIE-2026-149",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766541/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-10",
+    "expediente": "2026/00795",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026000795/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-11",
+    "expediente": "LAN/A-08/2027",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-22; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751687/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-12",
+    "expediente": "L2/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-04-01; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/c698d081-b502-4dc4-ac4b-e62807c97da0/300949558"
+  },
+  {
+    "id": "recheck-ag-13",
+    "expediente": "601.2026.151",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a4ddcf6f-8230-40f8-8d6f-dfd22cff7631/300949523"
+  },
+  {
+    "id": "recheck-ag-14",
+    "expediente": "601.2026.149",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/b57ca3cc-d3fb-4598-b82f-be079816bbcd/300949514"
+  },
+  {
+    "id": "recheck-ag-15",
+    "expediente": "SA-2027-95",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/0d890773-18bc-4c5d-a3fa-9037193cae5a/300949508"
+  },
+  {
+    "id": "recheck-ag-16",
+    "expediente": "8004330008-2026-0011456",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-09; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/87aeb1ab-d0f9-4f3d-bccc-a60fa60acf55/300949491"
+  },
+  {
+    "id": "recheck-ag-17",
+    "expediente": "SA-2027-104",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c4eabd4-7692-4c64-bc94-5d3390adf794/300949488"
+  },
+  {
+    "id": "recheck-ag-18",
+    "expediente": "E26-0161",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-27; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/14102d97-f447-44a8-ae50-b459e8434cfc/300948948"
+  },
+  {
+    "id": "recheck-ag-19",
+    "expediente": "BC-2026-135",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-07-13; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/c4d79f15-8de8-432c-9f71-bf67b1574513/300949318"
+  },
+  {
+    "id": "recheck-ag-20",
+    "expediente": "25003202/2026/01",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-21; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/f30b2db0-4ede-4008-b06b-d58f8feef19b/300949274"
+  },
+  {
+    "id": "recheck-ag-21",
+    "expediente": "E2486",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-08-07; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/dfc81472-8b63-4010-a82b-bbd5f5c1d8e3/300949262"
+  },
+  {
+    "id": "recheck-ag-22",
+    "expediente": "CAC-2026-31",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/58ebc68f-6241-4999-bce7-ab962d160b42/300949198"
+  },
+  {
+    "id": "recheck-ag-23",
+    "expediente": "E26-0163",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-27; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/31261499-f965-4ad9-a0f3-e5fb89e3d087/300948989"
+  },
+  {
+    "id": "recheck-ag-24",
+    "expediente": "8004330048-2026-0000312",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-16; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/5641f4f8-fb1f-436d-b4de-6bb8d5084431/300948621"
+  },
+  {
+    "id": "recheck-ag-25",
+    "expediente": "248/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-23; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/56dc9cf1-3bfe-48e7-93a3-273252bc10d8/300947848"
+  },
+  {
+    "id": "recheck-ag-26",
+    "expediente": "2026/CO_ASER/0118",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso754671/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-27",
+    "expediente": "2026/CO_SSUM/0046",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-28",
+    "expediente": "1223/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-20; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso765570/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-29",
+    "expediente": "737/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-25; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso745047/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-30",
+    "expediente": "ZUG007-2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-09; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3678133/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-31",
+    "expediente": "26/079",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-11; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso740663/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-32",
+    "expediente": "28/2026-AVP",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-30; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso734067/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-33",
+    "expediente": "18/26-B",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-07; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso743241/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-34",
+    "expediente": "CONTR 2026 0000185738",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1022143"
+  },
+  {
+    "id": "recheck-ag-35",
+    "expediente": "PcPG/2026/829308",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-06; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=829308"
+  },
+  {
+    "id": "recheck-ag-36",
+    "expediente": "PcPG/2026/829652",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=829652"
+  },
+  {
+    "id": "recheck-ag-37",
+    "expediente": "2610MS03",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d6dfd0fc-2c25-4e38-b76d-14ac76c92491/300948998"
+  },
+  {
+    "id": "recheck-ag-38",
+    "expediente": "8004330008-2026-0011604",
+    "status": "excluido",
+    "reason": "Licencias, alojamiento, configuración y soporte de GLPI. Admite plugins propios y exige interoperabilidad, pero no encarga crear desarrollos a medida; no se confirma la excepción para licencias estándar.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818"
+  },
+  {
+    "id": "recheck-ag-39",
+    "expediente": "ESP/2026/738",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/39984bab-e95e-465e-b59f-05c47000685b/300945930"
+  },
+  {
+    "id": "recheck-ag-40",
+    "expediente": "CSI-2026-101",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-08; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a4c2ba1-9748-4682-972d-159acfdfae5e/300948861"
+  },
+  {
+    "id": "recheck-ag-41",
+    "expediente": "2026/000034322",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-08-24; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/74cc2eb8-26f7-43dd-ae5b-4c6a85cff3c2/300948744"
+  },
+  {
+    "id": "recheck-ag-42",
+    "expediente": "914787/26",
+    "status": "excluido",
+    "reason": "Suscripciones estándar BIMcollab Zoom Pro y Nexus; no exige desarrollo a medida.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704"
+  },
+  {
+    "id": "recheck-ag-43",
+    "expediente": "CONMIX-0310/2026",
+    "status": "incluido",
+    "reason": "Publicación inicial del 24/11, PBL sin IVA 28.181,76 € y solución IA con chatbot web e integración municipal confirmados en PPT.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441"
+  },
+  {
+    "id": "recheck-ag-44",
+    "expediente": "006_26001948",
+    "status": "excluido",
+    "reason": "Alquiler de material e iluminación para actos; «desenvolupament» se refiere a los eventos, no a software.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/4b3adbc2-52d4-459d-b958-2bdee00692d0/300948436"
+  },
+  {
+    "id": "recheck-ag-45",
+    "expediente": "LA10255",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/8dea00ad-6b22-491e-9f20-4db9906c69eb/300948245"
+  },
+  {
+    "id": "recheck-ag-46",
+    "expediente": "PR-2027-50",
+    "status": "excluido",
+    "reason": "Servicio humano de gestión documental: anonimización y accesibilidad de PDF, sin desarrollo de software ni IA exigidos.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211"
+  },
+  {
+    "id": "recheck-ag-47",
+    "expediente": "117-2025",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2025-09-15; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-suscripcion-licencias-productos-suite-infoworks-modelado-redes"
+  },
+  {
+    "id": "recheck-ag-48",
+    "expediente": "10/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-02; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755170/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-49",
+    "expediente": "2026-061155",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-06; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso755590/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-50",
+    "expediente": "26/085",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso754747/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-51",
+    "expediente": "B089-2026-00009",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-02; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3621028/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-52",
+    "expediente": "33/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-11; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso762098/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-53",
+    "expediente": "2024.10.SDA.037",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso752952/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-54",
+    "expediente": "2026IK200012",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-07-09; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso725823/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-55",
+    "expediente": "EJIE-2026-118",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-18; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso742767/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-56",
+    "expediente": "2026KOES0034",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-28; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753577/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-57",
+    "expediente": "09/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-08-31; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso739239/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-58",
+    "expediente": "PcPG/2026/829082",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-09; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=829082"
+  },
+  {
+    "id": "recheck-ag-59",
+    "expediente": "12720/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-06-17; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d100cf0b-7eee-477f-9b7e-d7f0c3d84607/300948657"
+  },
+  {
+    "id": "recheck-ag-60",
+    "expediente": "002_26000121",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a72d56f-60e7-4606-856f-c285496f1770/300948426"
+  },
+  {
+    "id": "recheck-ag-61",
+    "expediente": "2026/83",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-01; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/338c8587-93d9-4c42-94ae-e848e37dacbd/300948528"
+  },
+  {
+    "id": "recheck-ag-62",
+    "expediente": "SER_OBE_2026_0007",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-08-04; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/82bd3c2b-c0b2-4cd5-afdc-dd98992ee6d2/300948391"
+  },
+  {
+    "id": "recheck-ag-63",
+    "expediente": "2611MS04",
+    "status": "excluido",
+    "reason": "Renovación de suscripciones Red Hat; no exige desarrollo a medida.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898"
+  },
+  {
+    "id": "recheck-ag-64",
+    "expediente": "006_26001719",
+    "status": "incluido",
+    "reason": "Publicación inicial del 24/11 y PBL sin IVA 57.953,80 €. Incluido por relación directa con proyectos web: consultoría técnica y definición de soluciones; no es un encargo de programación directa.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888"
+  },
+  {
+    "id": "recheck-ag-65",
+    "expediente": "2026/01498",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001498/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-66",
+    "expediente": "BIS2024/017",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2024-12-12; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia2844891/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-67",
+    "expediente": "BIS2025/009",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2025-05-15; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3015549/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-68",
+    "expediente": "EJIE-2026-128",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-17; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso750433/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-69",
+    "expediente": "PcPG/2026/828509",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-06-30; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=828509"
+  },
+  {
+    "id": "recheck-ag-70",
+    "expediente": "PcPG/2026/828099",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-05-20; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=828099"
+  },
+  {
+    "id": "recheck-ag-71",
+    "expediente": "8379_0005-CP04-2026-000079",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?cod=8379&Ticket=261123095223460C9412"
+  },
+  {
+    "id": "recheck-ag-72",
+    "expediente": "CONTR 2026 0000343914",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270"
+  },
+  {
+    "id": "recheck-ag-73",
+    "expediente": "CONTR 2026 0000238644",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-02; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582"
+  },
+  {
+    "id": "recheck-ag-74",
+    "expediente": "PAS 36-2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-07-17; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-servicio-analisis-avanzado-resonancia-magnetica-casos-conmocion-cerebral"
+  },
+  {
+    "id": "recheck-ag-75",
+    "expediente": "17-CSA-2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-30; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/9e99a8ae-81e5-4873-8f05-512dab4b814a/300948205"
+  },
+  {
+    "id": "recheck-ag-76",
+    "expediente": "900271/26",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-07-28; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/72a53ecd-b9db-47d5-b254-1464ecdf059d/300948060"
+  },
+  {
+    "id": "recheck-ag-77",
+    "expediente": "245/2026/eAISSA",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-28; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/1c6b190b-fb10-4794-ba8b-512676af24ae/300948043"
+  },
+  {
+    "id": "recheck-ag-78",
+    "expediente": "MNAC-2026-210",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/1372c1bb-18bd-4179-8e54-17b43444c3c5/300947980"
+  },
+  {
+    "id": "recheck-ag-79",
+    "expediente": "2025/0040515",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-06-30; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/f2d1f7b9-7839-41af-98db-27b2a0bd0b60/300947573"
+  },
+  {
+    "id": "recheck-ag-80",
+    "expediente": "252/2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-12; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/1ae256dc-c1ed-4462-8d3d-193f928cc1b9/300947400"
+  },
+  {
+    "id": "recheck-ag-81",
+    "expediente": "26_11_L1_34",
+    "status": "pendiente",
+    "reason": "Título clínico poco descriptivo, pero CPV 72225000. Solo consta adjudicación del 24/11; no se descarta por el título sin comprobar el alcance y la publicación inicial.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571"
+  },
+  {
+    "id": "recheck-ag-82",
+    "expediente": "E0065/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso752069/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-83",
+    "expediente": "6201",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-05-13; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3457498/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-84",
+    "expediente": "E0052/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766086/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-85",
+    "expediente": "21/2026-2786Q",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-06-28; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso721869/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-86",
+    "expediente": "11/2026/PA",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-23; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766079/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-87",
+    "expediente": "51/26 PN",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751393/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-88",
+    "expediente": "80/26",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-16; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso750877/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-89",
+    "expediente": "49/26 PA",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-23; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751418/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-90",
+    "expediente": "SG 15/27",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-09-04; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso739369/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-91",
+    "expediente": "EJIE-2026-094",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-07-10; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso726908/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-92",
+    "expediente": "2026/0052/071/09",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3663227/es_doc/index.html"
+  },
+  {
+    "id": "recheck-ag-93",
+    "expediente": "PcPG/2026/829643",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-23; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=829643"
+  },
+  {
+    "id": "recheck-ag-94",
+    "expediente": "PcPG/2026/829642",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-23; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://www.contratosdegalicia.gal/licitacion?N=829642"
+  },
+  {
+    "id": "recheck-ag-95",
+    "expediente": "A/SER-035830/2026",
+    "status": "pendiente",
+    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-integracion-pacs-hospital-general-universitario-gregorio-maranon-vna"
+  },
+  {
+    "id": "recheck-ag-96",
+    "expediente": "2026/69",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-11-10; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/edcbd229-7bdf-4aa1-9ad3-79cf99a68bdc/300947514"
+  },
+  {
+    "id": "recheck-ag-97",
+    "expediente": "ARC-2027-48",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA publicado alcanza o supera 70.000 €; no cumple el umbral.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/ee9458f7-78e0-491f-ac53-42ec37f08a92/300946741"
+  },
+  {
+    "id": "recheck-ag-98",
+    "expediente": "SCC-24-2026",
+    "status": "excluido",
+    "reason": "La fecha DOC_CN inicial conservada es 2026-10-28; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/2cd5e800-c565-4836-96f8-de0c8daac6f2/300950965"
+  },
+  {
+    "id": "recheck-cat-99",
+    "expediente": "CONTR/2026/0000000550",
+    "status": "excluido",
+    "reason": "La publicación del 24/11 es una rectificación. Publicación inicial oficial: 05/11/2026 14:26 (navegador Europe/Madrid).",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/8a694412-474c-415a-8f12-49c302358fb4/300948025"
+  },
+  {
+    "id": "recheck-cat-100",
+    "expediente": "CTON2026000038",
+    "status": "excluido",
+    "reason": "PBL total sin IVA de 99574.52 €: supera el umbral de 70.000 €.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/a2b1cde9-7a35-47cd-bdfa-31987923cd4c/300948103"
+  },
+  {
+    "id": "recheck-cat-101",
+    "expediente": "CO2026042SI",
+    "status": "excluido",
+    "reason": "PBL total sin IVA de 349526.71 €: supera el umbral de 70.000 €.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/b11dfcd5-c383-45a1-9799-070c109a9364/300948981"
+  },
+  {
+    "id": "recheck-cat-102",
+    "expediente": "SAB_2026000046",
+    "status": "excluido",
+    "reason": "PBL total sin IVA de 147136.59 €: supera el umbral de 70.000 €.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/51675cde-eaf5-4f76-b2ae-c1858ad57709/300948316"
+  },
+  {
+    "id": "recheck-cat-103",
+    "expediente": "067-26",
+    "status": "excluido",
+    "reason": "Alojamiento y administración del servidor SALTO, copias y monitorización; sin desarrollo exigido.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/79a43024-f3e6-4629-8257-c5cf7a019766/300948335"
+  },
+  {
+    "id": "recheck-cat-104",
+    "expediente": "PARLC 2027-3",
+    "status": "excluido",
+    "reason": "PBL total sin IVA de 2123563.5 €: supera el umbral de 70.000 €.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/97c8a0e8-85ab-4b7a-88fe-902df2b3a0b9/300923447"
+  },
+  {
+    "id": "recheck-cat-105",
+    "expediente": "EC25/000063-003",
+    "status": "excluido",
+    "reason": "PBL total sin IVA de 436000 €: supera el umbral de 70.000 €.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/8599960c-17e4-4fc1-a620-c143a0af85c3/300948380"
+  }
+]

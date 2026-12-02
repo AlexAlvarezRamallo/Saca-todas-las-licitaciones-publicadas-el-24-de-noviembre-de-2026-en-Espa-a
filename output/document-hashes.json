@@ -1,0 +1,152 @@
+[
+  {
+    "path": "evidence/raw/mobility-cuadro.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562009&R01HNoPortal=true",
+    "sha256": "a7c0df379de1d284d0282a2a165e4774962b974a824daa48e3fec9b9dd85999a",
+    "bytes": 346992
+  },
+  {
+    "path": "evidence/raw/mobility-pcap.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562007&R01HNoPortal=true",
+    "sha256": "49a0232982f06df1ae096195918d3c8f3678a869a8b02ab50bac4ca9c1a72fd7",
+    "bytes": 353481
+  },
+  {
+    "path": "evidence/raw/mobility-ppt.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562008&R01HNoPortal=true",
+    "sha256": "add14b21a13839ad1f0ca121be95e2620ad3d7ba63d1182828fd974e8792de01",
+    "bytes": 199290
+  },
+  {
+    "path": "evidence/raw/mobility-anexos.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562010&R01HNoPortal=true",
+    "sha256": "107b96a5f5afb79c3a349240043aedc76d46a57519696e150f2b8ed04c99b926",
+    "bytes": 1364046
+  },
+  {
+    "path": "evidence/raw/euskadi-ppt.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6559819&R01HNoPortal=true",
+    "sha256": "1f14abcc05ae3f395891f9c78e63086fd0441392d65f05abb8546316581ad53a",
+    "bytes": 126190
+  },
+  {
+    "path": "evidence/raw/euskadi-pcap.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6559794&R01HNoPortal=true",
+    "sha256": "51957d258d687cecf0ed80f7c80660b3fb90e69b48a813f21cec553d64d24bb6",
+    "bytes": 2417237
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/CONMIX-0310_2026-302831738.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64",
+    "sha256": "74708d007fdb3580f0095068c7ac89ebc61545682ce46cdeb4c3191a205708fa",
+    "bytes": 628605
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/CONMIX-0310_2026-302831740.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5",
+    "sha256": "e7e4b6a8122b9c1731c34284e7f0cf54235c29fd3f1e9d655ba4710ab2a26cd3",
+    "bytes": 324686
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/006_26001719-302826009.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A",
+    "sha256": "2d651582f98ba302a5bf4170d0bfc7747a649fcccb08bfd62baec9111f94bc73",
+    "bytes": 1242533
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/006_26001719-302826013.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9",
+    "sha256": "ab506ab987b01b9fe12f0021f4698345ab8ca9e6105e26c6eb83f4dbe6b91b12",
+    "bytes": 328704
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/067-26-302831259.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831259/D2AC354C8F68399DBDED87E7EE44A799",
+    "sha256": "947b1fb9f676488074f83e5b407c952e1d711cfafed7ef99150e3acfbabdf84f",
+    "bytes": 332750
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/067-26-302831260.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831260/6FBE8050C17C5B1ADFC2595EF01A9E9E",
+    "sha256": "2d021f372b36a8a51d3a100045451a2edb6948500b334aec5c32c07ba403ac75",
+    "bytes": 197514
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/067-26-302831254.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831254/32CFAD3651E9040D17C5CD45A2A18187",
+    "sha256": "9846f7b8acae2754a586ccccb5cd015fdc052ae16342dad65b404f15662dfff2",
+    "bytes": 421588
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/2611MS04-302829724.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977",
+    "sha256": "3434720c828382bcd7eb681b89f64540e18d59e58c5f79d3fc0066b9bf36fcd3",
+    "bytes": 334872
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/2611MS04-302829725.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA",
+    "sha256": "27776b906f08a9f4d3167b22c356737ae1534927b6ff5e7bef04ae950b28d594",
+    "bytes": 77716
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/8004330008-2026-0011604-302833707.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB",
+    "sha256": "01067031169319fec026e20f6d2cd9260ea5f1229941a664201c3028b5380229",
+    "bytes": 765579
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/8004330008-2026-0011604-302833708.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3",
+    "sha256": "ca254d239a1f998b7e478862a90d3d512bbd884238cf91c83e7fd8af14850f1d",
+    "bytes": 132846
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/914787_26-302832984.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD",
+    "sha256": "93b708ddf2e2646a1d563c364e29d4c619ab14e3717820450d6e1bb308944650",
+    "bytes": 1117139
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/914787_26-302832987.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C",
+    "sha256": "ee2b94741755138a16b16ab03fe9498d529cb1f1627f7a697147f9d464fa33c1",
+    "bytes": 428577
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/CONTR_2026_0000000550-302830019.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830019/2C4CDD8510C6450A483A3889AF66CDBC",
+    "sha256": "16b0e97748cbe1ed1248619571e22ac0af38b4b066b9d035f8f18eb1c96933c7",
+    "bytes": 830352
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/CONTR_2026_0000000550-302830020.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830020/A304CF25D586978706A1AA87E3E92514",
+    "sha256": "067645b25aaf020c76616ab13c9c251cb3416337bac19585a1f1468481c07df7",
+    "bytes": 412337
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/CONTR_2026_0000000550-302830015.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830015/9E232BB0B1A03B4E1A948E49993862AD",
+    "sha256": "91dcdce2d2e700d6f78858c72460c582f731971f0d4638d570a51dc2c5e8b145",
+    "bytes": 1066563
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/CONTR_2026_0000000550-302830021.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830021/7CD23C167B33486D474B60E4367117A9",
+    "sha256": "53ca8eefed4629e03d6980fcdd70049f12c96308f2b71e2c3024852801c5f142",
+    "bytes": 221390
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/PR-2027-50-302830660.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830660/6B2C90BA15F109504C0E200EBCD0DB33",
+    "sha256": "8fecd9ea8631a34059bb5b12d67bd9ee0d37cf2dac5fe9f9cc047b5dfd68b661",
+    "bytes": 972263
+  },
+  {
+    "path": "evidence/recheck/docs/pdf/PR-2027-50-302830661.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830661/57A93D3C8158601B092856C472D42A09",
+    "sha256": "d14ee9bd5e377043e7442d2f163ecb4e061e40df9c6f3ff558d4732c1251b8b6",
+    "bytes": 247534
+  }
+]

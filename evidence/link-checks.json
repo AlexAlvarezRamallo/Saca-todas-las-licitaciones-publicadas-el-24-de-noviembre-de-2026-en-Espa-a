@@ -1,0 +1,208 @@
+[
+  {
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+    "at": "2026-12-02T09:47:10.480Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+    "bytes": 45396,
+    "sha256": "a421c2a4649824ba47bb07c05344af35cbf936bdd0c58cfaf6c5eed1ac158472",
+    "note": "Página HTML; localizador contrastado en investigación, salvo campos marcados pendientes."
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/adjuntos/fichaExpediente.pdf",
+    "at": "2026-12-02T09:47:10.550Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso744343/es_doc/adjuntos/fichaExpediente.pdf",
+    "bytes": 28027,
+    "sha256": "f8539b57c60ad15be03470494925ff3e16cde0a97c869430a5f8e2d472058233",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562009&R01HNoPortal=true",
+    "at": "2026-12-02T09:47:11.375Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562009&R01HNoPortal=true",
+    "bytes": 346992,
+    "sha256": "a7c0df379de1d284d0282a2a165e4774962b974a824daa48e3fec9b9dd85999a",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562007&R01HNoPortal=true",
+    "at": "2026-12-02T09:47:12.237Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562007&R01HNoPortal=true",
+    "bytes": 353481,
+    "sha256": "49a0232982f06df1ae096195918d3c8f3678a869a8b02ab50bac4ca9c1a72fd7",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562008&R01HNoPortal=true",
+    "at": "2026-12-02T09:47:13.025Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562008&R01HNoPortal=true",
+    "bytes": 199290,
+    "sha256": "add14b21a13839ad1f0ca121be95e2620ad3d7ba63d1182828fd974e8792de01",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562010&R01HNoPortal=true",
+    "at": "2026-12-02T09:47:14.485Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6562010&R01HNoPortal=true",
+    "bytes": 1364046,
+    "sha256": "107b96a5f5afb79c3a349240043aedc76d46a57519696e150f2b8ed04c99b926",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "at": "2026-12-02T09:47:14.569Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+    "bytes": 59479,
+    "sha256": "b817daa47b0cfbf7465bdf05fcf1f6478269adfac26f944edd67829f703688dc",
+    "note": "Página HTML; localizador contrastado en investigación, salvo campos marcados pendientes."
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6559819&R01HNoPortal=true",
+    "at": "2026-12-02T09:47:15.108Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6559819&R01HNoPortal=true",
+    "bytes": 126190,
+    "sha256": "1f14abcc05ae3f395891f9c78e63086fd0441392d65f05abb8546316581ad53a",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6559794&R01HNoPortal=true",
+    "at": "2026-12-02T09:47:16.006Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6559794&R01HNoPortal=true",
+    "bytes": 2417237,
+    "sha256": "51957d258d687cecf0ed80f7c80660b3fb90e69b48a813f21cec553d64d24bb6",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766292/es_doc/adjuntos/fichaExpediente.pdf",
+    "at": "2026-12-02T09:47:16.086Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766292/es_doc/adjuntos/fichaExpediente.pdf",
+    "bytes": 34426,
+    "sha256": "94ca3dc53f9a4ecb028bb0c46149244517b564854c0690757108b5c9182029cd",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/fe8fbff7-5ea7-4921-9a12-14f4e9994adb/300916671",
+    "at": "2026-12-02T09:47:16.287Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://contractaciopublica.cat/ca/detall-publicacio/fe8fbff7-5ea7-4921-9a12-14f4e9994adb/300916671",
+    "bytes": 8715,
+    "sha256": "6fa7f316627d1f11881ea0b15e4aa9cf51a1b413593bfb39e302210d8e7ea2e8",
+    "note": "Página HTML; localizador contrastado en investigación, salvo campos marcados pendientes."
+  },
+  {
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/04ba034e-e4fd-455b-ba5b-7969dfde14e2/300933123",
+    "at": "2026-12-02T09:47:16.363Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://contractaciopublica.cat/ca/detall-publicacio/04ba034e-e4fd-455b-ba5b-7969dfde14e2/300933123",
+    "bytes": 8715,
+    "sha256": "6fa7f316627d1f11881ea0b15e4aa9cf51a1b413593bfb39e302210d8e7ea2e8",
+    "note": "Página HTML; localizador contrastado en investigación, salvo campos marcados pendientes."
+  },
+  {
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/7598498a-550b-41d9-8b3b-aa3e7b1e47ca/300949495",
+    "at": "2026-12-02T09:47:16.501Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://contractaciopublica.cat/ca/detall-publicacio/7598498a-550b-41d9-8b3b-aa3e7b1e47ca/300949495",
+    "bytes": 8715,
+    "sha256": "6fa7f316627d1f11881ea0b15e4aa9cf51a1b413593bfb39e302210d8e7ea2e8",
+    "note": "Página HTML; localizador contrastado en investigación, salvo campos marcados pendientes."
+  },
+  {
+    "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392",
+    "at": "2026-12-02T09:47:16.742Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392",
+    "bytes": 33781,
+    "sha256": "a8b9d90768a382b5bfdf0fbe3185661171a230fd7b921e5199127e336c899acb",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195321",
+    "at": "2026-12-02T09:47:16.831Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195321",
+    "bytes": 34474,
+    "sha256": "8a1274a89356e873bf8db7fc4d1aa7903e74fcb3c42c1b46f74ed1ce5a8855f5",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766539/es_doc/adjuntos/fichaExpediente.pdf",
+    "at": "2026-12-02T09:47:16.906Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.contratacion.euskadi.eus/contenidos/anuncio_contratacion/expjaso766539/es_doc/adjuntos/fichaExpediente.pdf",
+    "bytes": 27039,
+    "sha256": "ae968e3897902bbff65f9600e5ecacdd9ae759ddf4cae352900b3b4a11103237",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/anuncio/963371",
+    "at": "2026-12-02T09:47:17.135Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/anuncio/963371",
+    "bytes": 18206,
+    "sha256": "e0613009fd9bf19515723c0771ea36c204e0eb22a4bd2ebe0a0c8988549da7e8",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/446819",
+    "at": "2026-12-02T09:47:17.446Z",
+    "status": "superada",
+    "http": 200,
+    "finalUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec_documentacion/rest/descargar/documento/446819",
+    "bytes": 386463,
+    "sha256": "f27f573b818fef249fa41b9b075a272f85ffb3e3123b537d4539ef8523db968f",
+    "note": "PDF reconocido por cabecera"
+  },
+  {
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QZI0BcodmlYZDGvgaZEVxQ%3D%3D",
+    "at": "2026-12-02T09:53:27.799Z",
+    "status": "pendiente",
+    "http": 200,
+    "finalUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QZI0BcodmlYZDGvgaZEVxQ%3D%3D",
+    "bytes": 245,
+    "sha256": "3d3033e3ab446b3a544095c06e130d6d79b6a69c8bde0d0ada2d88dc5ab4236f",
+    "note": "HTTP 200 con página Request Rejected; no es el anuncio. Exclusión respaldada por el feed oficial conservado."
+  },
+  {
+    "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+    "at": "2026-12-02T09:53:42.804Z",
+    "status": "pendiente",
+    "error": "TimeoutError: The operation was aborted due to timeout"
+  },
+  {
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YCwQJ4KkzldxseVhcqrkhw%3D%3D",
+    "at": "2026-12-02T09:53:43.339Z",
+    "status": "pendiente",
+    "http": 200,
+    "finalUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YCwQJ4KkzldxseVhcqrkhw%3D%3D",
+    "bytes": 245,
+    "sha256": "e07beaa53b4ad768e1e3684906c950d5dd925f1df259faf29995c3be3b895ab9",
+    "note": "HTTP 200 con página Request Rejected; no es el anuncio. Exclusión respaldada por el feed oficial conservado."
+  }
+]
