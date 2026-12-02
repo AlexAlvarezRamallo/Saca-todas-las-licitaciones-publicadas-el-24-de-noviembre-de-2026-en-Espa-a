@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-02T17:45:19.318Z",
+  "discovery": "Canales públicos identificados en el código de BquantFinance/licitaciones-espana (galicia/scraper_galicia.py); no se ejecutó código externo.",
+  "discoveryUrl": "https://github.com/BquantFinance/licitaciones-espana/blob/main/galicia/scraper_galicia.py",
+  "attempts": [
+    {
+      "method": "GET",
+      "url": "https://www.contratosdegalicia.gal/consultaOrganismo.jsp?OR=215&N=215&lang=es",
+      "status": 500,
+      "bytes": 341
+    },
+    {
+      "method": "POST",
+      "url": "https://www.contratosdegalicia.gal/licitacion",
+      "payload": {
+        "N": "829652",
+        "OR": "215",
+        "ID": "LC",
+        "ID2": "215",
+        "lang": "es",
+        "S": "C"
+      },
+      "status": 500,
+      "bytes": 341,
+      "sha256": "d32c3eb442d8bbc7d3a2f91ac3f15f736b1385ac5f788a478761e868e2199327"
+    }
+  ],
+  "api": {
+    "at": "2026-12-02T17:43:53.106Z",
+    "url": "https://www.contratosdegalicia.gal/api/v1/organismos/215/licitaciones/table?draw=1&start=0&length=10&search%5Bvalue%5D=AMT-2027-0009&search%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=desc&idioma=es&total=&estados=",
+    "status": 500,
+    "bytes": 341,
+    "sha256": "d32c3eb442d8bbc7d3a2f91ac3f15f736b1385ac5f788a478761e868e2199327"
+  },
+  "conclusion": "GET de organismo, POST de detalle con contexto público y API de licitaciones devuelven HTTP 500. No se obtuvo ningún PPT ni se concluye ausencia de trabajos adicionales."
+}

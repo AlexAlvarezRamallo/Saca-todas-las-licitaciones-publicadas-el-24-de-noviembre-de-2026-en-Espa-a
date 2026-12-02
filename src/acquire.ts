@@ -2,7 +2,7 @@ import { mkdir, writeFile } from 'node:fs/promises';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 export const officialHosts = ['contrataciondelestado.es','contrataciondelsectorpublico.gob.es','www.contratacion.euskadi.eus','contractaciopublica.cat','www.hacienda.gob.es','econtra.ugr.es','www.juntadeandalucia.es','contratosdegalicia.gal','www.contratosdegalicia.gal','contratos-publicos.comunidad.madrid','www.navarra.es','hacienda.navarra.es','contrataciones.navarra.es'];
-officialHosts.push('opendata.euskadi.eus','analisi.transparenciacatalunya.cat','datos.gob.es');
+officialHosts.push('opendata.euskadi.eus','api.euskadi.eus','ias1.larioja.org','analisi.transparenciacatalunya.cat','datos.gob.es');
 export function officialUrl(value: string): URL {
   const u = new URL(value);
   if(u.protocol !== 'https:' || u.username || u.password || (u.port && u.port !== '443') || !officialHosts.includes(u.hostname) || isIP(u.hostname)) throw new Error('URL oficial no permitida');

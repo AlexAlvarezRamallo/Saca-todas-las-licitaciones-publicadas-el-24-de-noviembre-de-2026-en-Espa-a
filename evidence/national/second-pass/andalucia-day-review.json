@@ -1,0 +1,210 @@
+{
+  "at": "2026-12-02T17:19:35.909Z",
+  "received": 5000,
+  "unique": 4999,
+  "dayRows": 290,
+  "candidates": [
+    {
+      "id": 1014247,
+      "exp": "EXPT26-00068",
+      "title": "SERVICIO DE MANTENIMIENTO, SOPORTE TÉCNICO Y EVOLUCIÓN DE LOS SISTEMAS DE BUSINESS INTELLIGENCE DEL CENTRO DE INFORMACIÓN Y SERVICIOS (CEIS) Y PROYECTOS BI GESTIONADOS POR SANDETEL",
+      "budget": 268200,
+      "initial": "2026-10-13T14:02:23+0200",
+      "state": "Evaluación"
+    },
+    {
+      "id": 775703,
+      "exp": "CONTR 2025 0000111770",
+      "title": "Servicio de mantenimiento de la licencia del producto software para el diagnóstico por imagen del Servicio Andaluz de Salud. 806/2024 CCA: +6.CD32+SS",
+      "budget": 3508829.09,
+      "initial": "2025-02-06T12:55:21+0100",
+      "awardDates": [
+        "2025-05-26T00:00:00+0200"
+      ],
+      "formalDates": [
+        "2025-07-11T00:00:00+0200"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 623412,
+      "exp": "2023/000747",
+      "title": "SERVICIO DE MANTENIMIENTO REMOTO ONLINE PARA DAR SOPORTE AL SISTEMA DE VIGILANCIA Y PROSPECTIVA DEL ENTORNO",
+      "budget": 3310,
+      "initial": "2023-12-04T14:48:59+0100",
+      "awardDates": [
+        "2024-02-26T00:00:00+0100"
+      ],
+      "formalDates": [
+        "2024-03-01T14:44:13+0100"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1039245,
+      "exp": "CONTR 2026 0000348323",
+      "title": "Pedido 309  Envío datos sensores ensayos",
+      "budget": 3200,
+      "initial": null,
+      "awardDates": [
+        "2026-10-07T00:00:00+0200"
+      ],
+      "formalDates": [
+        "2026-10-07T00:00:00+0200"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 432274,
+      "exp": "EXPT22-00008",
+      "title": "Ampliación de Entornos Virtuales",
+      "budget": 719221,
+      "initial": "2022-09-21T13:26:44+0200",
+      "awardDates": [
+        "2022-11-30T00:00:00+0100"
+      ],
+      "formalDates": [
+        "2023-01-16T09:29:58+0100"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1035064,
+      "exp": "CONTR 2026 0000236002",
+      "title": "SERV MANTEN. PLATAFORMA DE ACTUALIZACIÓN Y MANEJO DEL SIST.  INFORM",
+      "budget": 96259.19,
+      "initial": "2026-10-27T15:59:32+0100",
+      "state": "Evaluación"
+    },
+    {
+      "id": 1039200,
+      "exp": "EXPT26-00118",
+      "title": "Servicios del programa de publicación de aplicaciones para dispositivos iOS",
+      "budget": 328.93,
+      "initial": null,
+      "awardDates": [
+        "2026-11-23T00:00:00+0100"
+      ],
+      "formalDates": [
+        "2026-11-23T00:00:00+0100"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1034719,
+      "exp": "CF050-26-036",
+      "title": "Adquisición de webcam para Oficinas Centrales de VEIASA",
+      "budget": 2100,
+      "initial": null,
+      "awardDates": [
+        "2026-11-24T09:55:00+0100"
+      ],
+      "formalDates": [
+        null
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1035270,
+      "exp": "CONTR 2026 0000343914",
+      "title": "Actualización del sistema de control de varas de las maniobras sala A TC",
+      "budget": 31404.96,
+      "initial": "2026-10-29T08:48:04+0100",
+      "awardDates": [
+        "2026-11-24T09:01:16+0100"
+      ],
+      "formalDates": [
+        null
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1013582,
+      "exp": "CONTR 2026 0000238644",
+      "title": "SERVICIO MEDIOS DE PAGO ELECTR. A FAVOR JUNTA DE ANDALUCÍA",
+      "budget": 596952,
+      "initial": "2026-10-02T10:35:10+0200",
+      "awardDates": [
+        "2026-11-23T08:10:58+0100"
+      ],
+      "formalDates": [
+        null
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1037121,
+      "exp": "B0210IR1026-0442",
+      "title": "Adquisición de material de informática",
+      "budget": 14899.85,
+      "initial": null,
+      "awardDates": [
+        "2026-11-23T12:00:00+0100"
+      ],
+      "formalDates": [
+        "2026-11-23T12:00:00+0100"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1011685,
+      "exp": "CONTR 2026 0000048893",
+      "title": "SERVICIO PARA EL DESARROLLO DE ACCIONES DE DIFUSIÓN CUSTODIA DEL TERRITORIO",
+      "budget": 238021.52,
+      "initial": "2026-09-30T14:09:03+0200",
+      "state": "Evaluación"
+    },
+    {
+      "id": 1039133,
+      "exp": "CONTR 2026 0000331445",
+      "title": "Participación en un encuentro sobre cultura digital en actividades de IAAPV",
+      "budget": 3333,
+      "initial": null,
+      "awardDates": [
+        "2026-11-17T00:00:00+0100"
+      ],
+      "formalDates": [
+        "2026-11-17T00:00:00+0100"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1038898,
+      "exp": "CONTR 2026 0000164144",
+      "title": "Servicio de adaptación  de la actual venta anticipada del CMTBC a tarjeta",
+      "budget": 72625.1,
+      "initial": "2026-11-23T08:29:32+0100",
+      "state": "Publicada"
+    },
+    {
+      "id": 1014571,
+      "exp": "26_11_L1_34",
+      "title": "2023/140 - UGC Análisis Clínicos y Microbiología. Hospital Infanta Elena",
+      "budget": 554,
+      "initial": null,
+      "awardDates": [
+        "2026-10-20T11:00:00+0200"
+      ],
+      "formalDates": [
+        "2026-10-20T11:00:00+0200"
+      ],
+      "state": "Resuelto"
+    },
+    {
+      "id": 1039149,
+      "exp": "CONTR 2026 0000400251",
+      "title": "IMPLANTACIÓN DE SOLUCIÓN INTEGRAL DE PRODUCTIVIDAD  OFIMÁTICA",
+      "budget": 12901.5,
+      "initial": null,
+      "awardDates": [
+        "2026-11-24T00:00:00+0100"
+      ],
+      "formalDates": [
+        "2026-11-24T00:00:00+0100"
+      ],
+      "state": "Resuelto"
+    }
+  ],
+  "paginationComplete": false,
+  "limitation": "Filtro range ignorado en tres formatos; lectura ordenada hasta 09/11. Una duplicación de ID en paginación por offset: no se acredita instantánea íntegra."
+}

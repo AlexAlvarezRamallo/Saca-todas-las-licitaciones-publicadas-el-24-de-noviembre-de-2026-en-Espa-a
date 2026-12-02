@@ -1,6 +1,6 @@
 # Resumen para exponer
 
-Revisión del 02/12/2026. **7 incluidos, 458 excluidos y 1 pendiente**, sobre 466 candidatos del cribado amplio. Los recuentos anteriores correspondían a una revisión más pequeña.
+Revisión del 02/12/2026. **8 incluidos, 482 excluidos y 2 pendientes**, sobre 492 candidatos registrados.
 
 | Expediente | Órgano | PBL sin IVA | Alcance |
 | --- | --- | --- | --- |
@@ -11,17 +11,21 @@ Revisión del 02/12/2026. **7 incluidos, 458 excluidos y 1 pendiente**, sobre 46
 | 006_26001719 | Institut de Cultura de Barcelona | 57.953,80 € | Oficina técnica para planificar, coordinar y seguir proyectos web, aplicaciones y servicios digitales de ICUB. Analiza necesidades y requisitos, define soluciones, arquitectura e integración y valida la calidad técnica. Entrega informes, documentación funcional y técnica, cuadros de seguimiento y trazabilidad; coordina a las empresas desarrolladoras. |
 | 00301-2026/434 | Comisión Delegada de la Fundación para la Investigación Biomédica del Hospital Universitario Puerta de Hierro - Majadahonda | 3700,00 € | Diseñar e implantar una base de datos clínica longitudinal en REDCap para diez centros. Desarrollar formularios electrónicos, validaciones, lógica de ramificación, encuestas, invitaciones y recordatorios automáticos. Depurar e integrar datos históricos de Access (unos 4.000 pacientes, 20 años y 22 centros), configurar trazabilidad y auditoría, validar y ofrecer soporte de implantación y exportación estadística. |
 | 310/26 | Junta de Gobierno del Ayuntamiento de Santander | 23.170,00 € | Renovar DocuWare on-premise y sus componentes documentales, Autoindex, usuarios y permisos. Incluye 50 horas de consultoría para adaptación, migración, cambios de infraestructura, revisión de configuraciones e integraciones existentes, y verificación posterior de continuidad. No exige crear una aplicación nueva. |
+| 202601194 | Ayuntamiento de Barakaldo-Alcalde | 34.710,75 € | Ampliar el CCTV de las rampas de Andikollano, conectarlo con la Policía Local e integrarlo con HIKCENTRAL. Instalar grabador y cámaras con análisis de IA, lectura de matrículas y clasificación mediante aprendizaje profundo. Incorporar 14 licencias de canal con búsqueda de vídeo por texto libre, configurar grabación, usuarios y permisos, integrar el sistema y entregar pruebas y documentación. |
 
-El filtro es anuncio inicial del 24/11/2026 y presupuesto total sin IVA estrictamente inferior a 70.000 €. El VEC y el importe con IVA se conservan aparte.
+El filtro es anuncio inicial del 24/11/2026 y PBL total sin IVA estrictamente inferior a 70.000 €. El importe con IVA y el VEC se conservan aparte.
 
-Se incluyen como relacionadas las prestaciones de implantación, migración personalizada, adaptación/evolución y definición técnica de software acreditadas en los pliegos. Calvià, Burgos, Santander e ICUB no deben presentarse como encargos de crear una aplicación completamente nueva. Las simples licencias o el hardware no entran.
+El alcance declarado incluye trabajos relacionados con implantación, migración personalizada, adaptación/evolución, definición técnica de software e integración de IA comercial. Calvià, Burgos, Santander e ICUB no deben presentarse como programación de una aplicación nueva. Barakaldo integra funciones comerciales de IA en el CCTV municipal y no exige entrenar un modelo propio.
 
-La búsqueda se amplió con 29 páginas estatales encadenadas, el ZIP completo de menores y el ZIP agregado. Se completaron consultas concretas en Navarra, Madrid y datos abiertos de Cataluña. Véase [cobertura de las 17 comunidades y 2 ciudades](cobertura-territorial.md).
+La segunda pasada revisó sin filtro temático los 179 ATOM conservados de los tres canales nacionales: 87.004 entradas/versiones y 4.673 IDs con publicación del día. Se completó una consulta inicial de 16 páginas y una ampliación de 51 páginas de la API vasca: 2.547 IDs únicos, 282 con primera publicación el 24, y la búsqueda del día de La Rioja, además de los contrastes anteriores. La [matriz territorial](cobertura-territorial.md) explica las rutas y límites. No se certifica una lista nacional exhaustiva.
 
-Único candidato pendiente: **AMT-2027-0009 / PcPG/2026/829652 (Invox, Galicia)**. El perfil oficial devuelve HTTP 500 y no se obtuvo el PPT. El feed también confunde aparentemente el importe neto/con IVA. No se incluye como confirmado.
+Pendientes:
 
-La lista sigue sin poder certificarse como exhaustiva: hay una comprobación documental bloqueada y no se ha acreditado la integridad de todos los históricos autonómicos. Los incluidos cumplen los filtros bajo el alcance declarado, aunque sus fichas conservan dudas contractuales.
+- **PcPG/2026/829652**: Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil. PCAP y PPT no revisados individualmente; no se presume alcance por el CPV. Perfil de Galicia no devuelve contenido útil en la nueva consulta.
+- **MM/2026/205**: Revisión de alcance: el mínimo son escenas configuradas en software de fabricantes; la mejora de tablet exige interfaz integrada y ficheros de programación. No se presume desarrollo obligatorio. Determinar si el alcance solicitado por la prueba incluye programación de control audiovisual ofrecida únicamente como mejora opcional.
 
-Ejemplos de controles: RTVA se publicó inicialmente el 25/11; FGC fue una rectificación del 24 de una convocatoria del 05/11; Gesplan fue una adjudicación publicada el 24 de un contrato adjudicado el 10/11.
+Las fichas distinguen adjudicación, formalización, rectificación y convocatoria inicial; una actualización del día no acredita una licitación nueva. Se unificó un duplicado de UGR conservando sus dos fuentes.
 
-Burgos contiene una fórmula contradictoria: el texto divide la mayor baja por la baja valorada y puede producir 200 puntos donde el máximo es 100. Se conserva y se advierte; no se corrige sin aclaración oficial. También constan discrepancias de importes, plazos y huecos de escalas en otras fichas.
+Las ambigüedades de pliego se conservan: Burgos tiene una fórmula que puede dar 200 puntos frente a un máximo de 100; Barakaldo presenta una discrepancia entre la garantía del PCAP y la del PPT. Las dudas están visibles y no se corrigen por suposición.
+
+Andalucía: consulta posterior completada con 15 páginas solapadas, 2.300 registros únicos y 14 candidatos tecnológicos descartados por fecha/tipo de publicación; ningún nuevo incluido. La consulta incluye anuncios del 24 actualizados después.

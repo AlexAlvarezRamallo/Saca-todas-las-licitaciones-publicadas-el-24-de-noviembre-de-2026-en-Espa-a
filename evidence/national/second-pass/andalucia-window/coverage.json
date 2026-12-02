@@ -1,0 +1,477 @@
+{
+  "at": "2026-12-02T17:37:00.643Z",
+  "method": "Consulta sin rango: orden descendente por última publicación e ID, páginas de 200 con 50 de solapamiento hasta cruzar al 23/11. Se revisan anuncios del 24 aunque el registro se haya actualizado después.",
+  "windowComplete": true,
+  "pages": 15,
+  "unique": 2300,
+  "day": 253,
+  "candidates": 14,
+  "limitation": "Consulta pública sin instantánea transaccional; no certifica que el organismo haya comunicado todos los anuncios ni excluye modificaciones posteriores.",
+  "logs": [
+    {
+      "page": 1,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 0,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": null,
+      "min": "2026-12-02T12:06:49+0100",
+      "max": "2026-12-02T18:28:39+0100",
+      "at": "2026-12-02T17:36:54.056Z",
+      "sha256": "bff867bcef77a2d12f5f12d0720800eb6c03c8f176ca1e3864cdb7fbb5753d54"
+    },
+    {
+      "page": 2,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 150,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-12-02T08:46:14+0100",
+      "max": "2026-12-02T12:50:44+0100",
+      "at": "2026-12-02T17:36:54.681Z",
+      "sha256": "ebe5b0b1af7bc831849ba0cf0e184013a268810b8aed30e97d4872f93f98ab34"
+    },
+    {
+      "page": 3,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 300,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-12-01T12:50:25+0100",
+      "max": "2026-12-02T09:43:57+0100",
+      "at": "2026-12-02T17:36:55.136Z",
+      "sha256": "83760d2e570efa2ab773f8ebbad45019bcacbdc8ded642cd2f382eecb4510b04"
+    },
+    {
+      "page": 4,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 450,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-12-01T09:39:27+0100",
+      "max": "2026-12-01T13:45:46+0100",
+      "at": "2026-12-02T17:36:55.542Z",
+      "sha256": "1934d1d760a41249103e3f41afd056f093c46da711e63040f4d371e5a1715c30"
+    },
+    {
+      "page": 5,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 600,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-30T14:14:41+0100",
+      "max": "2026-12-01T11:18:17+0100",
+      "at": "2026-12-02T17:36:55.938Z",
+      "sha256": "ccf8ad4784069164df85433b7d7a7a93501a0b940f1e64f624ff342da1cc0a1c"
+    },
+    {
+      "page": 6,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 750,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-30T11:30:58+0100",
+      "max": "2026-11-30T18:44:33+0100",
+      "at": "2026-12-02T17:36:56.456Z",
+      "sha256": "f48bdc2519433dee84f1cdd0d6a864a8c61f13a9d0a99f40b31b3fe71aa7f6e1"
+    },
+    {
+      "page": 7,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 900,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-27T14:22:00+0100",
+      "max": "2026-11-30T12:32:33+0100",
+      "at": "2026-12-02T17:36:57.073Z",
+      "sha256": "ebbcadaa15da3f0e092da251c8850af1f629219fc81d49e6a751191af2bfd8e2"
+    },
+    {
+      "page": 8,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1050,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-27T10:39:10+0100",
+      "max": "2026-11-30T08:43:23+0100",
+      "at": "2026-12-02T17:36:57.533Z",
+      "sha256": "fe6a4f618518dcff05853d25ba5354c1cd1a4faa77646d2b9e5bab0a2131fe7e"
+    },
+    {
+      "page": 9,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1200,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-26T13:36:27+0100",
+      "max": "2026-11-27T12:15:27+0100",
+      "at": "2026-12-02T17:36:58.014Z",
+      "sha256": "b291dc914349c30aafd1da4191039aa9aab4bb60e1f213435fd5789ef51ca615"
+    },
+    {
+      "page": 10,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1350,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-26T10:01:45+0100",
+      "max": "2026-11-26T14:51:56+0100",
+      "at": "2026-12-02T17:36:58.391Z",
+      "sha256": "44a434f6a90032eb308ba08b7a092edeb8b26f2250932d4b94b8cc307d7980cd"
+    },
+    {
+      "page": 11,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1500,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-25T13:59:04+0100",
+      "max": "2026-11-26T11:42:09+0100",
+      "at": "2026-12-02T17:36:58.912Z",
+      "sha256": "0f6cc4c11e0d332392d4780a91923b6b98f8f41a16c6ddb2535531486cd0401f"
+    },
+    {
+      "page": 12,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1650,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-25T09:35:29+0100",
+      "max": "2026-11-26T06:33:23+0100",
+      "at": "2026-12-02T17:36:59.419Z",
+      "sha256": "46a1c47079d416f73f3ebaf5333c35acedff646a3445c13623f7440af9734f4e"
+    },
+    {
+      "page": 13,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1800,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-24T13:27:29+0100",
+      "max": "2026-11-25T11:33:32+0100",
+      "at": "2026-12-02T17:36:59.930Z",
+      "sha256": "79a70be791c458a260391563843f4e6e7ba442cd576ea99e27cd13610a9f6b87"
+    },
+    {
+      "page": 14,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 1950,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-24T09:05:54+0100",
+      "max": "2026-11-24T14:25:50+0100",
+      "at": "2026-12-02T17:37:00.294Z",
+      "sha256": "b07a6551ea5cc2a1519407d4aa46dda9505851b9274250f41d2c6c6b702ff9ea"
+    },
+    {
+      "page": 15,
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "query": {
+        "track_total_hits": true,
+        "size": 200,
+        "from": 2100,
+        "sort": [
+          {
+            "fechaPublicacion": "desc"
+          },
+          {
+            "idExpediente": "desc"
+          }
+        ],
+        "query": {
+          "match_all": {}
+        }
+      },
+      "total": {
+        "value": 956627,
+        "relation": "eq"
+      },
+      "received": 200,
+      "unique": 200,
+      "overlap": 50,
+      "min": "2026-11-23T13:19:30+0100",
+      "max": "2026-11-24T11:04:19+0100",
+      "at": "2026-12-02T17:37:00.640Z",
+      "sha256": "f4c05e188589a2cb48ce9c75bebfcc582df3a80ddf523b89c4b699c1e5266832"
+    }
+  ]
+}

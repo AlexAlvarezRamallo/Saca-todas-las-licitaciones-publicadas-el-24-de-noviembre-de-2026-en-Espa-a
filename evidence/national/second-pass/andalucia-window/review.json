@@ -1,0 +1,184 @@
+{
+  "at": "2026-12-02T17:38:05.399Z",
+  "method": "Consulta sin rango: orden descendente por última publicación e ID, páginas de 200 con 50 de solapamiento hasta cruzar al 23/11. Se revisan anuncios del 24 aunque el registro se haya actualizado después.",
+  "assessment": [
+    {
+      "id": 1022143,
+      "expediente": "CONTR 2026 0000185738",
+      "title": "SISTEMA INTEGRAL LONGITUDINAL DE BASE EMPRESARIAL (SILBE)",
+      "candidateId": "recheck-ag-34",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1022143",
+      "status": "excluido",
+      "initial": "2026-10-20",
+      "awardDates": [],
+      "reason": "Convocatoria inicial del 2026-10-20, anterior al día solicitado."
+    },
+    {
+      "id": 1036313,
+      "expediente": "EXPT26-00040",
+      "title": "IMPLANTACIÓN DEL ERP MICROSOFT DYNAMICS 365 BUSINESS CENTRAL",
+      "candidateId": "recheck-ag-6",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036313",
+      "status": "excluido",
+      "initial": "2026-11-06",
+      "awardDates": [],
+      "reason": "Convocatoria inicial del 2026-11-06, anterior al día solicitado."
+    },
+    {
+      "id": 775703,
+      "expediente": "CONTR 2025 0000111770",
+      "title": "Servicio de mantenimiento de la licencia del producto software para el diagnóstico por imagen del Servicio Andaluz de Salud. 806/2024 CCA: +6.CD32+SS",
+      "candidateId": "second-andalucia-775703",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703",
+      "status": "excluido",
+      "initial": "2025-02-06",
+      "awardDates": [
+        "2025-05-26T00:00:00+0200"
+      ],
+      "reason": "Convocatoria inicial del 2025-02-06, anterior al día solicitado."
+    },
+    {
+      "id": 623412,
+      "expediente": "2023/000747",
+      "title": "SERVICIO DE MANTENIMIENTO REMOTO ONLINE PARA DAR SOPORTE AL SISTEMA DE VIGILANCIA Y PROSPECTIVA DEL ENTORNO",
+      "candidateId": "second-andalucia-623412",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412",
+      "status": "excluido",
+      "initial": "2023-12-04",
+      "awardDates": [
+        "2024-02-26T00:00:00+0100"
+      ],
+      "reason": "Convocatoria inicial del 2023-12-04, anterior al día solicitado."
+    },
+    {
+      "id": 1039245,
+      "expediente": "CONTR 2026 0000348323",
+      "title": "Pedido 309  Envío datos sensores ensayos",
+      "candidateId": "second-andalucia-1039245",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-10-07T00:00:00+0200"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    },
+    {
+      "id": 432274,
+      "expediente": "EXPT22-00008",
+      "title": "Ampliación de Entornos Virtuales",
+      "candidateId": "second-andalucia-432274",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274",
+      "status": "excluido",
+      "initial": "2022-09-21",
+      "awardDates": [
+        "2022-11-30T00:00:00+0100"
+      ],
+      "reason": "Convocatoria inicial del 2022-09-21, anterior al día solicitado."
+    },
+    {
+      "id": 1039200,
+      "expediente": "EXPT26-00118",
+      "title": "Servicios del programa de publicación de aplicaciones para dispositivos iOS",
+      "candidateId": "second-andalucia-1039200",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-11-23T00:00:00+0100"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    },
+    {
+      "id": 1034719,
+      "expediente": "CF050-26-036",
+      "title": "Adquisición de webcam para Oficinas Centrales de VEIASA",
+      "candidateId": "second-andalucia-1034719",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-11-24T09:55:00+0100"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    },
+    {
+      "id": 1035270,
+      "expediente": "CONTR 2026 0000343914",
+      "title": "Actualización del sistema de control de varas de las maniobras sala A TC",
+      "candidateId": "recheck-ag-72",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270",
+      "status": "excluido",
+      "initial": "2026-10-29",
+      "awardDates": [
+        "2026-11-24T09:01:16+0100"
+      ],
+      "reason": "Convocatoria inicial del 2026-10-29, anterior al día solicitado."
+    },
+    {
+      "id": 1013582,
+      "expediente": "CONTR 2026 0000238644",
+      "title": "SERVICIO MEDIOS DE PAGO ELECTR. A FAVOR JUNTA DE ANDALUCÍA",
+      "candidateId": "recheck-ag-73",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582",
+      "status": "excluido",
+      "initial": "2026-10-02",
+      "awardDates": [
+        "2026-11-23T08:10:58+0100"
+      ],
+      "reason": "Convocatoria inicial del 2026-10-02, anterior al día solicitado."
+    },
+    {
+      "id": 1037121,
+      "expediente": "B0210IR1026-0442",
+      "title": "Adquisición de material de informática",
+      "candidateId": "second-andalucia-1037121",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-11-23T12:00:00+0100"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    },
+    {
+      "id": 1039133,
+      "expediente": "CONTR 2026 0000331445",
+      "title": "Participación en un encuentro sobre cultura digital en actividades de IAAPV",
+      "candidateId": "second-andalucia-1039133",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-11-17T00:00:00+0100"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    },
+    {
+      "id": 1014571,
+      "expediente": "26_11_L1_34",
+      "title": "2023/140 - UGC Análisis Clínicos y Microbiología. Hospital Infanta Elena",
+      "candidateId": "recheck-ag-81",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-10-20T11:00:00+0200"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    },
+    {
+      "id": 1039149,
+      "expediente": "CONTR 2026 0000400251",
+      "title": "IMPLANTACIÓN DE SOLUCIÓN INTEGRAL DE PRODUCTIVIDAD  OFIMÁTICA",
+      "candidateId": "second-andalucia-1039149",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149",
+      "status": "excluido",
+      "initial": null,
+      "awardDates": [
+        "2026-11-24T00:00:00+0100"
+      ],
+      "reason": "Publicación de contrato resuelto con adjudicación/formalización registrada; sin CONTNOT inicial del 24."
+    }
+  ]
+}

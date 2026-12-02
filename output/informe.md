@@ -2,9 +2,9 @@
 
 Fecha objetivo: **2026-11-24**. Consulta: **02/12/2026**.
 
-**7 incluido · 458 excluidos · 1 pendientes. Cobertura incompleta.**
+**8 incluido · 482 excluidos · 2 pendientes. Cobertura incompleta.**
 
-No se acredita una lista exhaustiva ni ausencia de otras coincidencias. Se completaron el procesamiento del archivo mensual agregado y una consulta concreta de datos abiertos catalana; la cobertura territorial nacional sigue incompleta. Los descartes documentales sí se han cerrado en los casos indicados.
+No se acredita una lista exhaustiva ni ausencia de otras coincidencias. Se procesaron los canales nacionales conservados, una segunda pasada sin filtro temático y consultas concretas autonómicas; la cobertura territorial nacional sigue sin certificación exhaustiva. Los descartes documentales sí se han cerrado en los casos indicados.
 
 ## Metodología
 
@@ -25,6 +25,8 @@ No se acredita una lista exhaustiva ni ausencia de otras coincidencias. Se compl
 - Contratos menores alojados: ZIP mensual procesado íntegramente (98 ATOM, 48.603 entradas/versiones). Cribado CPV 48/72 y texto amplio; los códigos DOC_CN retrospectivos se contrastan con fechas de adjudicación previas.
 - Alcance relacionado: además de programación directa, se incluyen prestaciones técnicas de definición, implantación, migración personalizada y adaptación/evolución de software acreditadas en PPT. Se identifican expresamente Calvià, Burgos, Santander e ICUB para no confundirlos con desarrollo de aplicaciones nuevas.
 - Navarra: buscador oficial del 24/11 sin limitar a plazo abierto, cuatro anuncios, ninguno de objeto tecnológico relevante. Madrid: consulta de convocatorias con fechas ISO 2026-11-24, cuatro resultados, ninguno del ámbito; el formato dd/mm/yyyy produjo resultados incorrectos y se descartó.
+- Segunda pasada sin filtro temático sobre los 179 ATOM conservados de los tres canales nacionales; 87.004 entradas/versiones y 4.673 IDs con publicación del día. No se equiparan publicaciones y convocatorias iniciales.
+- La integración de funciones comerciales de IA se incluye si el PPT exige trabajos de implantación e integración, aunque no obligue a entrenar un modelo propio. Se distingue de licencias aisladas o capacidades del producto sin esos trabajos. Las mejoras opcionales de programación se mantienen para revisión de alcance.
 
 ## Limitaciones
 
@@ -35,6 +37,10 @@ No se acredita una lista exhaustiva ni ausencia de otras coincidencias. Se compl
 - La ventana estatal del día y el ZIP de menores ahora están procesados. No equivalen por sí solos a certificación de recepción íntegra de todas las plataformas ni de todos sus históricos.
 - Galicia PcPG/2026/829652: perfil oficial con HTTP 500, cuerpo vacío y error JavaScript. Sigue pendiente el PPT y la distinción de importes del feed; no se presenta como incluido confirmado.
 - Las consultas autonómicas completas se refieren a los filtros concretos documentados. Para el resto de territorios se acredita el canal estatal/agregado consultado, sin inventar comprobaciones independientes.
+- Cabecera placsp en contrataciondelestado.es consultada 2026-12-02T17:24:00.063Z: feedUpdated 2026-11-30T20:15:26.312+01:00; no se presume más actual que esa fecha.
+- Cabecera placsp en contrataciondelsectorpublico.gob.es consultada 2026-12-02T17:24:00.067Z: feedUpdated 2026-11-30T20:15:26.312+01:00; no se presume más actual que esa fecha.
+- Cabecera agregadas en contrataciondelestado.es consultada 2026-12-02T17:24:05.262Z: feedUpdated 2026-12-02T03:00:49.782+01:00; no se presume más actual que esa fecha.
+- Cabecera agregadas en contrataciondelsectorpublico.gob.es consultada 2026-12-02T17:24:05.262Z: feedUpdated 2026-12-02T03:00:49.782+01:00; no se presume más actual que esa fecha.
 
 ## Cobertura de fuentes
 
@@ -57,6 +63,10 @@ No se acredita una lista exhaustiva ni ausencia de otras coincidencias. Se compl
 | PLACSP menores — noviembre completo / España / menores alojados | completa | 98 ATOM; 48603 entradas/versiones; 132 candidatos distintos. https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip | Canal de menores alojados, separado de las plataformas agregadas. | No demuestra cobertura íntegra de menores publicados únicamente en portales autonómicos. |
 | Navarra: buscador oficial del 24/11 / Navarra / anuncios de licitación | completa | Cuatro anuncios; paginación agotada; ningún objeto relevante tras leer los cuatro. https://hacienda.navarra.es/sicpportal/mtoBuscadorAnuncios.aspx | Consulta independiente del canal agregado. | Solo anuncios y filtro descritos, no una auditoría de todos los documentos del portal. |
 | Madrid: convocatorias del 24/11 / Comunidad de Madrid / portal | completa | Cuatro resultados, una página; ningún objeto relevante. Fechas ISO contrastadas. https://contratos-publicos.comunidad.madrid/contratos?tipo_publicacion=4&createddate=2026-11-24&createddate_1=2026-11-24 | Consulta independiente; otras entidades madrileñas también aparecen en PLACSP. | Solo convocatorias del portal con el filtro indicado; no sustituye PLACSP ni menores. |
+| API REST oficial de contratación de Euskadi / País Vasco | completa | 16/16 páginas, 780 registros de ventana 23–25/11; se filtra el día 24 en los valores realmente recibidos. https://api.euskadi.eus/procurements/contracting-notices | Contraste independiente de anuncios y menores de la plataforma vasca. | firstPublicationDate puede corresponder a publicación inicial de adjudicación directa. No equivale por sí sola a anuncio inicial de licitación. |
+| Buscador oficial de La Rioja / La Rioja | completa | Todas las fases, sin CPV ni texto, publicación/adjudicación del 24/11: 4/4 expedientes en una página. https://ias1.larioja.org/cex/sistemas/coe/perfil/exp_ini.jsp | Consulta independiente del buscador enlazado desde el portal oficial. | La selección incluye adjudicaciones y anulaciones, que no se convierten en convocatorias iniciales. |
+| API Euskadi: contraste ampliado hasta diciembre / País Vasco | completa | 51/51 páginas; 2547 registros únicos; 282 con firstPublicationDate exactamente 24/11. https://api.euskadi.eus/procurements/contracting-notices | Consulta independiente ampliada para recuperar anuncios del 24 actualizados después del 25. | Primera publicación no significa convocatoria: se conserva estado y procedimiento. Adjudicaciones directas diferenciadas. |
+| Portal andaluz: ventana completa con solapamiento / Andalucía | completa | 15 páginas de 200 con 50 de solapamiento comprobado en cada transición: 2.300 registros únicos hasta cruzar al 23/11. 253 registros con algún anuncio del 24 y 14 candidatos tecnológicos revisados. https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/buscador-general | Contraste independiente del archivo agregado; recuperación por ventana descendente sin depender del rango ignorado. | Sin instantánea transaccional; no certifica que el organismo haya comunicado todos los anuncios. Los 253 incluyen publicaciones posteriores de contratos anteriores. |
 
 ## Registro de búsquedas de cobertura
 
@@ -64,46 +74,54 @@ Páginas [1] significa primera respuesta indexada revisada; no una página del b
 
 | ID | Fuente | Pasada | Consulta | Canal / fecha | Páginas | Paginación completa | Candidatos registrados | Errores |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Q01 | placsp | 1 | site:contrataciondelestado.es "24/11/2026" software | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q02 | placsp | 1 | "24/11/2026" licitación desarrollo software web inteligencia artificial | descubrimiento web general / 2026-12-02 | 1 | no | 1 / ugr-114 | Sin error registrado; cobertura parcial |
-| Q03 | placsp | 1 | "24 de noviembre de 2026" licitación software | descubrimiento web general / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q04 | catalunya | 1 | site:contractaciopublica.cat "24/11/2026" ("desenvolupament" OR "web") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 3 / blanes, csuc-e2688, vall-hebron | Sin error registrado; cobertura parcial |
-| Q05 | euskadi | 1 | site:contratacion.euskadi.eus "24/11/2026" software | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 1 / ejie-154 | Sin error registrado; cobertura parcial |
-| Q06 | galicia | 1 | site:contratosdegalicia.gal "24-11-2026" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q07 | placsp | 1 | site:contrataciondelestado.es "24/11/2026" "722" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q08 | galicia | 1 | site:contratosdegalicia.gal "24/11/2026" software | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q09 | andalucia | 1 | site:juntadeandalucia.es "24/11/2026" "software" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q10 | euskadi | 1 | site:contratacion.euskadi.eus "24/11/2026" "desarrollo" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q11 | placsp | 1 | "24/11/2026" "desarrollo" "licitación" "60.000" | descubrimiento web general / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q12 | placsp | 1 | "24/11/2026" "web" "licitación" "presupuesto" | descubrimiento web general / 2026-12-02 | 1 | no | 1 / pv-962 | Sin error registrado; cobertura parcial |
-| Q13 | placsp | 1 | "24/11/2026" "inteligencia artificial" "licitación" España | descubrimiento web general / 2026-12-02 | 1 | no | 1 / ugr-114 | Sin error registrado; cobertura parcial |
-| Q14 | galicia | 1 | site:contratosdegalicia.gal "24/11/2026" "desenvolvemento" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q15 | placsp | 2 | "24/11/2026" "desarrollo web" licitación | descubrimiento web general / 2026-12-02 | 1 | no | 1 / gesplan-lead | Sin error registrado; cobertura parcial |
-| Q16 | galicia | 2 | site:contratosdegalicia.gal "24/11/2026" ("software" OR "web" OR "intelixencia") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q17 | madrid | 2 | site:contratos-publicos.comunidad.madrid "24/11/2026" ("desarrollo" OR "software") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q18 | navarra | 2 | site:contrataciones.navarra.es "24/11/2026" ("web" OR "software" OR "inteligencia") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q19 | andalucia | 2 | site:juntadeandalucia.es "24/11/2026" ("desarrollo de software" OR "desarrollo web" OR "inteligencia artificial") licitación | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 1 / rtva-404035 | Sin error registrado; cobertura parcial |
-| Q20 | catalunya | 2 | site:contractaciopublica.cat "24/11/2026" "desenvolupament" "Pressupost base" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q21 | catalunya | 2 | site:contractaciopublica.cat "24/11/2026" "desenvolupament" "licitació" "sense IVA" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q22 | euskadi | 2 | site:contratacion.euskadi.eus "24/11/2026" ("programación" OR "adimen" OR "web") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q23 | galicia | 2 | site:contratosdegalicia.gal "24-11-2026" ("web" OR "software") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q24 | placsp | 2 | "24/11/2026" "aplicación" "licitación" "presupuesto" España | descubrimiento web general / 2026-12-02 | 1 | no | 2 / burgos-lead, calvia-lead | Sin error registrado; cobertura parcial |
-| Q25 | catalunya | 2 | site:contractaciopublica.cat "24/11/2026" "intel·ligència artificial" "licitació" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q26 | placsp | 2 | site:contrataciondelestado.es "24-11-2026" "web" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado; cobertura parcial |
-| Q27 | placsp | 2 | "24/11/2026" licitación ("72262000" OR "72230000" OR "72413000") | descubrimiento web general / 2026-12-02 | 1 | no | 2 / ugr-106, mobility-2026-02 | Sin error registrado; cobertura parcial |
-| Q28 | euskadi | 2 | site:contratacion.euskadi.eus "Mobility Lab" "24/11/2026" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 1 / mobility-2026-02 | Sin error registrado; cobertura parcial |
+| Q01 | placsp | 1 | site:contrataciondelestado.es "24/11/2026" software | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q02 | placsp | 1 | "24/11/2026" licitación desarrollo software web inteligencia artificial | descubrimiento web general / 2026-12-02 | 1 | no | 1 / ugr-114 | Sin error registrado en esta consulta |
+| Q03 | placsp | 1 | "24 de noviembre de 2026" licitación software | descubrimiento web general / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q04 | catalunya | 1 | site:contractaciopublica.cat "24/11/2026" ("desenvolupament" OR "web") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 3 / blanes, csuc-e2688, vall-hebron | Sin error registrado en esta consulta |
+| Q05 | euskadi | 1 | site:contratacion.euskadi.eus "24/11/2026" software | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 1 / ejie-154 | Sin error registrado en esta consulta |
+| Q06 | galicia | 1 | site:contratosdegalicia.gal "24-11-2026" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q07 | placsp | 1 | site:contrataciondelestado.es "24/11/2026" "722" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q08 | galicia | 1 | site:contratosdegalicia.gal "24/11/2026" software | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q09 | andalucia | 1 | site:juntadeandalucia.es "24/11/2026" "software" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q10 | euskadi | 1 | site:contratacion.euskadi.eus "24/11/2026" "desarrollo" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q11 | placsp | 1 | "24/11/2026" "desarrollo" "licitación" "60.000" | descubrimiento web general / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q12 | placsp | 1 | "24/11/2026" "web" "licitación" "presupuesto" | descubrimiento web general / 2026-12-02 | 1 | no | 1 / pv-962 | Sin error registrado en esta consulta |
+| Q13 | placsp | 1 | "24/11/2026" "inteligencia artificial" "licitación" España | descubrimiento web general / 2026-12-02 | 1 | no | 1 / ugr-114 | Sin error registrado en esta consulta |
+| Q14 | galicia | 1 | site:contratosdegalicia.gal "24/11/2026" "desenvolvemento" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q15 | placsp | 2 | "24/11/2026" "desarrollo web" licitación | descubrimiento web general / 2026-12-02 | 1 | no | 1 / gesplan-lead | Sin error registrado en esta consulta |
+| Q16 | galicia | 2 | site:contratosdegalicia.gal "24/11/2026" ("software" OR "web" OR "intelixencia") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q17 | madrid | 2 | site:contratos-publicos.comunidad.madrid "24/11/2026" ("desarrollo" OR "software") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q18 | navarra | 2 | site:contrataciones.navarra.es "24/11/2026" ("web" OR "software" OR "inteligencia") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q19 | andalucia | 2 | site:juntadeandalucia.es "24/11/2026" ("desarrollo de software" OR "desarrollo web" OR "inteligencia artificial") licitación | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 1 / rtva-404035 | Sin error registrado en esta consulta |
+| Q20 | catalunya | 2 | site:contractaciopublica.cat "24/11/2026" "desenvolupament" "Pressupost base" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q21 | catalunya | 2 | site:contractaciopublica.cat "24/11/2026" "desenvolupament" "licitació" "sense IVA" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q22 | euskadi | 2 | site:contratacion.euskadi.eus "24/11/2026" ("programación" OR "adimen" OR "web") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q23 | galicia | 2 | site:contratosdegalicia.gal "24-11-2026" ("web" OR "software") | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q24 | placsp | 2 | "24/11/2026" "aplicación" "licitación" "presupuesto" España | descubrimiento web general / 2026-12-02 | 1 | no | 2 / burgos-lead, calvia-lead | Sin error registrado en esta consulta |
+| Q25 | catalunya | 2 | site:contractaciopublica.cat "24/11/2026" "intel·ligència artificial" "licitació" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q26 | placsp | 2 | site:contrataciondelestado.es "24-11-2026" "web" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 0 /  | Sin error registrado en esta consulta |
+| Q27 | placsp | 2 | "24/11/2026" licitación ("72262000" OR "72230000" OR "72413000") | descubrimiento web general / 2026-12-02 | 1 | no | 2 / ugr-106, mobility-2026-02 | Sin error registrado en esta consulta |
+| Q28 | euskadi | 2 | site:contratacion.euskadi.eus "Mobility Lab" "24/11/2026" | buscador web sobre dominio oficial / 2026-12-02 | 1 | no | 1 / mobility-2026-02 | Sin error registrado en esta consulta |
 | Q29 | placsp | 2 | https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | feed oficial / 2026-12-02 | ninguna | no | 0 /  | Timeout tras 15 segundos; no se recibió página. |
 | Q30 | agregadas | 2 | https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom | feed oficial / 2026-12-02 | ninguna | no | 0 /  | Timeout tras 15 segundos; no se recibió página. |
 | Q31 | placsp | 2 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | feed oficial / 2026-12-02 | 1 | no | 2 / selae-336, selae-301 | Raíz recibida: 183 entradas; next agotó 15 s. Cabecera actualizada 30/11/2026. No se alcanzó la ventana del 24/11. |
 | Q32 | agregadas | 2 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom | feed oficial / 2026-12-02 | 1 | no | 0 /  | Raíz recibida: 161 entradas; next agotó 15 s. No se alcanzó la ventana del 24/11. |
-| recheck-rtva | andalucia | 2 | numeroExpediente 404035; todos los procedimientos, incluidos menores | Buscador oficial: 1 resultado; perfil de expediente contrastado. Completa solo esta consulta puntual. / 2026-12-02 | 1 | sí | 1 / rtva-404035 | Sin error registrado; cobertura parcial |
-| recheck-archive | placsp-agregadas-mensual | 2 | Todos los 52 ATOM del ZIP; publicación 24/11 y CPV 48/72 o software/programari/programación/desarrollo/desenvolup/web/portal/aplicación/IA/digital/informática. | ZIP oficial; 24.245 entradas/versiones procesadas / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52 | sí | 102 / recheck-ag-1, recheck-ag-2, recheck-ag-3, recheck-ag-4, recheck-ag-5, recheck-ag-6, recheck-ag-7, recheck-ag-8, recheck-ag-9, recheck-ag-10, recheck-ag-11, vall-hebron, recheck-ag-12, recheck-ag-13, recheck-ag-14, recheck-ag-15, recheck-ag-16, recheck-ag-17, recheck-ag-18, recheck-ag-19, recheck-ag-20, recheck-ag-21, recheck-ag-22, recheck-ag-23, recheck-ag-24, recheck-ag-25, recheck-ag-26, ejie-154, pv-962, recheck-ag-27, recheck-ag-28, recheck-ag-29, recheck-ag-30, recheck-ag-31, recheck-ag-32, recheck-ag-33, recheck-ag-34, recheck-ag-35, recheck-ag-36, recheck-ag-37, recheck-ag-38, recheck-ag-39, recheck-ag-40, recheck-ag-41, recheck-ag-42, recheck-ag-43, recheck-ag-44, recheck-ag-45, recheck-ag-46, recheck-ag-47, recheck-ag-48, mobility-2026-02, recheck-ag-49, recheck-ag-50, recheck-ag-51, recheck-ag-52, recheck-ag-53, recheck-ag-54, recheck-ag-55, recheck-ag-56, recheck-ag-57, recheck-ag-58, recheck-ag-59, recheck-ag-60, recheck-ag-61, recheck-ag-62, recheck-ag-63, recheck-ag-64, recheck-ag-65, recheck-ag-66, recheck-ag-67, recheck-ag-68, recheck-ag-69, recheck-ag-70, recheck-ag-71, recheck-ag-72, recheck-ag-73, recheck-ag-74, recheck-ag-75, recheck-ag-76, recheck-ag-77, recheck-ag-78, recheck-ag-79, recheck-ag-80, recheck-ag-81, recheck-ag-82, recheck-ag-83, recheck-ag-84, recheck-ag-85, recheck-ag-86, recheck-ag-87, recheck-ag-88, recheck-ag-89, recheck-ag-90, recheck-ag-91, recheck-ag-92, recheck-ag-93, recheck-ag-94, recheck-ag-95, recheck-ag-96, recheck-ag-97, recheck-ag-98 | Sin error registrado; cobertura parcial |
-| recheck-cat | cat-open-day | 2 | data_publicacio_anunci >= 2026-11-24T00:00:00 AND < 2026-11-25T00:00:00; sin restricción CPV inicial; cribado posterior amplio. | Socrata oficial: count 257, limit 500, offset 0, recibidas 257 / 2026-12-02 | 1 | sí | 19 / recheck-ag-43, recheck-ag-60, recheck-ag-64, recheck-ag-44, recheck-ag-38, recheck-ag-46, recheck-cat-99, recheck-ag-63, recheck-ag-97, recheck-cat-100, recheck-ag-45, recheck-cat-101, recheck-ag-42, recheck-ag-39, recheck-cat-102, recheck-cat-103, recheck-cat-104, recheck-cat-105, recheck-ag-96 | Sin error registrado; cobertura parcial |
+| recheck-rtva | andalucia | 2 | numeroExpediente 404035; todos los procedimientos, incluidos menores | Buscador oficial: 1 resultado; perfil de expediente contrastado. Completa solo esta consulta puntual. / 2026-12-02 | 1 | sí | 1 / rtva-404035 | Sin error registrado en esta consulta |
+| recheck-archive | placsp-agregadas-mensual | 2 | Todos los 52 ATOM del ZIP; publicación 24/11 y CPV 48/72 o software/programari/programación/desarrollo/desenvolup/web/portal/aplicación/IA/digital/informática. | ZIP oficial; 24.245 entradas/versiones procesadas / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52 | sí | 102 / recheck-ag-1, recheck-ag-2, recheck-ag-3, recheck-ag-4, recheck-ag-5, recheck-ag-6, recheck-ag-7, recheck-ag-8, recheck-ag-9, recheck-ag-10, recheck-ag-11, vall-hebron, recheck-ag-12, recheck-ag-13, recheck-ag-14, recheck-ag-15, recheck-ag-16, recheck-ag-17, recheck-ag-18, recheck-ag-19, recheck-ag-20, recheck-ag-21, recheck-ag-22, recheck-ag-23, recheck-ag-24, recheck-ag-25, recheck-ag-26, ejie-154, pv-962, recheck-ag-27, recheck-ag-28, recheck-ag-29, recheck-ag-30, recheck-ag-31, recheck-ag-32, recheck-ag-33, recheck-ag-34, recheck-ag-35, recheck-ag-36, recheck-ag-37, recheck-ag-38, recheck-ag-39, recheck-ag-40, recheck-ag-41, recheck-ag-42, recheck-ag-43, recheck-ag-44, recheck-ag-45, recheck-ag-46, recheck-ag-47, recheck-ag-48, mobility-2026-02, recheck-ag-49, recheck-ag-50, recheck-ag-51, recheck-ag-52, recheck-ag-53, recheck-ag-54, recheck-ag-55, recheck-ag-56, recheck-ag-57, recheck-ag-58, recheck-ag-59, recheck-ag-60, recheck-ag-61, recheck-ag-62, recheck-ag-63, recheck-ag-64, recheck-ag-65, recheck-ag-66, recheck-ag-67, recheck-ag-68, recheck-ag-69, recheck-ag-70, recheck-ag-71, recheck-ag-72, recheck-ag-73, recheck-ag-74, recheck-ag-75, recheck-ag-76, recheck-ag-77, recheck-ag-78, recheck-ag-79, recheck-ag-80, recheck-ag-81, recheck-ag-82, recheck-ag-83, recheck-ag-84, recheck-ag-85, recheck-ag-86, recheck-ag-87, recheck-ag-88, recheck-ag-89, recheck-ag-90, recheck-ag-91, recheck-ag-92, recheck-ag-93, recheck-ag-94, recheck-ag-95, recheck-ag-96, recheck-ag-97, recheck-ag-98 | Sin error registrado en esta consulta |
+| recheck-cat | cat-open-day | 2 | data_publicacio_anunci >= 2026-11-24T00:00:00 AND < 2026-11-25T00:00:00; sin restricción CPV inicial; cribado posterior amplio. | Socrata oficial: count 257, limit 500, offset 0, recibidas 257 / 2026-12-02 | 1 | sí | 19 / recheck-ag-43, recheck-ag-60, recheck-ag-64, recheck-ag-44, recheck-ag-38, recheck-ag-46, recheck-cat-99, recheck-ag-63, recheck-ag-97, recheck-cat-100, recheck-ag-45, recheck-cat-101, recheck-ag-42, recheck-ag-39, recheck-cat-102, recheck-cat-103, recheck-cat-104, recheck-cat-105, recheck-ag-96 | Sin error registrado en esta consulta |
 | recheck-eu | eu-open-recent | 2 | JSON completo reciente; fecha 24/11 y objetos web/software/IA. | JSON oficial 524 registros / 36 del día / 2026-12-02 | 1 | no | 3 / mobility-2026-02, pv-962, recheck-ag-92 | Fuente limitada a ventana reciente |
-| state-window-completed | state-window | 2 | Toda la cadena desde cabecera hasta cruzar 23/11; anuncios 24/11 y CPV 48/72 o texto amplio multilingüe. | ATOM oficial + CRC de miembros del ZIP parcial / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29 | sí | 220 / selae-336, selae-301, national-placsp-1, national-placsp-2, national-placsp-3, national-placsp-4, national-placsp-5, national-placsp-6, national-placsp-7, national-placsp-8, national-placsp-9, national-placsp-10, national-placsp-11, national-placsp-12, national-placsp-13, national-placsp-14, national-placsp-15, national-placsp-16, national-placsp-17, national-placsp-18, national-placsp-19, national-placsp-20, national-placsp-21, national-placsp-22, national-placsp-23, national-placsp-24, national-placsp-25, national-placsp-26, national-placsp-27, national-placsp-28, national-placsp-29, national-placsp-30, burgos-lead, national-placsp-31, national-placsp-32, national-placsp-33, national-placsp-34, national-placsp-35, national-placsp-36, national-placsp-37, national-placsp-38, national-placsp-39, national-placsp-40, national-placsp-41, national-placsp-42, national-placsp-43, national-placsp-44, national-placsp-45, national-placsp-46, national-placsp-47, national-placsp-48, national-placsp-49, national-placsp-50, national-placsp-51, national-placsp-52, national-placsp-53, national-placsp-54, national-placsp-55, national-placsp-56, national-placsp-57, national-placsp-58, calvia-lead, national-placsp-59, national-placsp-60, national-placsp-61, national-placsp-62, national-placsp-63, national-placsp-64, national-placsp-65, national-placsp-66, national-placsp-67, national-placsp-68, national-placsp-69, national-placsp-70, national-placsp-71, national-placsp-72, national-placsp-73, national-placsp-74, national-placsp-75, national-placsp-76, national-placsp-77, national-placsp-78, national-placsp-79, national-placsp-80, national-placsp-81, national-placsp-82, national-placsp-83, national-placsp-84, national-placsp-85, national-placsp-86, national-placsp-87, national-placsp-88, national-placsp-89, national-placsp-90, national-placsp-91, national-placsp-92, national-placsp-93, national-placsp-94, national-placsp-95, national-placsp-96, national-placsp-97, national-placsp-98, national-placsp-99, national-placsp-100, national-placsp-101, national-placsp-102, national-placsp-103, national-placsp-104, national-placsp-105, national-placsp-106, national-placsp-107, national-placsp-108, national-placsp-109, national-placsp-110, national-placsp-111, national-placsp-112, national-placsp-113, national-placsp-114, national-placsp-115, national-placsp-116, national-placsp-117, national-placsp-118, national-placsp-119, national-placsp-120, national-placsp-121, national-placsp-122, national-placsp-123, national-placsp-124, national-placsp-125, national-placsp-126, national-placsp-127, national-placsp-128, national-placsp-129, national-placsp-130, national-placsp-131, national-placsp-132, national-placsp-133, national-placsp-134, national-placsp-135, national-placsp-136, national-placsp-137, national-placsp-138, national-placsp-139, national-placsp-140, national-placsp-141, national-placsp-142, national-placsp-143, national-placsp-144, national-placsp-145, national-placsp-146, national-placsp-147, national-placsp-148, national-placsp-149, national-placsp-150, national-placsp-151, national-placsp-152, national-placsp-153, national-placsp-154, national-placsp-155, national-placsp-156, national-placsp-157, national-placsp-158, national-placsp-159, national-placsp-160, national-placsp-161, national-placsp-162, national-placsp-163, national-placsp-164, national-placsp-165, national-placsp-166, national-placsp-167, national-placsp-168, national-placsp-169, national-placsp-170, national-placsp-171, national-placsp-172, national-placsp-173, national-placsp-174, national-placsp-175, national-placsp-176, national-placsp-177, national-placsp-178, national-placsp-179, national-placsp-180, national-placsp-181, national-placsp-182, national-placsp-183, national-placsp-184, national-placsp-185, national-placsp-186, national-placsp-187, national-placsp-188, national-placsp-189, national-placsp-190, national-placsp-191, national-placsp-192, national-placsp-193, national-placsp-194, national-placsp-195, national-placsp-196, national-placsp-197, national-placsp-198, national-placsp-199, national-placsp-200, national-placsp-201, national-placsp-202, national-placsp-203, national-placsp-204, national-placsp-205, national-placsp-206, national-placsp-207, national-placsp-208, national-placsp-209, national-placsp-210, national-placsp-211, national-placsp-212, national-placsp-213, national-placsp-214, national-placsp-215, national-placsp-216 | Sin error registrado; cobertura parcial |
-| minor-month-completed | minor-month | 2 | Todos los miembros del ZIP de noviembre; anuncio 24/11 y CPV/texto amplio. | ZIP oficial completo / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98 | sí | 132 / national-menores-217, national-menores-218, national-menores-219, national-menores-220, national-menores-221, national-menores-222, national-menores-223, national-menores-224, national-menores-225, national-menores-226, national-menores-227, gesplan-lead, national-menores-228, national-menores-229, national-menores-230, national-menores-231, national-menores-232, national-menores-233, national-menores-234, national-menores-235, national-menores-236, national-menores-237, national-menores-238, national-menores-239, national-menores-240, national-menores-241, national-menores-242, national-menores-243, national-menores-244, national-menores-245, national-menores-246, national-menores-247, national-menores-248, national-menores-249, national-menores-250, national-menores-251, national-menores-252, national-menores-253, national-menores-254, national-menores-255, national-menores-256, national-menores-257, national-menores-258, national-menores-259, national-menores-260, national-menores-261, national-menores-262, national-menores-263, national-menores-264, national-menores-265, national-menores-266, national-menores-267, national-menores-268, national-menores-269, national-menores-270, national-menores-271, national-menores-272, national-menores-273, national-menores-274, national-menores-275, national-menores-276, national-menores-277, national-menores-278, national-menores-279, national-menores-280, national-menores-281, national-menores-282, national-menores-283, national-menores-284, national-menores-285, national-menores-286, national-menores-287, national-menores-288, national-menores-289, national-menores-290, national-menores-291, national-menores-292, national-menores-293, national-menores-294, national-menores-295, national-menores-296, national-menores-297, national-menores-298, national-menores-299, national-menores-300, national-menores-301, national-menores-302, national-menores-303, national-menores-304, national-menores-305, national-menores-306, national-menores-307, national-menores-308, national-menores-309, national-menores-310, national-menores-311, national-menores-312, national-menores-313, national-menores-314, national-menores-315, national-menores-316, national-menores-317, national-menores-318, national-menores-319, national-menores-320, national-menores-321, national-menores-322, national-menores-323, national-menores-324, national-menores-325, national-menores-326, national-menores-327, national-menores-328, national-menores-329, national-menores-330, national-menores-331, national-menores-332, national-menores-333, national-menores-334, national-menores-335, national-menores-336, national-menores-337, national-menores-338, national-menores-339, national-menores-340, national-menores-341, national-menores-342, national-menores-343, national-menores-344, national-menores-345, national-menores-346, database-00301-2026-434 | Sin error registrado; cobertura parcial |
-| navarra-day-completed | navarra-day | 2 | Publicado entre 24/11/2026 y 24/11/2026; plazo abierto desmarcado; sin filtro de CPV ni texto. | Buscador oficial: cuatro anuncios examinados / 2026-12-02 | 1 | sí | 0 /  | Sin error registrado; cobertura parcial |
-| madrid-day-completed | madrid-day | 2 | tipo_publicacion=4; createddate=2026-11-24; createddate_1=2026-11-24. | Portal oficial: cuatro convocatorias examinadas / 2026-12-02 | 1 | sí | 0 /  | Sin error registrado; cobertura parcial |
+| state-window-completed | state-window | 2 | Toda la cadena desde cabecera hasta cruzar 23/11; anuncios 24/11 y CPV 48/72 o texto amplio multilingüe. | ATOM oficial + CRC de miembros del ZIP parcial / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29 | sí | 220 / selae-336, selae-301, national-placsp-1, national-placsp-2, national-placsp-3, national-placsp-4, national-placsp-5, national-placsp-6, national-placsp-7, national-placsp-8, national-placsp-9, national-placsp-10, national-placsp-11, national-placsp-12, national-placsp-13, national-placsp-14, national-placsp-15, national-placsp-16, national-placsp-17, national-placsp-18, national-placsp-19, national-placsp-20, national-placsp-21, national-placsp-22, national-placsp-23, national-placsp-24, national-placsp-25, national-placsp-26, national-placsp-27, national-placsp-28, national-placsp-29, national-placsp-30, burgos-lead, national-placsp-31, national-placsp-32, national-placsp-33, national-placsp-34, national-placsp-35, national-placsp-36, national-placsp-37, national-placsp-38, national-placsp-39, national-placsp-40, national-placsp-41, national-placsp-42, national-placsp-43, national-placsp-44, national-placsp-45, national-placsp-46, national-placsp-47, national-placsp-48, national-placsp-49, national-placsp-50, national-placsp-51, national-placsp-52, national-placsp-53, national-placsp-54, national-placsp-55, national-placsp-56, national-placsp-57, national-placsp-58, calvia-lead, national-placsp-59, national-placsp-60, national-placsp-61, national-placsp-62, national-placsp-63, national-placsp-64, national-placsp-65, national-placsp-66, national-placsp-67, national-placsp-68, national-placsp-69, national-placsp-70, national-placsp-71, national-placsp-72, national-placsp-73, national-placsp-74, national-placsp-75, national-placsp-76, national-placsp-77, national-placsp-78, national-placsp-79, national-placsp-80, national-placsp-81, national-placsp-82, national-placsp-83, national-placsp-84, national-placsp-85, national-placsp-86, national-placsp-87, national-placsp-88, national-placsp-89, national-placsp-90, national-placsp-91, national-placsp-92, national-placsp-93, national-placsp-94, national-placsp-95, national-placsp-96, national-placsp-97, national-placsp-98, national-placsp-99, national-placsp-100, national-placsp-101, national-placsp-102, national-placsp-103, national-placsp-104, national-placsp-105, national-placsp-106, national-placsp-107, national-placsp-108, national-placsp-109, national-placsp-110, national-placsp-111, national-placsp-112, national-placsp-113, national-placsp-114, national-placsp-115, national-placsp-116, national-placsp-117, national-placsp-118, national-placsp-119, national-placsp-120, national-placsp-121, national-placsp-122, national-placsp-123, national-placsp-124, national-placsp-125, national-placsp-126, national-placsp-127, national-placsp-128, national-placsp-129, national-placsp-130, national-placsp-131, national-placsp-132, national-placsp-133, ugr-114, national-placsp-135, national-placsp-136, national-placsp-137, national-placsp-138, national-placsp-139, national-placsp-140, national-placsp-141, national-placsp-142, national-placsp-143, national-placsp-144, national-placsp-145, national-placsp-146, national-placsp-147, national-placsp-148, national-placsp-149, national-placsp-150, national-placsp-151, national-placsp-152, national-placsp-153, national-placsp-154, national-placsp-155, national-placsp-156, national-placsp-157, national-placsp-158, national-placsp-159, national-placsp-160, national-placsp-161, national-placsp-162, national-placsp-163, national-placsp-164, national-placsp-165, national-placsp-166, national-placsp-167, national-placsp-168, national-placsp-169, national-placsp-170, national-placsp-171, national-placsp-172, national-placsp-173, national-placsp-174, national-placsp-175, national-placsp-176, national-placsp-177, national-placsp-178, national-placsp-179, national-placsp-180, national-placsp-181, national-placsp-182, national-placsp-183, national-placsp-184, national-placsp-185, national-placsp-186, national-placsp-187, national-placsp-188, national-placsp-189, national-placsp-190, national-placsp-191, national-placsp-192, national-placsp-193, national-placsp-194, national-placsp-195, national-placsp-196, national-placsp-197, national-placsp-198, national-placsp-199, national-placsp-200, national-placsp-201, national-placsp-202, national-placsp-203, national-placsp-204, national-placsp-205, national-placsp-206, national-placsp-207, national-placsp-208, national-placsp-209, national-placsp-210, national-placsp-211, national-placsp-212, national-placsp-213, national-placsp-214, national-placsp-215, national-placsp-216 | Sin error registrado en esta consulta |
+| minor-month-completed | minor-month | 2 | Todos los miembros del ZIP de noviembre; anuncio 24/11 y CPV/texto amplio. | ZIP oficial completo / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98 | sí | 132 / national-menores-217, national-menores-218, national-menores-219, national-menores-220, national-menores-221, national-menores-222, national-menores-223, national-menores-224, national-menores-225, national-menores-226, national-menores-227, gesplan-lead, national-menores-228, national-menores-229, national-menores-230, national-menores-231, national-menores-232, national-menores-233, national-menores-234, national-menores-235, national-menores-236, national-menores-237, national-menores-238, national-menores-239, national-menores-240, national-menores-241, national-menores-242, national-menores-243, national-menores-244, national-menores-245, national-menores-246, national-menores-247, national-menores-248, national-menores-249, national-menores-250, national-menores-251, national-menores-252, national-menores-253, national-menores-254, national-menores-255, national-menores-256, national-menores-257, national-menores-258, national-menores-259, national-menores-260, national-menores-261, national-menores-262, national-menores-263, national-menores-264, national-menores-265, national-menores-266, national-menores-267, national-menores-268, national-menores-269, national-menores-270, national-menores-271, national-menores-272, national-menores-273, national-menores-274, national-menores-275, national-menores-276, national-menores-277, national-menores-278, national-menores-279, national-menores-280, national-menores-281, national-menores-282, national-menores-283, national-menores-284, national-menores-285, national-menores-286, national-menores-287, national-menores-288, national-menores-289, national-menores-290, national-menores-291, national-menores-292, national-menores-293, national-menores-294, national-menores-295, national-menores-296, national-menores-297, national-menores-298, national-menores-299, national-menores-300, national-menores-301, national-menores-302, national-menores-303, national-menores-304, national-menores-305, national-menores-306, national-menores-307, national-menores-308, national-menores-309, national-menores-310, national-menores-311, national-menores-312, national-menores-313, national-menores-314, national-menores-315, national-menores-316, national-menores-317, national-menores-318, national-menores-319, national-menores-320, national-menores-321, national-menores-322, national-menores-323, national-menores-324, national-menores-325, national-menores-326, national-menores-327, national-menores-328, national-menores-329, national-menores-330, national-menores-331, national-menores-332, national-menores-333, national-menores-334, national-menores-335, national-menores-336, national-menores-337, national-menores-338, national-menores-339, national-menores-340, national-menores-341, national-menores-342, national-menores-343, national-menores-344, national-menores-345, national-menores-346, database-00301-2026-434 | Sin error registrado en esta consulta |
+| navarra-day-completed | navarra-day | 2 | Publicado entre 24/11/2026 y 24/11/2026; plazo abierto desmarcado; sin filtro de CPV ni texto. | Buscador oficial: cuatro anuncios examinados / 2026-12-02 | 1 | sí | 0 /  | Sin error registrado en esta consulta |
+| madrid-day-completed | madrid-day | 2 | tipo_publicacion=4; createddate=2026-11-24; createddate_1=2026-11-24. | Portal oficial: cuatro convocatorias examinadas / 2026-12-02 | 1 | sí | 0 /  | Sin error registrado en esta consulta |
+| unfiltered-national-day | Canales nacionales oficiales | 2 | Todos los registros con publicación del 24/11 sin filtro de CPV ni texto; después revisión ampliada de títulos y documentos. | 179 ATOM, CRC ZIP y SHA de cadena ATOM; 87.004 entradas/versiones, 4.673 IDs con publicación del día. / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179 | sí | 30 / second-20997586, second-20997587, second-20997596, second-20997670, second-21009698, second-21009904, second-21009607, second-21009389, second-21009352, second-21009323, second-21000476, second-21000626, second-euskadi-api-1424390, second-20997756, second-andalucia-1014247, second-andalucia-775703, second-andalucia-623412, second-andalucia-1039245, second-andalucia-432274, second-andalucia-1035064, second-andalucia-1039200, second-andalucia-1034719, recheck-ag-72, recheck-ag-73, second-andalucia-1037121, second-andalucia-1011685, second-andalucia-1039133, second-andalucia-1038898, recheck-ag-81, second-andalucia-1039149 | Sin error registrado en esta consulta |
+| eu-api-day-second | eu-api-day | 2 | publication-date.gt=2026-11-23; publication-date.lt=2026-11-25; itemsOfPage=50; revisión de fechas recibidas. | API REST oficial; 780/780 recibidos; 274 con firstPublicationDate=24 y 444 con lastPublicationDate=24. / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 | sí | 6 / second-20997586, second-20997587, second-20997596, second-20997670, second-euskadi-api-1424390, second-20997756 | Sin error registrado en esta consulta |
+| rioja-day-second | rioja-day | 2 | Todas las fases y modificados; fecha de publicación/adjudicación 24/11/2026–24/11/2026; sin texto/CPV. | Buscador oficial; 4 expedientes, ningún incluido confirmado del ámbito. / 2026-12-02 | 1 | sí | 0 /  | Sin error registrado en esta consulta |
+| eu-api-wide-second | eu-api-wide | 2 | publication-date.gt=2026-11-23; publication-date.lt=2026-12-03; selección exacta firstPublicationDate=2026-11-24. Incluye licencias e IA en filtro amplio. | API REST oficial, SHA y unicidad de IDs comprobados. / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51 | sí | 9 / recheck-ag-9, recheck-ag-10, pv-962, recheck-ag-27, mobility-2026-02, second-euskadi-api-1424390, recheck-ag-53, second-20997756, recheck-ag-92 | Sin error registrado en esta consulta |
+| fresh-national-heads | Canales nacionales oficiales | 2 | Cabeceras actuales en ambos dominios oficiales; cadena estatal hasta 27/11 y agregada desde 02/12 hasta 27/11 para contrastar cambios posteriores. | 13 páginas; 125 IDs con publicaciones del 24; sin nueva coincidencia temática de presupuesto bajo ni diferencia de PBL en las identidades comparadas. / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13 | sí | 0 /  | Sin error registrado en esta consulta |
+| andalucia-second-support | Portal oficial de Andalucía | 2 | Lectura descendente de 50 páginas y contraste de los candidatos con última publicación del 24/11. Tres formatos de rango ignorados. | API pública de buscador; consulta complementaria del archivo agregado. / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50 | no | 16 / recheck-ag-72, recheck-ag-73, recheck-ag-81, second-andalucia-1014247, second-andalucia-775703, second-andalucia-623412, second-andalucia-1039245, second-andalucia-432274, second-andalucia-1035064, second-andalucia-1039200, second-andalucia-1034719, second-andalucia-1037121, second-andalucia-1011685, second-andalucia-1039133, second-andalucia-1038898, second-andalucia-1039149 | Filtro de rango ignorado por el servidor.; Una duplicación de ID en páginas por offset; no certifica instantánea completa. |
+| andalucia-overlap-second | andalucia-overlap-day | 2 | match_all; sort fechaPublicacion desc,idExpediente desc; size=200; from en pasos de 150 hasta cruzar al 23/11. Filtrado por anuncios del 24 aunque haya actualización posterior. | 15 páginas, 2.300 IDs únicos; los 14 solapamientos de 50 IDs han coincidido. Catorce candidatos descartados por fecha o tipo de anuncio. / 2026-12-02 | 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 | sí | 14 / recheck-ag-34, recheck-ag-6, second-andalucia-775703, second-andalucia-623412, second-andalucia-1039245, second-andalucia-432274, second-andalucia-1039200, second-andalucia-1034719, recheck-ag-72, recheck-ag-73, second-andalucia-1037121, second-andalucia-1039133, recheck-ag-81, second-andalucia-1039149 | Sin error registrado en esta consulta |
+| galicia-public-api-second | Contratos Públicos de Galicia | 2 | Organismo 215: visita pública, detalle del expediente 829652 mediante POST y búsqueda AMT-2027-0009 en API pública del organismo. | Sesión nueva sin autenticación; JavaScript deshabilitado al inspeccionar la respuesta. / 2026-12-02 | ninguna | no | 1 / recheck-ag-36 | GET de organismo: HTTP 500.; POST de detalle: HTTP 500.; API de licitaciones: HTTP 500. |
 
 ## Expedientes y candidatos
 
@@ -553,11 +571,13 @@ No registradas en la revisión realizada; no implica concordancia documental com
 
 **Adquisición de un sistema de inteligencia artificial generativa**
 
-Órgano: Rectorado de la Universidad de Granada. Identificador: no verificado. ID interno: ugr-114.
+Órgano: Rectorado de la Universidad de Granada. Identificador: Q1818002F. ID interno: ugr-114.
 
 Decisión: PBL sin impuestos de 5.000.000 €, superior al umbral.
 
 Anuncio oficial: https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392.
+
+Pista de descubrimiento (no evidencia oficial): https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D
 
 #### Qué piden
 
@@ -600,6 +620,9 @@ Pendiente de verificar. Zona oficial: pendiente de confirmar. Plataforma: Pendie
 | Tipo | Fecha | Dato original | Zona | Enlace |
 | --- | --- | --- | --- | --- |
 | licitacion | 2026-11-24 | 24 - 11 - 2026 | sin confirmar | https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392 |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — DOUE | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D |
 
 #### Lotes
 
@@ -618,6 +641,7 @@ Versión documental no determinada
 | Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
 | --- | --- | --- | --- | --- | --- |
 | budgetNet | Información general UGR | p. 1 | https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392 | verificado |  |
+| feed | Registro oficial placsp | Página 27; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009714 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado | Revisión del registro de publicación; no se presume desarrollo por el CPV. |
 
 #### Discrepancias
 
@@ -4250,7 +4274,7 @@ No verificada / no extraída.
 
 #### Cierre
 
-No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+11/12/2026 14:00:00 (CODICE EndDate / EndTime). Zona oficial: pendiente de confirmar. Plataforma: No verificada; perfil gallego inaccesible. https://www.contratosdegalicia.gal/licitacion?N=829652
 
 #### Publicaciones
 
@@ -4276,6 +4300,8 @@ Información estructurada; pliegos pendientes salvo referencia expresa.
 | --- | --- | --- | --- | --- | --- |
 | feed | Archivo mensual oficial PLACSP (agregadas) | PlataformasAgregadasSinMenores_20261126_030048_2.atom; entrada https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632; actualizado 2026-11-24T14:11:27.543+01:00 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado | Fecha DOC_CN más antigua conservada en esta entrada; no demuestra que el histórico de origen sea íntegro. |
 | budgetNet | CODICE BudgetAmount/TaxExclusiveAmount | PlataformasAgregadasSinMenores_20261126_030048_2.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| deadline | ATOM oficial agregado | TenderingProcess/TenderSubmissionDeadlinePeriod; EndDate y EndTime | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| scope | Perfil y API públicos de Galicia | Organismo 215; expediente 829652; GET, POST y API: HTTP 500 | https://www.contratosdegalicia.gal/licitacion?N=829652 | inaccesible | No se interpreta el fallo de acceso como ausencia de licitación ni como prueba de que sea solo una licencia. |
 
 #### Discrepancias
 
@@ -4285,6 +4311,7 @@ Información estructurada; pliegos pendientes salvo referencia expresa.
 
 - PCAP y PPT no revisados individualmente; no se presume alcance por el CPV.
 - Perfil de Galicia no devuelve contenido útil en la nueva consulta.
+- Contraste adicional: GET del organismo, POST del detalle con contexto público y API de licitaciones del organismo devolvieron HTTP 500 el 02/12/2026. PPT no obtenido.
 
 ### 2610MS03 — excluido
 
@@ -7241,7 +7268,7 @@ No registradas en la revisión realizada; no implica concordancia documental com
 
 Órgano: Agencia Andaluza de Instituciones Culturales. Identificador: no verificado. ID interno: recheck-ag-72.
 
-Decisión: La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.
+Decisión: Convocatoria inicial CONTNOT publicada el 2026-10-29; actualización del portal el 24/11.
 
 Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270.
 
@@ -7306,6 +7333,7 @@ Información estructurada; pliegos pendientes salvo referencia expresa.
 | --- | --- | --- | --- | --- | --- |
 | feed | Archivo mensual oficial PLACSP (agregadas) | PlataformasAgregadasSinMenores_20261126_030048_3.atom; entrada https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810457; actualizado 2026-11-24T10:42:32.440+01:00 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado | Fecha DOC_CN más antigua conservada en esta entrada; no demuestra que el histórico de origen sea íntegro. |
 | budgetNet | CODICE BudgetAmount/TaxExclusiveAmount | PlataformasAgregadasSinMenores_20261126_030048_3.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810457 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1035270; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270 | verificado |  |
 
 #### Discrepancias
 
@@ -7321,7 +7349,7 @@ No registradas en la revisión realizada; no implica concordancia documental com
 
 Órgano: Agencia Digital de Andalucía. Identificador: no verificado. ID interno: recheck-ag-73.
 
-Decisión: La fecha DOC_CN inicial conservada es 2026-10-02; el anuncio del 24/11 corresponde a una publicación posterior.
+Decisión: Convocatoria inicial CONTNOT publicada el 2026-10-02; actualización del portal el 24/11.
 
 Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582.
 
@@ -7386,6 +7414,7 @@ Información estructurada; pliegos pendientes salvo referencia expresa.
 | --- | --- | --- | --- | --- | --- |
 | feed | Archivo mensual oficial PLACSP (agregadas) | PlataformasAgregadasSinMenores_20261126_030048_3.atom; entrada https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20615534; actualizado 2026-11-24T10:42:31.031+01:00 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado | Fecha DOC_CN más antigua conservada en esta entrada; no demuestra que el histórico de origen sea íntegro. |
 | budgetNet | CODICE BudgetAmount/TaxExclusiveAmount | PlataformasAgregadasSinMenores_20261126_030048_3.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20615534 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1013582; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582 | verificado |  |
 
 #### Discrepancias
 
@@ -7975,7 +8004,7 @@ No registradas en la revisión realizada; no implica concordancia documental com
 
 Órgano: Fundación Pública Andaluza Progreso y Salud. Identificador: no verificado. ID interno: recheck-ag-81.
 
-Decisión: Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial.
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
 
 Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571.
 
@@ -8040,6 +8069,8 @@ Información estructurada; pliegos pendientes salvo referencia expresa.
 | feed | Archivo mensual oficial PLACSP (agregadas) | PlataformasAgregadasSinMenores_20261126_030048_3.atom; entrada https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997788; actualizado 2026-11-24T09:42:04.451+01:00 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado | Fecha DOC_CN más antigua conservada en esta entrada; no demuestra que el histórico de origen sea íntegro. |
 | budgetNet | CODICE BudgetAmount/TaxExclusiveAmount | PlataformasAgregadasSinMenores_20261126_030048_3.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997788 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
 | noticeEligibility | Perfil oficial consultado en navegador | Tipo de publicación, procedimiento e histórico; evidence/national/pending/recheck-ag-81.json | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1014571 | verificado | Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial. |
+| feed | API del portal oficial de Andalucía | Registro 1014571; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571 | verificado |  |
 
 #### Discrepancias
 
@@ -10936,7 +10967,7 @@ Ver los campos no extraídos y el estado de cada documento.
 
 Órgano: Comité Central de Compras de Navantia S.A., S.M.E.. Identificador: A84076397. ID interno: national-placsp-11.
 
-Decisión: Objeto oficial ajeno al desarrollo web, software o IA: El objeto de la presente contratación, mediante Acuerdo Marco, es el suministro de equipos informáticos portátiles, con el fin de cubrir la necesidades de los alumnos para el adecuado seguimiento de las actividades formativas de los programas de adiestramiento impartidos por Navantia.
+Decisión: PPT §3, pp. 4–5: portátiles; la configuración, instalación de aplicaciones, parametrización e integración en redes las realiza Navantia y quedan expresamente fuera del suministro.
 
 Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pyAMbSg6oWCExvMJXBMHHQ%3D%3D.
 
@@ -10948,9 +10979,9 @@ No extraído: candidato de cribado amplio.
 
 | PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
 | --- | --- | --- |
-| 0 | 0 | 214300 |
+| No verificado | No verificado | 214300 |
 
-Importes literales: {}.
+Importes literales: {"feedBudgetNet":"0","feedBudgetGross":"0"}.
 
 Duración: No extraída
 
@@ -10995,17 +11026,18 @@ Información estructurada oficial; documentos no revisados salvo referencia expr
 
 | Documento | Enlace | Estado |
 | --- | --- | --- |
-
+| ETC AM EQUIPOS INFORMATICOS Training AVT2200 KSA.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVS6cTFfbMMLOLkyR6dm04iZ1oEB3ZhnjHST0dCNa6mhxOQAlBm%2B1anaBeguxlgWLuB4lZ12FzS1fzlAu7/KHQO0K1aXEvq3KHa/AEHgtDrQw0 | revisado |
 
 #### Evidencia por dato
 
 | Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
 | --- | --- | --- | --- | --- | --- |
 | feed | Registro oficial placsp | Página 10; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009829 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado | Revisión del registro de publicación; no se presume desarrollo por el CPV. |
+| scope | ETC AM EQUIPOS INFORMATICOS Training AVT2200 KSA.pdf | §3, pp. 4–5 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVS6cTFfbMMLOLkyR6dm04iZ1oEB3ZhnjHST0dCNa6mhxOQAlBm%2B1anaBeguxlgWLuB4lZ12FzS1fzlAu7/KHQO0K1aXEvq3KHa/AEHgtDrQw0 | verificado |  |
 
 #### Discrepancias
 
-No registradas en la revisión realizada; no implica concordancia documental completa.
+- El feed consigna presupuesto 0 en un acuerdo marco con VEC 214.300 €. No se representa como suministro gratuito ni como PBL real verificado de 0 €. La exclusión se funda en el alcance del PPT.
 
 #### Pendiente / ausente / inaccesible
 
@@ -15313,8 +15345,7 @@ Socioeducatiu s´Estel.**
 
 Órgano: Gerència de la Fundació Institut Socioeducatiu s'Estel. Identificador: G57113474. ID interno: national-placsp-65.
 
-Decisión: Objeto oficial ajeno al desarrollo web, software o IA: Suministro de material informático, equipamiento electrónico y electrodomésticos destinados a los centros gestionados por la Fundació Institut
-Socioeducatiu s´Estel.
+Decisión: PPT: equipos informáticos, electrónica y electrodomésticos con controladores y software de funcionamiento; no exige crear aplicaciones ni implantar IA.
 
 Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0XE4t91T%2BrpWhbmkna2nXQ%3D%3D.
 
@@ -15371,13 +15402,14 @@ Información estructurada oficial; documentos no revisados salvo referencia expr
 
 | Documento | Enlace | Estado |
 | --- | --- | --- |
-
+| PPT Exp 34 2026.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmKM1NVoL/sUcQNe0friEBXNNxebqmIMVPrnqY/zTv0GXDisr7GQ0Pwz/RYwe4rukFX8d9vEQHjOCAgjB1AacTKB0nvVKRzfe4rpHcnlPhSZ | revisado |
 
 #### Evidencia por dato
 
 | Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
 | --- | --- | --- | --- | --- | --- |
 | feed | Registro oficial placsp | Página 25; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009444 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado | Revisión del registro de publicación; no se presume desarrollo por el CPV. |
+| scope | PPT Exp 34 2026.pdf | §§3.1–3.2, pp. 2–3 y catálogo de productos | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmKM1NVoL/sUcQNe0friEBXNNxebqmIMVPrnqY/zTv0GXDisr7GQ0Pwz/RYwe4rukFX8d9vEQHjOCAgjB1AacTKB0nvVKRzfe4rpHcnlPhSZ | verificado |  |
 
 #### Discrepancias
 
@@ -20888,86 +20920,6 @@ No registradas en la revisión realizada; no implica concordancia documental com
 
 Ver los campos no extraídos y el estado de cada documento.
 
-### UGR/2026/0114 — excluido
-
-**Adquisición de un Sistema de Inteligencia Artificial Generativa.**
-
-Órgano: Rectorado de la Universidad de Granada. Identificador: Q1818002F. ID interno: national-placsp-134.
-
-Decisión: El presupuesto total sin IVA alcanza o supera 70.000 €.
-
-Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D.
-
-#### Qué piden
-
-No extraído: candidato de cribado amplio.
-
-#### Cuánto pagan
-
-| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
-| --- | --- | --- |
-| 5000000 | 6050000 | 6050000 |
-
-Importes literales: {}.
-
-Duración: No extraída
-
-Prórrogas: No extraídas
-
-Pago: No extraído
-
-#### Baremo
-
-No verificado / no extraído para este candidato descartado o pendiente.
-
-Fórmula: No extraída
-
-Variables: No extraídas
-
-Límites: No se reconstruye una fórmula sin respaldo documental.
-
-Anormalidad:
-
-No verificada / no extraída.
-
-#### Cierre
-
-No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
-
-#### Publicaciones
-
-| Tipo | Fecha | Dato original | Zona | Enlace |
-| --- | --- | --- | --- | --- |
-| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — DOUE | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D |
-| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D |
-| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D |
-
-#### Lotes
-
-Sin lotes registrados. En candidatos pendientes no implica que no existan.
-
-#### Documentos y versión
-
-Información estructurada oficial; documentos no revisados salvo referencia expresa.
-
-| Documento | Enlace | Estado |
-| --- | --- | --- |
-
-
-#### Evidencia por dato
-
-| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
-| --- | --- | --- | --- | --- | --- |
-| feed | Registro oficial placsp | Página 27; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009714 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado | Revisión del registro de publicación; no se presume desarrollo por el CPV. |
-
-#### Discrepancias
-
-No registradas en la revisión realizada; no implica concordancia documental completa.
-
-#### Pendiente / ausente / inaccesible
-
-Ver los campos no extraídos y el estado de cada documento.
-
 ### 690/2026 — excluido
 
 **Mantenimiento de suscripciones Microsoft Office 365, correo electrónico, Visio, Copilot y servicios de Internet**
@@ -21546,7 +21498,7 @@ Ver los campos no extraídos y el estado de cada documento.
 
 Órgano: Presidencia de la Diputación Provincial de Cáceres. Identificador: P1000000H. ID interno: national-placsp-142.
 
-Decisión: Objeto oficial ajeno al desarrollo web, software o IA: Suministro e instalación del sistema de megafonía.
+Decisión: PPT pp. 3–5: megafonía y evacuación por voz, controladores comerciales y configuración mediante asistente/IRIS-Net. La programación citada se refiere al sistema de megafonía; no encarga desarrollo de una aplicación ni IA.
 
 Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1v7l5lkVrYeGCFcHcNGIlQ%3D%3D.
 
@@ -21605,12 +21557,14 @@ Información estructurada oficial; documentos no revisados salvo referencia expr
 | --- | --- | --- |
 | PCAP | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QeM03088B25TepjEjOGgaNsQ2L1BaVFGjKP2l7Yn5/uVevJvHBDfXp03kaiKjywfq8GfuD5KARG9KeRLEXmZwy63QImuF0KjR5tVrqwSKYAC1/zDIE0Kw/PWNnLS0Z0z | Descargado. Revisión según evidencias de la ficha. |
 | PPT | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ | Descargado. Revisión según evidencias de la ficha. |
+| 4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ | revisado |
 
 #### Evidencia por dato
 
 | Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
 | --- | --- | --- | --- | --- | --- |
 | feed | Registro oficial placsp | Página 27; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009773 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado | Revisión del registro de publicación; no se presume desarrollo por el CPV. |
+| scope | 4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf | Objeto y alcance, pp. 3–5 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ | verificado |  |
 
 #### Discrepancias
 
@@ -38016,6 +37970,2166 @@ Información estructurada oficial; documentos no revisados salvo referencia expr
 | Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
 | --- | --- | --- | --- | --- | --- |
 | feed | Registro oficial menores | contratosMenoresPerfilesContratantes_20261128_031124_1.atom; https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21022257 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip | verificado | Revisión del registro de publicación; no se presume desarrollo por el CPV. |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+- El feed no enlaza PPT; exclusión por el objeto publicado (equipo informático), sin afirmar revisión de un pliego no obtenido.
+
+### CS/AH01/1101489037/26/PSS — excluido
+
+**Subministrament i instal·lació de les impressores de tiquets dels terminals d’admissió de l’Hospital Universitari Vall d’Hebron**
+
+Órgano: ICS - Hospital Universitari Vall Hebron. Identificador: no verificado. ID interno: second-20997586.
+
+Decisión: PPT revisado: Renovación de 17 impresoras térmicas, controladores Ubuntu, configuración y prueba con la aplicación de admisión existente. No exige desarrollar ni modificar dicha aplicación.
+
+Anuncio oficial: https://contractaciopublica.cat/ca/detall-publicacio/d1758925-7605-4e37-939e-35aa1ae6dd38/300945686.
+
+#### Qué piden
+
+Renovación de 17 impresoras térmicas, controladores Ubuntu, configuración y prueba con la aplicación de admisión existente. No exige desarrollar ni modificar dicha aplicación.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 11050 | No verificado | 11050 |
+
+Importes literales: {"budgetNet":"11050","budgetGross":"","estimatedValue":"11050"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contractaciopublica.cat/ca/detall-publicacio/d1758925-7605-4e37-939e-35aa1ae6dd38/300945686 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| 3.1 PPT - PSS 1101489037.pdf | https://contractaciopublica.cat/portal-api/descarrega-document/302822777/77EB1B626503A2CD752E7DAD7D57FF6B | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997586 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| scope | PPT | §§1–3.4, pp. 1–3 | https://contractaciopublica.cat/portal-api/descarrega-document/302822777/77EB1B626503A2CD752E7DAD7D57FF6B | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CS/AH01/1101488952/26/PSS — excluido
+
+**Subministrament i instal·lació per a l’ampliació de la cabina corporativa de l’Hospital Universitari Vall d’Hebron amb disc NL-SAS**
+
+Órgano: ICS - Hospital Universitari Vall Hebron. Identificador: no verificado. ID interno: second-20997587.
+
+Decisión: PPT revisado: Ampliación física del almacenamiento NL-SAS/HyperSwap y su configuración, pruebas y documentación. No exige desarrollo de aplicaciones ni IA.
+
+Anuncio oficial: https://contractaciopublica.cat/ca/detall-publicacio/08207b70-df9b-49e7-814e-0c971306a5fd/300945442.
+
+#### Qué piden
+
+Ampliación física del almacenamiento NL-SAS/HyperSwap y su configuración, pruebas y documentación. No exige desarrollo de aplicaciones ni IA.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 59504 | No verificado | 59504 |
+
+Importes literales: {"budgetNet":"59504","budgetGross":"","estimatedValue":"59504"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contractaciopublica.cat/ca/detall-publicacio/08207b70-df9b-49e7-814e-0c971306a5fd/300945442 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| 3.1 PPT - PSS 1101488952.pdf | https://contractaciopublica.cat/portal-api/descarrega-document/302830277/509587038FC663C0F5A692C0B25D5F9D | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997587 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| scope | PPT | §§1–3.4, pp. 1–3 | https://contractaciopublica.cat/portal-api/descarrega-document/302830277/509587038FC663C0F5A692C0B25D5F9D | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### SMC-2026-141 — excluido
+
+**Subministrament de 23 enregistradors destinats a la renovació tecnològica de la Xarxa d'Estacions Meteorològiques Automàtiques (XEMA)**
+
+Órgano: Servei Meteorològic de Catalunya. Identificador: no verificado. ID interno: second-20997596.
+
+Decisión: PPT revisado: Suministro de 23 dataloggers. La compatibilidad con el software existente evita expresamente nuevas adaptaciones de software; no se contratan desarrollos.
+
+Anuncio oficial: https://contractaciopublica.cat/ca/detall-publicacio/7dc2ff92-677f-41fb-8c48-7a1cf3f3ade2/300948726.
+
+#### Qué piden
+
+Suministro de 23 dataloggers. La compatibilidad con el software existente evita expresamente nuevas adaptaciones de software; no se contratan desarrollos.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 59800 | No verificado | 59800 |
+
+Importes literales: {"budgetNet":"59800","budgetGross":"","estimatedValue":"59800"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contractaciopublica.cat/ca/detall-publicacio/7dc2ff92-677f-41fb-8c48-7a1cf3f3ade2/300948726 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| PPT SMC-2026-141.pdf | https://contractaciopublica.cat/portal-api/descarrega-document/302833073/89F39F803EA520FB6CE618C08A049E0C | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997596 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| scope | PPT | §3, p. 2 | https://contractaciopublica.cat/portal-api/descarrega-document/302833073/89F39F803EA520FB6CE618C08A049E0C | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### 914778/26 — excluido
+
+**Contracte administratiu de subministrament consistent en l’adquisició de 82 portàtils estàndard de 15,6 polzades i els seus accessoris.**
+
+Órgano: Àrea Metropolitana de Barcelona. Identificador: no verificado. ID interno: second-20997670.
+
+Decisión: PPT revisado: Adquisición de 82 portátiles estándar, accesorios y Windows 11 Pro; entrega y garantía, sin desarrollo ni IA.
+
+Anuncio oficial: https://contractaciopublica.cat/ca/detall-publicacio/99cedc98-18e1-440e-84df-63cf5b3a3fce/300948412.
+
+#### Qué piden
+
+Adquisición de 82 portátiles estándar, accesorios y Windows 11 Pro; entrega y garantía, sin desarrollo ni IA.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 59860 | No verificado | 59860 |
+
+Importes literales: {"budgetNet":"59860","budgetGross":"","estimatedValue":"59860"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contractaciopublica.cat/ca/detall-publicacio/99cedc98-18e1-440e-84df-63cf5b3a3fce/300948412 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| 914778-26 plec tècnic.pdf | https://contractaciopublica.cat/portal-api/descarrega-document/302831609/22CA12AA35FE1FC4C2148D0F0B614760 | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997670 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| scope | PPT | §§1–3, pp. 1–2 | https://contractaciopublica.cat/portal-api/descarrega-document/302831609/22CA12AA35FE1FC4C2148D0F0B614760 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### 2026-0056 — excluido
+
+**Suministro, instalación y mantenimiento preventivo de un sistema de control de acceso a las dependencias del almacén de repuestos de Depósito San Isidro, así como de la adecuación de la puerta de entrada a dichas dependencias para la Empresa Municipal de Transportes de València S.A.U (Medio Propio)**
+
+Órgano: Consejo de Administración de la Empresa Municipal de Transportes de Valencia, S.A.U.. Identificador: A46318416. ID interno: second-21009698.
+
+Decisión: PPT revisado: Control de dos puertas, instalación y configuración de SaaS comercial, alta de usuarios y franjas horarias. No requiere programación, migración personalizada ni funciones de IA.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D.
+
+#### Qué piden
+
+Control de dos puertas, instalación y configuración de SaaS comercial, alta de usuarios y franjas horarias. No requiere programación, migración personalizada ni funciones de IA.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 35000 | 42350 | 35000 |
+
+Importes literales: {"budgetNet":"35000","budgetGross":"42350","estimatedValue":"35000"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| 20260056_PliegoPrescripcionesTecnicas_SistemaControlAcceso_signed.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=g1DPnfSTfpbKBZguYRY6wbt%2B0uBnn4fS7zoj5HRAm%2BOvCb8LegokOKG7B8uPlCLW6qEDbXG1hzWXE7vTV/hjSn00ehWKQT%2BbPD8mgUIaEayHAj0WEJrB5sP7amrh2jBD | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | placsp-27.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009698 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| scope | PPT | §§1 y 4, pp. 3 y 5–6 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=g1DPnfSTfpbKBZguYRY6wbt%2B0uBnn4fS7zoj5HRAm%2BOvCb8LegokOKG7B8uPlCLW6qEDbXG1hzWXE7vTV/hjSn00ehWKQT%2BbPD8mgUIaEayHAj0WEJrB5sP7amrh2jBD | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### AB28/2026 — excluido
+
+**Suministro de Conmutadores de Red para la Ampliación de la Infraestructura de Comunicaciones de la Universidad Internacional de Andalucía.**
+
+Órgano: Rectorado de la Universidad Internacional de Andalucía. Identificador: Q7350007F. ID interno: second-21009904.
+
+Decisión: PPT revisado: Conmutadores y suscripciones de gestión/diagnóstico Juniper Mist y Marvis. Se excluyen expresamente instalación física, migración de configuraciones y puesta en producción; no exige desarrollar IA o software.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D.
+
+#### Qué piden
+
+Conmutadores y suscripciones de gestión/diagnóstico Juniper Mist y Marvis. Se excluyen expresamente instalación física, migración de configuraciones y puesta en producción; no exige desarrollar IA o software.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 18923.52 | 22897.46 | 18923.52 |
+
+Importes literales: {"budgetNet":"18923.52","budgetGross":"22897.46","estimatedValue":"18923.52"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| PPT AB28 2026.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A6oIeAl%2B48aRD0JutJBzyKFYU%2BLilnJ1JAPOc12P8BX9Pfv1O0EFk01VK8ohtbPiBflIiGnWho6vSrI10RvFR2l5uL8iAZ8848pvWiZH6qVt/o8fNevwsujgRzaBbugn | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | placsp-29.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009904 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| scope | PPT | §§1, 4 y 6, pp. 1, 4–5 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A6oIeAl%2B48aRD0JutJBzyKFYU%2BLilnJ1JAPOc12P8BX9Pfv1O0EFk01VK8ohtbPiBflIiGnWho6vSrI10RvFR2l5uL8iAZ8848pvWiZH6qVt/o8fNevwsujgRzaBbugn | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### SUM-29/26BA — excluido
+
+**Suministro e instalación de dos pantallas LED tipo VIDEOWALL, para comunicación institucional de la Universidad Politécnica de Madrid**
+
+Órgano: Rectorado de la Universidad Politécnica de Madrid. Identificador: Q2818015F. ID interno: second-21009607.
+
+Decisión: PPT revisado: Pantallas y electrónica audiovisual con software y licencias del fabricante, configuración y formación. No exige desarrollo de aplicaciones o IA.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D.
+
+#### Qué piden
+
+Pantallas y electrónica audiovisual con software y licencias del fabricante, configuración y formación. No exige desarrollo de aplicaciones o IA.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 30000 | 36300 | 30000 |
+
+Importes literales: {"budgetNet":"30000","budgetGross":"36300","estimatedValue":"30000"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| 938465-PliegodePres-PPTsuministrosPantallaHall.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UbAsMLz%2BmSCPPobYQz%2BK%2BFK3%2BYJG2R1M7HyPhlCogsnhXRaswGStnfejtlKYilAoyr3aWVEKGwABb5dP7j2piL108/zGw26cu0QrcRmkhG2HAj0WEJrB5sP7amrh2jBD | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | placsp-26.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009607 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| scope | PPT | §§2.3–2.9, pp. 6–8 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UbAsMLz%2BmSCPPobYQz%2BK%2BFK3%2BYJG2R1M7HyPhlCogsnhXRaswGStnfejtlKYilAoyr3aWVEKGwABb5dP7j2piL108/zGw26cu0QrcRmkhG2HAj0WEJrB5sP7amrh2jBD | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### 24/2026 — excluido
+
+**Suministro del equipamiento audiovisual para el MUCAC Mayoristas.**
+
+Órgano: Director de la Agencia Pública para la Gestión de la Casa Natal de Pablo Ruiz Picasso y otros Equipamientos Museístico y Culturales. Identificador: P7906703I. ID interno: second-21009389.
+
+Decisión: PPT revisado: Suministro y entrega de equipamiento audiovisual del MUCAC. El objeto excluye instalación y montaje; las capacidades HTML5/API son características del producto, no desarrollo contratado.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D.
+
+#### Qué piden
+
+Suministro y entrega de equipamiento audiovisual del MUCAC. El objeto excluye instalación y montaje; las capacidades HTML5/API son características del producto, no desarrollo contratado.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 59497.89 | 71992.45 | 59497.89 |
+
+Importes literales: {"budgetNet":"59497.89","budgetGross":"71992.45","estimatedValue":"59497.89"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| PPT.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVSwbh1LIrZZouhDPuYWSQ1CT9uxeb8Bn9XrmQGpDCsKQ45i/OUigNw1kuafE6bd6R4DRXuzNoWs2llC7WDswn22OCx2e6p7hqtlp2aFupgHMr | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | placsp-25.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009389 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| scope | PPT | §1, p. 3; §2, pp. 4–6 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVSwbh1LIrZZouhDPuYWSQ1CT9uxeb8Bn9XrmQGpDCsKQ45i/OUigNw1kuafE6bd6R4DRXuzNoWs2llC7WDswn22OCx2e6p7hqtlp2aFupgHMr | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### B41632266-2026/000118-PcAB — excluido
+
+**Suministro de un sistema portátil de inspección de redes de saneamiento mediante cámara de empuje oscilo giratoria**
+
+Órgano: Gerencia de Aguas de Huesna SL.. Identificador: B41632266. ID interno: second-21009352.
+
+Decisión: PPT revisado: Cámara portátil e inspección de saneamiento con software comercial embarcado. Se excluyen desarrollos específicos realizados para esta licitación.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D.
+
+#### Qué piden
+
+Cámara portátil e inspección de saneamiento con software comercial embarcado. Se excluyen desarrollos específicos realizados para esta licitación.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 24875 | 30098.75 | 24875 |
+
+Importes literales: {"budgetNet":"24875","budgetGross":"30098.75","estimatedValue":"24875"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| 1795533523804_Pliego_de_Prescripciones_T_cnica.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A68DYukcczY3WIdZMPsFEK0Rc1Xjr4BGKZSFokBt/lo9f50S1XRBTkPHd%2BZm1j/KpucMcYHu3SCr%2B6nOhjJmGx3J5wxx9fGpzEdiZGLMfyKCx2e6p7hqtlp2aFupgHMr | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | placsp-24.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009352 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| scope | PPT | §4, p. 4; §§14 y 34–37 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A68DYukcczY3WIdZMPsFEK0Rc1Xjr4BGKZSFokBt/lo9f50S1XRBTkPHd%2BZm1j/KpucMcYHu3SCr%2B6nOhjJmGx3J5wxx9fGpzEdiZGLMfyKCx2e6p7hqtlp2aFupgHMr | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### MM/2026/205 — pendiente
+
+**Suministro, instalación y soporte de equipamiento audiovisual de la Sala Multiusos del Hospital Mutua Montañesa**
+
+Órgano: Dirección General de Mutua Montañesa. Identificador: G39008321. ID interno: second-21009323.
+
+Decisión: Revisión de alcance: el mínimo son escenas configuradas en software de fabricantes; la mejora de tablet exige interfaz integrada y ficheros de programación. No se presume desarrollo obligatorio.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D.
+
+#### Qué piden
+
+Equipamiento audiovisual, instalación y configuración de cinco escenas. La mejora valorable de tablet añade interfaz única, controles y entrega de programación; no se exige a toda oferta.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 34054.89 | 41206.42 | 34054.89 |
+
+Importes literales: {"budgetNet":"34054.89","budgetGross":"41206.42","estimatedValue":"34054.89"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| desconocido | 2026-11-24 | DOC_CD 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| PPT.pdf | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0eUinkfo9MQBus95nBEosUQwyYtIu6HM80Xnjn3YPK2YaGDQuB5O0IBq6ZzhmxmcU5wgOSLN59AWctk9nNX%2B6%2BBj1QmG0VJCN2Znf/roWzwZyAJWGsSt0OzTSTyw9JAs | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | placsp-24.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009323 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| scope | PPT | §§2.3.2–2.3.4, p. 7 | https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0eUinkfo9MQBus95nBEosUQwyYtIu6HM80Xnjn3YPK2YaGDQuB5O0IBq6ZzhmxmcU5wgOSLN59AWctk9nNX%2B6%2BBj1QmG0VJCN2Znf/roWzwZyAJWGsSt0OzTSTyw9JAs | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+- Determinar si el alcance solicitado por la prueba incluye programación de control audiovisual ofrecida únicamente como mejora opcional.
+
+### 570/2026 — excluido
+
+**Sistema de cámaras de videovigilancia**
+
+Órgano: Junta de Gobierno Local del Ayuntamiento de Callosa d'en Sarrià. Identificador: P0304800F. ID interno: second-21000476.
+
+Decisión: Publicación retrospectiva el 24/11; adjudicación del 2026-10-30 y cierre de ofertas anterior. No es convocatoria inicial del día.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 39669.42 | 48000 | No verificado |
+
+Importes literales: {"budgetNet":"39669.42","budgetGross":"48000","estimatedValue":""}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | DOC_CAN_ADJ 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | contratosMenoresPerfilesContratantes_20261126_031606_4.atom; https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21000476 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip | verificado |  |
+| noticeEligibility | CODICE TenderResult y TenderSubmissionDeadlinePeriod | AwardDate 2026-10-30; cierre 2026-10-30 | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D | verificado |  |
+
+#### Discrepancias
+
+- DOC_CN etiquetado el 24/11 después de adjudicar el contrato.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### 567/2026 — excluido
+
+**Pilonas automáticas para control de accesos**
+
+Órgano: Junta de Gobierno Local del Ayuntamiento de Callosa d'en Sarrià. Identificador: P0304800F. ID interno: second-21000626.
+
+Decisión: Publicación retrospectiva el 24/11; adjudicación del 2026-11-18 y cierre de ofertas anterior. No es convocatoria inicial del día.
+
+Anuncio oficial: https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 39669.42 | 48000 | No verificado |
+
+Importes literales: {"budgetNet":"39669.42","budgetGross":"48000","estimatedValue":""}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | DOC_CAN_ADJ 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | contratosMenoresPerfilesContratantes_20261126_031606_4.atom; https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21000626 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip | verificado |  |
+| noticeEligibility | CODICE TenderResult y TenderSubmissionDeadlinePeriod | AwardDate 2026-11-18; cierre 2026-11-18 | https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D | verificado |  |
+
+#### Discrepancias
+
+- DOC_CN etiquetado el 24/11 después de adjudicar el contrato.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### Eustat_Expte_CM_31_2026 — excluido
+
+**Compra de la licencia de la herramienta "SABI", sistema de análisis de balances ibéricos**
+
+Órgano: EUSTAT - Instituto Vasco de Estadística. Identificador: no verificado. ID interno: second-euskadi-api-1424390.
+
+Decisión: Contrato menor directo publicado en fase de adjudicación el 24/11; no se acredita convocatoria inicial de licitación.
+
+Anuncio oficial: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 9950 | No verificado | No verificado |
+
+Importes literales: {"budgetNet":"9950","budgetGross":"","estimatedValue":""}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | 24/11/2026 11:35; estado Adjudicación; Directo/Contrato Menor | sin confirmar | https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | API REST 1424390; euskadi-api-1424390 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| noticeEligibility | Perfil oficial y API Euskadi | Estado Adjudicación; procedimiento Directo/Contrato Menor | https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### 202601194 — incluido
+
+**Suministro e instalación de un sistema de videovigilancia de las rampas mecánicas de la Calle Andikollano**
+
+Órgano: Ayuntamiento de Barakaldo-Alcalde. Identificador: no verificado. ID interno: second-20997756.
+
+Decisión: PPT §2, pp. 3–4 y PCAP §2: implantación e integración de análisis con IA, reconocimiento y búsqueda de vídeo por texto libre en el VMS municipal existente. Incluido por trabajos relacionados con IA; no exige crear un modelo ni una aplicación a medida.
+
+Anuncio oficial: https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html.
+
+#### Qué piden
+
+Ampliar el CCTV de las rampas de Andikollano, conectarlo con la Policía Local e integrarlo con HIKCENTRAL. Instalar grabador y cámaras con análisis de IA, lectura de matrículas y clasificación mediante aprendizaje profundo. Incorporar 14 licencias de canal con búsqueda de vídeo por texto libre, configurar grabación, usuarios y permisos, integrar el sistema y entregar pruebas y documentación.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| 34710.75 | 42000 | 34710.75 |
+
+Importes literales: {"budgetNet":"34.710,75 €","budgetGross":"42.000,00 €","estimatedValue":"34.710,75 €","vat":"7.289,25 €"}.
+
+Duración: Cuatro semanas desde la formalización mediante aceptación de la adjudicación (PCAP carátula §§10 y 24; PPT §4).
+
+Prórrogas: No procede (PCAP carátula §12, p. 4).
+
+Pago: Factura única al finalizar la prestación, previa recepción conforme de los técnicos municipales; factura electrónica (PCAP carátula §25, p. 7).
+
+#### Baremo
+
+| Criterio | Puntos | Tipo | Cómo se calcula | Evidencia |
+| --- | --- | --- | --- | --- |
+| Oferta económica | 100 | automatico | V = 100 × (B / D). B: baja de la oferta valorada; D: baja de la oferta económica más baja (mayor baja). | PCAP carátula §16, pp. 4–5 |
+
+Fórmula: V = 100 × (B/D)
+
+Variables: V: puntos económicos. B: baja de la oferta valorada. D: baja correspondiente a la oferta de menor precio. Las bajas deben expresarse en unidades homogéneas.
+
+Límites: La fórmula no define D=0 cuando ninguna oferta rebaja el presupuesto. Ejemplo hipotético con baja máxima del 20 %: baja del 10 % recibe 50 puntos y la del 20 % recibe 100.
+
+Anormalidad:
+
+- PCAP carátula §16, p. 5: remisión expresa al artículo 85 del Real Decreto 1098/2001. Una oferta: inferior al presupuesto en más del 25 %. Dos: inferior a la otra en más del 20 %. Tres: inferior en más del 10 % a la media, con depuración prevista en el artículo; una baja superior al 25 % se considera desproporcionada. Cuatro o más: inferior en más del 10 % a la media, con la depuración y mínimo de tres ofertas que establece la norma. La presunción requiere su procedimiento de justificación.
+
+#### Cierre
+
+09/12/2026 13:00; PCAP: 13:00 del décimo día hábil posterior al anuncio.. Zona oficial: pendiente de confirmar. Plataforma: Kontratazio Publikoa Euskadin / KPE. https://www.contratacion.euskadi.eus/KPELicitacion
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-11-24 | DOC_CN 2026-11-24 — Perfil del contratante | sin confirmar | https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Perfil y pliegos oficiales descargados el 02/12/2026. Perfil indica ausencia de históricos; no se observó rectificación.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+| PCAP (31 páginas) | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true | revisado |
+| PPT (6 páginas) | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557836&R01HNoPortal=true | revisado |
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | PlataformasAgregadasSinMenores_20261126_030048_3.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997756 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip | verificado |  |
+| scope | PPT y PCAP | PPT §2, pp. 3–4; PCAP §2, p. 2 | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557836&R01HNoPortal=true | verificado |  |
+| budgetNet | PCAP | Carátula §§5–6, pp. 2–3 | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true | verificado |  |
+| initialDate | Perfil oficial y API Euskadi 1424131 | Fecha de publicación 24/11/2026 09:00; firstPublicationDate; DOC_CN 24/11 | https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html | verificado |  |
+| criteria | PCAP | Carátula §16, pp. 4–5 | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true | verificado |  |
+| deadline | Perfil oficial y PCAP | Tablón: 09/12/2026 13:00; PCAP §22, p. 6 | https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html | verificado |  |
+| payment | PCAP | Carátula §25, p. 7 | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true | verificado |  |
+| duration | PCAP | Carátula §§10 y 12, pp. 3–4 | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true | verificado |  |
+| abnormality | PCAP y RD1098/2001 | Carátula §16, p. 5; RD1098/2001 art.85 | https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true | verificado |  |
+| abnormality | BOE: Reglamento de contratación | RD 1098/2001, art. 85 | https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995#a85 | verificado | Remisión de PCAP contrastada con el texto de los supuestos reglamentarios; la aplicación concreta depende de las ofertas recibidas. |
+
+#### Discrepancias
+
+- Trabajos de implantación e integración de IA comercial sobre CCTV; no desarrollo de un modelo nuevo.
+- PCAP §32: garantía no procede; PPT §3: dos años de garantía. No se ha localizado aclaración que resuelva la diferencia.
+
+#### Pendiente / ausente / inaccesible
+
+- Zona horaria no declarada expresamente en el anuncio consultado.
+- PCAP carátula §32 dice que no procede garantía, mientras el PPT §3 exige dos años de garantía del fabricante: discrepancia conservada.
+
+### EXPT26-00068 — excluido
+
+**SERVICIO DE MANTENIMIENTO, SOPORTE TÉCNICO Y EVOLUCIÓN DE LOS SISTEMAS DE BUSINESS INTELLIGENCE DEL CENTRO DE INFORMACIÓN Y SERVICIOS (CEIS) Y PROYECTOS BI GESTIONADOS POR SANDETEL**
+
+Órgano: Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL). Identificador: no verificado. ID interno: second-andalucia-1014247.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2026-10-13; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 491700 |
+
+Importes literales: {"portalImporteLicitacion":"268200"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-10-13 | CONTNOT 2026-10-13 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1014247; andalucia-1014247 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1014247; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2025 0000111770 — excluido
+
+**Servicio de mantenimiento de la licencia del producto software para el diagnóstico por imagen del Servicio Andaluz de Salud. 806/2024 CCA: +6.CD32+SS**
+
+Órgano: Servicio Andaluz de Salud. Identificador: no verificado. ID interno: second-andalucia-775703.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2025-02-06; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 9473838.54 |
+
+Importes literales: {"portalImporteLicitacion":"3508829.09"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2025-02-06 | CONTNOT 2025-02-06 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 775703; andalucia-775703 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 775703; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### 2023/000747 — excluido
+
+**SERVICIO DE MANTENIMIENTO REMOTO ONLINE PARA DAR SOPORTE AL SISTEMA DE VIGILANCIA Y PROSPECTIVA DEL ENTORNO**
+
+Órgano: Agencia de Vivienda y Rehabilitación de Andalucía (AVRA). Identificador: no verificado. ID interno: second-andalucia-623412.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2023-12-04; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 14399.2 |
+
+Importes literales: {"portalImporteLicitacion":"3310"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2023-12-04 | CONTNOT 2023-12-04 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 623412; andalucia-623412 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 623412; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2026 0000348323 — excluido
+
+**Pedido 309  Envío datos sensores ensayos**
+
+Órgano: IFAPA Centro Alameda del Obispo. Identificador: no verificado. ID interno: second-andalucia-1039245.
+
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 3200 |
+
+Importes literales: {"portalImporteLicitacion":"3200"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1039245; andalucia-1039245 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1039245; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### EXPT22-00008 — excluido
+
+**Ampliación de Entornos Virtuales**
+
+Órgano: Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL). Identificador: no verificado. ID interno: second-andalucia-432274.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2022-09-21; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 1254403 |
+
+Importes literales: {"portalImporteLicitacion":"719221"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2022-09-21 | CONTNOT 2022-09-21 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 432274; andalucia-432274 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 432274; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2026 0000236002 — excluido
+
+**SERV MANTEN. PLATAFORMA DE ACTUALIZACIÓN Y MANEJO DEL SIST.  INFORM**
+
+Órgano: Agencia de Medio Ambiente y Agua de Andalucía. Identificador: no verificado. ID interno: second-andalucia-1035064.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2026-10-27; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 96259.19 |
+
+Importes literales: {"portalImporteLicitacion":"96259.19"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-10-27 | CONTNOT 2026-10-27 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1035064; andalucia-1035064 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1035064; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### EXPT26-00118 — excluido
+
+**Servicios del programa de publicación de aplicaciones para dispositivos iOS**
+
+Órgano: Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL). Identificador: no verificado. ID interno: second-andalucia-1039200.
+
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 328.93 |
+
+Importes literales: {"portalImporteLicitacion":"328.93"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1039200; andalucia-1039200 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1039200; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CF050-26-036 — excluido
+
+**Adquisición de webcam para Oficinas Centrales de VEIASA**
+
+Órgano: Verificaciones Industriales de Andalucía, S.A. (VEIASA). Identificador: no verificado. ID interno: second-andalucia-1034719.
+
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 2100 |
+
+Importes literales: {"portalImporteLicitacion":"2100"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1034719; andalucia-1034719 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1034719; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### B0210IR1026-0442 — excluido
+
+**Adquisición de material de informática**
+
+Órgano: Empresa Pública para la Gestión del Turismo y el Deporte de Andalucía, S.A.. Identificador: no verificado. ID interno: second-andalucia-1037121.
+
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 14899.85 |
+
+Importes literales: {"portalImporteLicitacion":"14899.85"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1037121; andalucia-1037121 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1037121; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2026 0000048893 — excluido
+
+**SERVICIO PARA EL DESARROLLO DE ACCIONES DE DIFUSIÓN CUSTODIA DEL TERRITORIO**
+
+Órgano: Consejería de Sostenibilidad y Medio Ambiente. Dirección General de Espacios Naturales Protegidos (En Transición). Identificador: no verificado. ID interno: second-andalucia-1011685.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2026-09-30; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 238021.52 |
+
+Importes literales: {"portalImporteLicitacion":"238021.52"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-09-30 | CONTNOT 2026-09-30 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1011685; andalucia-1011685 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1011685; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2026 0000331445 — excluido
+
+**Participación en un encuentro sobre cultura digital en actividades de IAAPV**
+
+Órgano: Agencia Andaluza de Instituciones Culturales. Identificador: no verificado. ID interno: second-andalucia-1039133.
+
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 3333 |
+
+Importes literales: {"portalImporteLicitacion":"3333"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1039133; andalucia-1039133 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1039133; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2026 0000164144 — excluido
+
+**Servicio de adaptación  de la actual venta anticipada del CMTBC a tarjeta**
+
+Órgano: Consorcio de Transportes de la Bahía de Cádiz. Identificador: no verificado. ID interno: second-andalucia-1038898.
+
+Decisión: Convocatoria inicial CONTNOT publicada el 2026-11-23; actualización del portal el 24/11.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 72625.1 |
+
+Importes literales: {"portalImporteLicitacion":"72625.1"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| licitacion | 2026-11-23 | CONTNOT 2026-11-23 | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1038898; andalucia-1038898 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1038898; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898 | verificado |  |
+
+#### Discrepancias
+
+No registradas en la revisión realizada; no implica concordancia documental completa.
+
+#### Pendiente / ausente / inaccesible
+
+Ver los campos no extraídos y el estado de cada documento.
+
+### CONTR 2026 0000400251 — excluido
+
+**IMPLANTACIÓN DE SOLUCIÓN INTEGRAL DE PRODUCTIVIDAD  OFIMÁTICA**
+
+Órgano: Instituto Andaluz del Patrimonio Histórico. Identificador: no verificado. ID interno: second-andalucia-1039149.
+
+Decisión: Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.
+
+Anuncio oficial: https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149.
+
+#### Qué piden
+
+Candidato descubierto al revisar todos los anuncios del día sin filtro temático.
+
+#### Cuánto pagan
+
+| PBL sin IVA (€) | PBL con IVA (€) | Valor estimado (€) |
+| --- | --- | --- |
+| No verificado | No verificado | 12901.5 |
+
+Importes literales: {"portalImporteLicitacion":"12901.5"}.
+
+Duración: No extraída
+
+Prórrogas: No extraídas
+
+Pago: No extraído
+
+#### Baremo
+
+No verificado / no extraído para este candidato descartado o pendiente.
+
+Fórmula: No extraída
+
+Variables: No extraídas
+
+Límites: No se reconstruye una fórmula sin respaldo documental.
+
+Anormalidad:
+
+No verificada / no extraída.
+
+#### Cierre
+
+No verificado. Zona oficial: pendiente de confirmar. Plataforma: No verificada. 
+
+#### Publicaciones
+
+| Tipo | Fecha | Dato original | Zona | Enlace |
+| --- | --- | --- | --- | --- |
+| adjudicacion | 2026-11-24 | Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada | sin confirmar | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149 |
+
+#### Lotes
+
+Sin lotes registrados. En candidatos pendientes no implica que no existan.
+
+#### Documentos y versión
+
+Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.
+
+| Documento | Enlace | Estado |
+| --- | --- | --- |
+
+
+#### Evidencia por dato
+
+| Dato | Documento | Página / cláusula | Enlace | Estado | Nota |
+| --- | --- | --- | --- | --- | --- |
+| feed | ATOM/CODICE oficial; segunda pasada sin filtro | Registro oficial 1039149; andalucia-1039149 | https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom | verificado |  |
+| feed | API del portal oficial de Andalucía | Registro 1039149; anuncios, estado y adjudicaciones | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149 | verificado |  |
+| noticeEligibility | Portal oficial: anuncios y adjudicaciones | Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día | https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149 | verificado |  |
 
 #### Discrepancias
 

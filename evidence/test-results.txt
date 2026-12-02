@@ -2,34 +2,36 @@
 > licitaciones-verificadas@1.0.0 test
 > node --test --experimental-strip-types tests/rules.test.ts
 
-✔ 24/11: día anterior y posterior excluidos; fecha inicial prevalece sobre actualización (0.6931ms)
-✔ umbral: 69.999,99 pasa; 70.000 y 70.000,01 quedan excluidos (0.1982ms)
-✔ presupuesto desconocido no sustituido por valor estimado ni importe con IVA (0.0813ms)
-✔ lote bajo el umbral con PBL total >=70.000: revisión de alcance (0.1068ms)
-✔ deduplicación estatal/autonómica conserva publicaciones y no duplica expediente (0.2516ms)
-✔ solo rectificación, adjudicación o formalización no se considera convocatoria inicial (0.1537ms)
-✔ presupuestos discrepantes entre plataformas derivan a pendiente (0.1352ms)
-✔ PDF escaneado sin OCR, PPT inaccesible o campo ausente requieren revisión (0.1212ms)
-✔ puntuación económica: tres ejemplos y denominador nulo (0.1839ms)
-✔ fechas imposibles y números inválidos rechazados por esquema (18.4242ms)
-✔ esquema, identidades, enlaces y cobertura no justificada rechazados (22.544ms)
-✔ CSV neutraliza fórmulas externas y mantiene importes numéricos (0.2876ms)
-✔ URL HTTPS, dominio oficial exacto y puertos; rechazo de destinos internos (0.263ms)
-✔ HTTP 200 con Request Rejected no acredita un documento accesible (14.1434ms)
-✔ descarga: redirección no oficial rechazada sin solicitar destino (0.9679ms)
-✔ descarga: destino DNS interno rechazado antes de solicitar (0.119ms)
-✔ descarga: error transitorio y tamaño excedido visibles; no reintentos (0.3243ms)
-✔ clasificaciones reales y recuentos consistentes (0.4862ms)
-✔ publicación confirmada como no inicial se excluye sin inventar fecha (7.6743ms)
-✔ ningún candidato hereda publicaciones de Mobility por usar una plantilla (0.3469ms)
-✔ ejemplos de fórmulas nuevas conservan la anomalía de Burgos (0.1109ms)
-✔ operación económica Reus e ICUB y denominador cero (0.254ms)
-✔ límites ampliados de descarga siguen acotados (0.3687ms)
-ℹ tests 23
+✔ 24/11: día anterior y posterior excluidos; fecha inicial prevalece sobre actualización (0.7054ms)
+✔ umbral: 69.999,99 pasa; 70.000 y 70.000,01 quedan excluidos (0.2091ms)
+✔ presupuesto desconocido no sustituido por valor estimado ni importe con IVA (0.083ms)
+✔ lote bajo el umbral con PBL total >=70.000: revisión de alcance (0.1065ms)
+✔ deduplicación estatal/autonómica conserva publicaciones y no duplica expediente (0.2686ms)
+✔ solo rectificación, adjudicación o formalización no se considera convocatoria inicial (0.1411ms)
+✔ presupuestos discrepantes entre plataformas derivan a pendiente (0.1326ms)
+✔ PDF escaneado sin OCR, PPT inaccesible o campo ausente requieren revisión (0.1275ms)
+✔ puntuación económica: tres ejemplos y denominador nulo (0.185ms)
+✔ fechas imposibles y números inválidos rechazados por esquema (18.1326ms)
+✔ esquema, identidades, enlaces y cobertura no justificada rechazados (23.977ms)
+✔ CSV neutraliza fórmulas externas y mantiene importes numéricos (0.2762ms)
+✔ URL HTTPS, dominio oficial exacto y puertos; rechazo de destinos internos (0.2616ms)
+✔ HTTP 200 con Request Rejected no acredita un documento accesible (14.5879ms)
+✔ descarga: redirección no oficial rechazada sin solicitar destino (0.8916ms)
+✔ descarga: destino DNS interno rechazado antes de solicitar (0.1097ms)
+✔ descarga: error transitorio y tamaño excedido visibles; no reintentos (0.3073ms)
+✔ clasificaciones reales y recuentos consistentes (0.4788ms)
+✔ deduplicación con NIF ausente en una fuente conserva identidad y rechaza NIF distintos (0.3231ms)
+✔ Barakaldo: IA documentada y baremo de cien puntos; mejora opcional permanece pendiente (0.0718ms)
+✔ publicación confirmada como no inicial se excluye sin inventar fecha (7.9453ms)
+✔ ningún candidato hereda publicaciones de Mobility por usar una plantilla (0.3567ms)
+✔ ejemplos de fórmulas nuevas conservan la anomalía de Burgos (0.1832ms)
+✔ operación económica Reus e ICUB y denominador cero (0.1346ms)
+✔ límites ampliados de descarga siguen acotados (0.3497ms)
+ℹ tests 25
 ℹ suites 0
-ℹ pass 23
+ℹ pass 25
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 184.6418
+ℹ duration_ms 191.6968

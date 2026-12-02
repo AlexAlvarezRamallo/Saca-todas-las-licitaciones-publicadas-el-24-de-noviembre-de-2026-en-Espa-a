@@ -1,0 +1,66 @@
+{
+  "at": "2026-12-02T17:33:02.144Z",
+  "method": "Comprobación documental de la ruta oficial; no es una búsqueda independiente por fecha ni certificación de integridad.",
+  "routes": [
+    {
+      "region": "Aragón",
+      "url": "https://www.aragon.es/plataforma-de-contratacion-del-sector-publico/perfil-del-contratante",
+      "conclusion": "El punto autonómico indica que su información complementa el perfil alojado en PLACSP."
+    },
+    {
+      "region": "Asturias",
+      "url": "https://tramita.asturias.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=HOME_CONTRATANTE",
+      "conclusion": "El portal declara publicación simultánea en PLACSP."
+    },
+    {
+      "region": "Illes Balears",
+      "url": "https://plataformadecontractacio.caib.es/ListaOrganos.jsp?idi=es",
+      "conclusion": "La plataforma autonómica remite las licitaciones desde el 24/07/2017 a PLACSP."
+    },
+    {
+      "region": "Canarias",
+      "url": "https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/contratacion-y-concesion-servicios/actividad-contractual/contratos/",
+      "conclusion": "El portal sitúa las nuevas licitaciones sujetas a LCSP en el perfil alojado en PLACSP."
+    },
+    {
+      "region": "Cantabria",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25220",
+      "conclusion": "El convenio declara alojamiento directo de los perfiles del Gobierno de Cantabria en PLACSP."
+    },
+    {
+      "region": "Castilla-La Mancha",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25221",
+      "conclusion": "El convenio declara todos sus perfiles de contratante alojados en PLACSP."
+    },
+    {
+      "region": "Castilla y León",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26793",
+      "conclusion": "Cláusula segunda: todos sus perfiles de contratante alojados en PLACSP."
+    },
+    {
+      "region": "Comunitat Valenciana",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25225",
+      "conclusion": "Cláusula segunda: todos los perfiles de la Generalitat alojados en PLACSP."
+    },
+    {
+      "region": "Extremadura",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25222",
+      "conclusion": "Cláusula segunda: todos sus perfiles de contratante alojados en PLACSP."
+    },
+    {
+      "region": "Región de Murcia",
+      "url": "https://transparencia.carm.es/plataforma-de-contratacion-carm",
+      "conclusion": "El portal explica la interconexión con PLACSP y separa el buscador anterior al 19/05/2020. No se toma ese buscador antiguo como fuente de convocatorias nuevas."
+    },
+    {
+      "region": "Ceuta",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2592",
+      "conclusion": "Convenio de enero de 2026, cláusula segunda: todos sus perfiles de contratante alojados directamente en PLACSP."
+    },
+    {
+      "region": "Melilla",
+      "url": "https://bomemelilla.es/bome/BOME-B-2026-6361/articulo/254",
+      "conclusion": "Convenio de febrero de 2026 publicado en BOME 6361: alojamiento directo de los perfiles de sus órganos de contratación en PLACSP."
+    }
+  ]
+}

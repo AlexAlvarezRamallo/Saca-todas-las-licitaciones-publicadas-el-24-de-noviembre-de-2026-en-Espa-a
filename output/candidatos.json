@@ -39,7 +39,8 @@
     "expediente": "UGR/2026/0114",
     "status": "excluido",
     "reason": "PBL sin impuestos de 5.000.000 €, superior al umbral.",
-    "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392"
+    "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392",
+    "discoveryUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
   },
   {
     "id": "ugr-106",
@@ -601,14 +602,14 @@
     "id": "recheck-ag-72",
     "expediente": "CONTR 2026 0000343914",
     "status": "excluido",
-    "reason": "La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-29; actualización del portal el 24/11.",
     "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270"
   },
   {
     "id": "recheck-ag-73",
     "expediente": "CONTR 2026 0000238644",
     "status": "excluido",
-    "reason": "La fecha DOC_CN inicial conservada es 2026-10-02; el anuncio del 24/11 corresponde a una publicación posterior.",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-02; actualización del portal el 24/11.",
     "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582"
   },
   {
@@ -664,7 +665,7 @@
     "id": "recheck-ag-81",
     "expediente": "26_11_L1_34",
     "status": "excluido",
-    "reason": "Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial.",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
     "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571"
   },
   {
@@ -916,7 +917,7 @@
     "id": "national-placsp-11",
     "expediente": "5100078959 AM suministro equipos informáticos",
     "status": "excluido",
-    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: El objeto de la presente contratación, mediante Acuerdo Marco, es el suministro de equipos informáticos portátiles, con el fin de cubrir la necesidades de los alumnos para el adecuado seguimiento de las actividades formativas de los programas de adiestramiento impartidos por Navantia.",
+    "reason": "PPT §3, pp. 4–5: portátiles; la configuración, instalación de aplicaciones, parametrización e integración en redes las realiza Navantia y quedan expresamente fuera del suministro.",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pyAMbSg6oWCExvMJXBMHHQ%3D%3D"
   },
   {
@@ -1294,7 +1295,7 @@
     "id": "national-placsp-65",
     "expediente": "34/2026",
     "status": "excluido",
-    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro de material informático, equipamiento electrónico y electrodomésticos destinados a los centros gestionados por la Fundació Institut\nSocioeducatiu s´Estel.",
+    "reason": "PPT: equipos informáticos, electrónica y electrodomésticos con controladores y software de funcionamiento; no exige crear aplicaciones ni implantar IA.",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0XE4t91T%2BrpWhbmkna2nXQ%3D%3D"
   },
   {
@@ -1774,13 +1775,6 @@
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eHRa9yDJXkB6nTs9LZ9RhQ%3D%3D"
   },
   {
-    "id": "national-placsp-134",
-    "expediente": "UGR/2026/0114",
-    "status": "excluido",
-    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
-    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
-  },
-  {
     "id": "national-placsp-135",
     "expediente": "690/2026",
     "status": "excluido",
@@ -1833,7 +1827,7 @@
     "id": "national-placsp-142",
     "expediente": "1126.1026R",
     "status": "excluido",
-    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro e instalación del sistema de megafonía.",
+    "reason": "PPT pp. 3–5: megafonía y evacuación por voz, controladores comerciales y configuración mediante asistente/IRIS-Net. La programación citada se refiere al sistema de megafonía; no encarga desarrollo de una aplicación ni IA.",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1v7l5lkVrYeGCFcHcNGIlQ%3D%3D"
   },
   {
@@ -3263,5 +3257,194 @@
     "status": "excluido",
     "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Equipo informático para el grupo de Oncología de la FIBHGM",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DDZ18lDd1Gp4zIRvjBVCSw%3D%3D"
+  },
+  {
+    "id": "second-20997586",
+    "expediente": "CS/AH01/1101489037/26/PSS",
+    "status": "excluido",
+    "reason": "PPT revisado: Renovación de 17 impresoras térmicas, controladores Ubuntu, configuración y prueba con la aplicación de admisión existente. No exige desarrollar ni modificar dicha aplicación.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/d1758925-7605-4e37-939e-35aa1ae6dd38/300945686"
+  },
+  {
+    "id": "second-20997587",
+    "expediente": "CS/AH01/1101488952/26/PSS",
+    "status": "excluido",
+    "reason": "PPT revisado: Ampliación física del almacenamiento NL-SAS/HyperSwap y su configuración, pruebas y documentación. No exige desarrollo de aplicaciones ni IA.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/08207b70-df9b-49e7-814e-0c971306a5fd/300945442"
+  },
+  {
+    "id": "second-20997596",
+    "expediente": "SMC-2026-141",
+    "status": "excluido",
+    "reason": "PPT revisado: Suministro de 23 dataloggers. La compatibilidad con el software existente evita expresamente nuevas adaptaciones de software; no se contratan desarrollos.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/7dc2ff92-677f-41fb-8c48-7a1cf3f3ade2/300948726"
+  },
+  {
+    "id": "second-20997670",
+    "expediente": "914778/26",
+    "status": "excluido",
+    "reason": "PPT revisado: Adquisición de 82 portátiles estándar, accesorios y Windows 11 Pro; entrega y garantía, sin desarrollo ni IA.",
+    "url": "https://contractaciopublica.cat/ca/detall-publicacio/99cedc98-18e1-440e-84df-63cf5b3a3fce/300948412"
+  },
+  {
+    "id": "second-21009698",
+    "expediente": "2026-0056",
+    "status": "excluido",
+    "reason": "PPT revisado: Control de dos puertas, instalación y configuración de SaaS comercial, alta de usuarios y franjas horarias. No requiere programación, migración personalizada ni funciones de IA.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "second-21009904",
+    "expediente": "AB28/2026",
+    "status": "excluido",
+    "reason": "PPT revisado: Conmutadores y suscripciones de gestión/diagnóstico Juniper Mist y Marvis. Se excluyen expresamente instalación física, migración de configuraciones y puesta en producción; no exige desarrollar IA o software.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D"
+  },
+  {
+    "id": "second-21009607",
+    "expediente": "SUM-29/26BA",
+    "status": "excluido",
+    "reason": "PPT revisado: Pantallas y electrónica audiovisual con software y licencias del fabricante, configuración y formación. No exige desarrollo de aplicaciones o IA.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D"
+  },
+  {
+    "id": "second-21009389",
+    "expediente": "24/2026",
+    "status": "excluido",
+    "reason": "PPT revisado: Suministro y entrega de equipamiento audiovisual del MUCAC. El objeto excluye instalación y montaje; las capacidades HTML5/API son características del producto, no desarrollo contratado.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D"
+  },
+  {
+    "id": "second-21009352",
+    "expediente": "B41632266-2026/000118-PcAB",
+    "status": "excluido",
+    "reason": "PPT revisado: Cámara portátil e inspección de saneamiento con software comercial embarcado. Se excluyen desarrollos específicos realizados para esta licitación.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D"
+  },
+  {
+    "id": "second-21009323",
+    "expediente": "MM/2026/205",
+    "status": "pendiente",
+    "reason": "Revisión de alcance: el mínimo son escenas configuradas en software de fabricantes; la mejora de tablet exige interfaz integrada y ficheros de programación. No se presume desarrollo obligatorio.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D"
+  },
+  {
+    "id": "second-21000476",
+    "expediente": "570/2026",
+    "status": "excluido",
+    "reason": "Publicación retrospectiva el 24/11; adjudicación del 2026-10-30 y cierre de ofertas anterior. No es convocatoria inicial del día.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D"
+  },
+  {
+    "id": "second-21000626",
+    "expediente": "567/2026",
+    "status": "excluido",
+    "reason": "Publicación retrospectiva el 24/11; adjudicación del 2026-11-18 y cierre de ofertas anterior. No es convocatoria inicial del día.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D"
+  },
+  {
+    "id": "second-euskadi-api-1424390",
+    "expediente": "Eustat_Expte_CM_31_2026",
+    "status": "excluido",
+    "reason": "Contrato menor directo publicado en fase de adjudicación el 24/11; no se acredita convocatoria inicial de licitación.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html"
+  },
+  {
+    "id": "second-20997756",
+    "expediente": "202601194",
+    "status": "incluido",
+    "reason": "PPT §2, pp. 3–4 y PCAP §2: implantación e integración de análisis con IA, reconocimiento y búsqueda de vídeo por texto libre en el VMS municipal existente. Incluido por trabajos relacionados con IA; no exige crear un modelo ni una aplicación a medida.",
+    "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html"
+  },
+  {
+    "id": "second-andalucia-1014247",
+    "expediente": "EXPT26-00068",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-13; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247"
+  },
+  {
+    "id": "second-andalucia-775703",
+    "expediente": "CONTR 2025 0000111770",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2025-02-06; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703"
+  },
+  {
+    "id": "second-andalucia-623412",
+    "expediente": "2023/000747",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2023-12-04; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412"
+  },
+  {
+    "id": "second-andalucia-1039245",
+    "expediente": "CONTR 2026 0000348323",
+    "status": "excluido",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245"
+  },
+  {
+    "id": "second-andalucia-432274",
+    "expediente": "EXPT22-00008",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2022-09-21; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274"
+  },
+  {
+    "id": "second-andalucia-1035064",
+    "expediente": "CONTR 2026 0000236002",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-27; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064"
+  },
+  {
+    "id": "second-andalucia-1039200",
+    "expediente": "EXPT26-00118",
+    "status": "excluido",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200"
+  },
+  {
+    "id": "second-andalucia-1034719",
+    "expediente": "CF050-26-036",
+    "status": "excluido",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719"
+  },
+  {
+    "id": "second-andalucia-1037121",
+    "expediente": "B0210IR1026-0442",
+    "status": "excluido",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121"
+  },
+  {
+    "id": "second-andalucia-1011685",
+    "expediente": "CONTR 2026 0000048893",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2026-09-30; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685"
+  },
+  {
+    "id": "second-andalucia-1039133",
+    "expediente": "CONTR 2026 0000331445",
+    "status": "excluido",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133"
+  },
+  {
+    "id": "second-andalucia-1038898",
+    "expediente": "CONTR 2026 0000164144",
+    "status": "excluido",
+    "reason": "Convocatoria inicial CONTNOT publicada el 2026-11-23; actualización del portal el 24/11.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898"
+  },
+  {
+    "id": "second-andalucia-1039149",
+    "expediente": "CONTR 2026 0000400251",
+    "status": "excluido",
+    "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149"
   }
 ]

@@ -1,7 +1,7 @@
 import type{Dataset}from'./model.js';
 export const review:Dataset={
   "targetDate": "2026-11-24",
-  "checkedAt": "2026-12-02T10:52:01+01:00",
+  "checkedAt": "2026-12-02T17:38:05.400Z",
   "coverage": "incompleta",
   "methodology": [
     "Ámbito: anuncios iniciales de licitación publicados oficialmente el 24/11/2026 en España, relacionados con desarrollo web, desarrollo de software o IA. La formación o la compra de licencias/hardware sin desarrollo confirmado no bastan.",
@@ -20,7 +20,9 @@ export const review:Dataset={
     "Ampliación nacional: ventana estatal recuperada siguiendo 29 páginas ATOM desde la cabecera recibida hasta cruzar al 23/11; se reutilizaron miembros íntegros del ZIP parcial con validación CRC y páginas oficiales descargadas. El ZIP estatal completo NO se descargó: se agotó su límite de 15 minutos.",
     "Contratos menores alojados: ZIP mensual procesado íntegramente (98 ATOM, 48.603 entradas/versiones). Cribado CPV 48/72 y texto amplio; los códigos DOC_CN retrospectivos se contrastan con fechas de adjudicación previas.",
     "Alcance relacionado: además de programación directa, se incluyen prestaciones técnicas de definición, implantación, migración personalizada y adaptación/evolución de software acreditadas en PPT. Se identifican expresamente Calvià, Burgos, Santander e ICUB para no confundirlos con desarrollo de aplicaciones nuevas.",
-    "Navarra: buscador oficial del 24/11 sin limitar a plazo abierto, cuatro anuncios, ninguno de objeto tecnológico relevante. Madrid: consulta de convocatorias con fechas ISO 2026-11-24, cuatro resultados, ninguno del ámbito; el formato dd/mm/yyyy produjo resultados incorrectos y se descartó."
+    "Navarra: buscador oficial del 24/11 sin limitar a plazo abierto, cuatro anuncios, ninguno de objeto tecnológico relevante. Madrid: consulta de convocatorias con fechas ISO 2026-11-24, cuatro resultados, ninguno del ámbito; el formato dd/mm/yyyy produjo resultados incorrectos y se descartó.",
+    "Segunda pasada sin filtro temático sobre los 179 ATOM conservados de los tres canales nacionales; 87.004 entradas/versiones y 4.673 IDs con publicación del día. No se equiparan publicaciones y convocatorias iniciales.",
+    "La integración de funciones comerciales de IA se incluye si el PPT exige trabajos de implantación e integración, aunque no obligue a entrenar un modelo propio. Se distingue de licencias aisladas o capacidades del producto sin esos trabajos. Las mejoras opcionales de programación se mantienen para revisión de alcance."
   ],
   "sources": [
     {
@@ -192,6 +194,46 @@ export const review:Dataset={
       "access": "Cuatro resultados, una página; ningún objeto relevante. Fechas ISO contrastadas.",
       "aggregation": "Consulta independiente; otras entidades madrileñas también aparecen en PLACSP.",
       "limitations": "Solo convocatorias del portal con el filtro indicado; no sustituye PLACSP ni menores."
+    },
+    {
+      "id": "eu-api-day",
+      "name": "API REST oficial de contratación de Euskadi",
+      "territory": "País Vasco",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices",
+      "status": "completa",
+      "access": "16/16 páginas, 780 registros de ventana 23–25/11; se filtra el día 24 en los valores realmente recibidos.",
+      "aggregation": "Contraste independiente de anuncios y menores de la plataforma vasca.",
+      "limitations": "firstPublicationDate puede corresponder a publicación inicial de adjudicación directa. No equivale por sí sola a anuncio inicial de licitación."
+    },
+    {
+      "id": "rioja-day",
+      "name": "Buscador oficial de La Rioja",
+      "territory": "La Rioja",
+      "url": "https://ias1.larioja.org/cex/sistemas/coe/perfil/exp_ini.jsp",
+      "status": "completa",
+      "access": "Todas las fases, sin CPV ni texto, publicación/adjudicación del 24/11: 4/4 expedientes en una página.",
+      "aggregation": "Consulta independiente del buscador enlazado desde el portal oficial.",
+      "limitations": "La selección incluye adjudicaciones y anulaciones, que no se convierten en convocatorias iniciales."
+    },
+    {
+      "id": "eu-api-wide",
+      "name": "API Euskadi: contraste ampliado hasta diciembre",
+      "territory": "País Vasco",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices",
+      "status": "completa",
+      "access": "51/51 páginas; 2547 registros únicos; 282 con firstPublicationDate exactamente 24/11.",
+      "aggregation": "Consulta independiente ampliada para recuperar anuncios del 24 actualizados después del 25.",
+      "limitations": "Primera publicación no significa convocatoria: se conserva estado y procedimiento. Adjudicaciones directas diferenciadas."
+    },
+    {
+      "id": "andalucia-overlap-day",
+      "name": "Portal andaluz: ventana completa con solapamiento",
+      "territory": "Andalucía",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/buscador-general",
+      "status": "completa",
+      "access": "15 páginas de 200 con 50 de solapamiento comprobado en cada transición: 2.300 registros únicos hasta cruzar al 23/11. 253 registros con algún anuncio del 24 y 14 candidatos tecnológicos revisados.",
+      "aggregation": "Contraste independiente del archivo agregado; recuperación por ventana descendente sin depender del rango ignorado.",
+      "limitations": "Sin instantánea transaccional; no certifica que el organismo haya comunicado todos los anuncios. Los 253 incluyen publicaciones posteriores de contratos anteriores."
     }
   ],
   "searches": [
@@ -1088,7 +1130,7 @@ export const review:Dataset={
         "national-placsp-131",
         "national-placsp-132",
         "national-placsp-133",
-        "national-placsp-134",
+        "ugr-114",
         "national-placsp-135",
         "national-placsp-136",
         "national-placsp-137",
@@ -1446,6 +1488,523 @@ export const review:Dataset={
       "candidateIds": [],
       "errors": [],
       "channel": "Portal oficial: cuatro convocatorias examinadas"
+    },
+    {
+      "id": "unfiltered-national-day",
+      "source": "Canales nacionales oficiales",
+      "query": "Todos los registros con publicación del 24/11 sin filtro de CPV ni texto; después revisión ampliada de títulos y documentos.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179
+      ],
+      "paginationComplete": true,
+      "candidateIds": [
+        "second-20997586",
+        "second-20997587",
+        "second-20997596",
+        "second-20997670",
+        "second-21009698",
+        "second-21009904",
+        "second-21009607",
+        "second-21009389",
+        "second-21009352",
+        "second-21009323",
+        "second-21000476",
+        "second-21000626",
+        "second-euskadi-api-1424390",
+        "second-20997756",
+        "second-andalucia-1014247",
+        "second-andalucia-775703",
+        "second-andalucia-623412",
+        "second-andalucia-1039245",
+        "second-andalucia-432274",
+        "second-andalucia-1035064",
+        "second-andalucia-1039200",
+        "second-andalucia-1034719",
+        "recheck-ag-72",
+        "recheck-ag-73",
+        "second-andalucia-1037121",
+        "second-andalucia-1011685",
+        "second-andalucia-1039133",
+        "second-andalucia-1038898",
+        "recheck-ag-81",
+        "second-andalucia-1039149"
+      ],
+      "errors": [],
+      "channel": "179 ATOM, CRC ZIP y SHA de cadena ATOM; 87.004 entradas/versiones, 4.673 IDs con publicación del día."
+    },
+    {
+      "id": "eu-api-day-second",
+      "source": "eu-api-day",
+      "query": "publication-date.gt=2026-11-23; publication-date.lt=2026-11-25; itemsOfPage=50; revisión de fechas recibidas.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "paginationComplete": true,
+      "candidateIds": [
+        "second-20997586",
+        "second-20997587",
+        "second-20997596",
+        "second-20997670",
+        "second-euskadi-api-1424390",
+        "second-20997756"
+      ],
+      "errors": [],
+      "channel": "API REST oficial; 780/780 recibidos; 274 con firstPublicationDate=24 y 444 con lastPublicationDate=24."
+    },
+    {
+      "id": "rioja-day-second",
+      "source": "rioja-day",
+      "query": "Todas las fases y modificados; fecha de publicación/adjudicación 24/11/2026–24/11/2026; sin texto/CPV.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1
+      ],
+      "paginationComplete": true,
+      "candidateIds": [],
+      "errors": [],
+      "channel": "Buscador oficial; 4 expedientes, ningún incluido confirmado del ámbito."
+    },
+    {
+      "id": "eu-api-wide-second",
+      "source": "eu-api-wide",
+      "query": "publication-date.gt=2026-11-23; publication-date.lt=2026-12-03; selección exacta firstPublicationDate=2026-11-24. Incluye licencias e IA en filtro amplio.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "paginationComplete": true,
+      "candidateIds": [
+        "recheck-ag-9",
+        "recheck-ag-10",
+        "pv-962",
+        "recheck-ag-27",
+        "mobility-2026-02",
+        "second-euskadi-api-1424390",
+        "recheck-ag-53",
+        "second-20997756",
+        "recheck-ag-92"
+      ],
+      "errors": [],
+      "channel": "API REST oficial, SHA y unicidad de IDs comprobados."
+    },
+    {
+      "id": "fresh-national-heads",
+      "source": "Canales nacionales oficiales",
+      "query": "Cabeceras actuales en ambos dominios oficiales; cadena estatal hasta 27/11 y agregada desde 02/12 hasta 27/11 para contrastar cambios posteriores.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "paginationComplete": true,
+      "candidateIds": [],
+      "errors": [],
+      "channel": "13 páginas; 125 IDs con publicaciones del 24; sin nueva coincidencia temática de presupuesto bajo ni diferencia de PBL en las identidades comparadas."
+    },
+    {
+      "id": "andalucia-second-support",
+      "source": "Portal oficial de Andalucía",
+      "query": "Lectura descendente de 50 páginas y contraste de los candidatos con última publicación del 24/11. Tres formatos de rango ignorados.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50
+      ],
+      "paginationComplete": false,
+      "candidateIds": [
+        "recheck-ag-72",
+        "recheck-ag-73",
+        "recheck-ag-81",
+        "second-andalucia-1014247",
+        "second-andalucia-775703",
+        "second-andalucia-623412",
+        "second-andalucia-1039245",
+        "second-andalucia-432274",
+        "second-andalucia-1035064",
+        "second-andalucia-1039200",
+        "second-andalucia-1034719",
+        "second-andalucia-1037121",
+        "second-andalucia-1011685",
+        "second-andalucia-1039133",
+        "second-andalucia-1038898",
+        "second-andalucia-1039149"
+      ],
+      "errors": [
+        "Filtro de rango ignorado por el servidor.",
+        "Una duplicación de ID en páginas por offset; no certifica instantánea completa."
+      ],
+      "channel": "API pública de buscador; consulta complementaria del archivo agregado."
+    },
+    {
+      "id": "andalucia-overlap-second",
+      "source": "andalucia-overlap-day",
+      "query": "match_all; sort fechaPublicacion desc,idExpediente desc; size=200; from en pasos de 150 hasta cruzar al 23/11. Filtrado por anuncios del 24 aunque haya actualización posterior.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "paginationComplete": true,
+      "candidateIds": [
+        "recheck-ag-34",
+        "recheck-ag-6",
+        "second-andalucia-775703",
+        "second-andalucia-623412",
+        "second-andalucia-1039245",
+        "second-andalucia-432274",
+        "second-andalucia-1039200",
+        "second-andalucia-1034719",
+        "recheck-ag-72",
+        "recheck-ag-73",
+        "second-andalucia-1037121",
+        "second-andalucia-1039133",
+        "recheck-ag-81",
+        "second-andalucia-1039149"
+      ],
+      "errors": [],
+      "channel": "15 páginas, 2.300 IDs únicos; los 14 solapamientos de 50 IDs han coincidido. Catorce candidatos descartados por fecha o tipo de anuncio."
+    },
+    {
+      "id": "galicia-public-api-second",
+      "source": "Contratos Públicos de Galicia",
+      "query": "Organismo 215: visita pública, detalle del expediente 829652 mediante POST y búsqueda AMT-2027-0009 en API pública del organismo.",
+      "pass": 2,
+      "date": "2026-12-02",
+      "pages": [],
+      "paginationComplete": false,
+      "candidateIds": [
+        "recheck-ag-36"
+      ],
+      "errors": [
+        "GET de organismo: HTTP 500.",
+        "POST de detalle: HTTP 500.",
+        "API de licitaciones: HTTP 500."
+      ],
+      "channel": "Sesión nueva sin autenticación; JavaScript deshabilitado al inspeccionar la respuesta."
     }
   ],
   "candidates": [
@@ -2047,7 +2606,7 @@ export const review:Dataset={
       "reason": "La convocatoria inicial identificada en el histórico oficial es de 2026-07-20."
     },
     {
-      "authorityId": null,
+      "authorityId": "Q1818002F",
       "status": "excluido",
       "source": "ugr",
       "officialUrl": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392",
@@ -2075,6 +2634,27 @@ export const review:Dataset={
           "original": "24 - 11 - 2026",
           "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392",
           "timezone": null
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — DOUE",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
+        },
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
         }
       ],
       "lots": [],
@@ -2091,6 +2671,14 @@ export const review:Dataset={
           "locator": "p. 1",
           "url": "https://econtra.ugr.es/licitacion/descargaAdjuntoPub?idAdjunto=195392",
           "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "Registro oficial placsp",
+          "locator": "Página 27; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009714",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado",
+          "note": "Revisión del registro de publicación; no se presume desarrollo por el CPV."
         }
       ],
       "discrepancies": [],
@@ -2100,7 +2688,8 @@ export const review:Dataset={
       "expediente": "UGR/2026/0114",
       "authority": "Rectorado de la Universidad de Granada",
       "title": "Adquisición de un sistema de inteligencia artificial generativa",
-      "reason": "PBL sin impuestos de 5.000.000 €, superior al umbral."
+      "reason": "PBL sin impuestos de 5.000.000 €, superior al umbral.",
+      "discoveryUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
     },
     {
       "authorityId": null,
@@ -6156,11 +6745,11 @@ export const review:Dataset={
       "extensions": "No extraídas",
       "payment": "No extraído",
       "deadline": {
-        "original": "No verificado",
-        "local": null,
+        "original": "11/12/2026 14:00:00 (CODICE EndDate / EndTime)",
+        "local": "2026-12-11T14:00:00",
         "timezone": null,
-        "platform": "No verificada",
-        "url": null
+        "platform": "No verificada; perfil gallego inaccesible",
+        "url": "https://www.contratosdegalicia.gal/licitacion?N=829652"
       },
       "publications": [
         {
@@ -6193,6 +6782,21 @@ export const review:Dataset={
           "locator": "PlataformasAgregadasSinMenores_20261126_030048_2.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632",
           "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
           "state": "verificado"
+        },
+        {
+          "field": "deadline",
+          "document": "ATOM oficial agregado",
+          "locator": "TenderingProcess/TenderSubmissionDeadlinePeriod; EndDate y EndTime",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "Perfil y API públicos de Galicia",
+          "locator": "Organismo 215; expediente 829652; GET, POST y API: HTTP 500",
+          "url": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+          "state": "inaccesible",
+          "note": "No se interpreta el fallo de acceso como ausencia de licitación ni como prueba de que sea solo una licencia."
         }
       ],
       "discrepancies": [
@@ -6200,7 +6804,8 @@ export const review:Dataset={
       ],
       "pending": [
         "PCAP y PPT no revisados individualmente; no se presume alcance por el CPV.",
-        "Perfil de Galicia no devuelve contenido útil en la nueva consulta."
+        "Perfil de Galicia no devuelve contenido útil en la nueva consulta.",
+        "Contraste adicional: GET del organismo, POST del detalle con contexto público y API de licitaciones del organismo devolvieron HTTP 500 el 02/12/2026. PPT no obtenido."
       ],
       "version": "Información estructurada; pliegos pendientes salvo referencia expresa.",
       "status": "pendiente"
@@ -9702,7 +10307,7 @@ export const review:Dataset={
       "authority": "Agencia Andaluza de Instituciones Culturales",
       "authorityId": null,
       "title": "Actualización del sistema de control de varas de las maniobras sala A TC",
-      "reason": "La fecha DOC_CN inicial conservada es 2026-10-29; el anuncio del 24/11 corresponde a una publicación posterior.",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-29; actualización del portal el 24/11.",
       "source": "placsp-agregadas-mensual",
       "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270",
       "initialDate": "2026-10-29",
@@ -9764,6 +10369,13 @@ export const review:Dataset={
           "locator": "PlataformasAgregadasSinMenores_20261126_030048_3.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20810457",
           "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
           "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1035270; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035270",
+          "state": "verificado"
         }
       ],
       "discrepancies": [],
@@ -9779,7 +10391,7 @@ export const review:Dataset={
       "authority": "Agencia Digital de Andalucía",
       "authorityId": null,
       "title": "servicio medios de pago electr. a favor junta de andalucía",
-      "reason": "La fecha DOC_CN inicial conservada es 2026-10-02; el anuncio del 24/11 corresponde a una publicación posterior.",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-02; actualización del portal el 24/11.",
       "source": "placsp-agregadas-mensual",
       "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582",
       "initialDate": "2026-10-02",
@@ -9840,6 +10452,13 @@ export const review:Dataset={
           "document": "CODICE BudgetAmount/TaxExclusiveAmount",
           "locator": "PlataformasAgregadasSinMenores_20261126_030048_3.atom / https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20615534",
           "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1013582; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1013582",
           "state": "verificado"
         }
       ],
@@ -10451,7 +11070,7 @@ export const review:Dataset={
       "authority": "Fundación Pública Andaluza Progreso y Salud",
       "authorityId": null,
       "title": "2023/140 - ugc análisis clínicos y microbiología. hospital infanta elena",
-      "reason": "Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial.",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
       "source": "placsp-agregadas-mensual",
       "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571",
       "initialDate": null,
@@ -10514,6 +11133,20 @@ export const review:Dataset={
           "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1014571",
           "state": "verificado",
           "note": "Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial."
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1014571; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571",
+          "state": "verificado"
         }
       ],
       "discrepancies": [],
@@ -13662,10 +14295,13 @@ export const review:Dataset={
       "source": "national-placsp",
       "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pyAMbSg6oWCExvMJXBMHHQ%3D%3D",
       "initialDate": "2026-11-24",
-      "budgetNet": 0,
-      "budgetGross": 0,
+      "budgetNet": null,
+      "budgetGross": null,
       "estimatedValue": 214300,
-      "originalAmounts": {},
+      "originalAmounts": {
+        "feedBudgetNet": "0",
+        "feedBudgetGross": "0"
+      },
       "scope": "no",
       "summary": "No extraído: candidato de cribado amplio.",
       "duration": "No extraída",
@@ -13714,7 +14350,13 @@ export const review:Dataset={
       "variables": "No extraídas",
       "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
       "abnormality": [],
-      "documents": [],
+      "documents": [
+        {
+          "name": "ETC AM EQUIPOS INFORMATICOS Training AVT2200 KSA.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVS6cTFfbMMLOLkyR6dm04iZ1oEB3ZhnjHST0dCNa6mhxOQAlBm%2B1anaBeguxlgWLuB4lZ12FzS1fzlAu7/KHQO0K1aXEvq3KHa/AEHgtDrQw0",
+          "state": "revisado"
+        }
+      ],
       "evidence": [
         {
           "field": "feed",
@@ -13723,16 +14365,25 @@ export const review:Dataset={
           "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
           "state": "verificado",
           "note": "Revisión del registro de publicación; no se presume desarrollo por el CPV."
+        },
+        {
+          "field": "scope",
+          "document": "ETC AM EQUIPOS INFORMATICOS Training AVT2200 KSA.pdf",
+          "locator": "§3, pp. 4–5",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVS6cTFfbMMLOLkyR6dm04iZ1oEB3ZhnjHST0dCNa6mhxOQAlBm%2B1anaBeguxlgWLuB4lZ12FzS1fzlAu7/KHQO0K1aXEvq3KHa/AEHgtDrQw0",
+          "state": "verificado"
         }
       ],
-      "discrepancies": [],
+      "discrepancies": [
+        "El feed consigna presupuesto 0 en un acuerdo marco con VEC 214.300 €. No se representa como suministro gratuito ni como PBL real verificado de 0 €. La exclusión se funda en el alcance del PPT."
+      ],
       "pending": [],
       "version": "Información estructurada oficial; documentos no revisados salvo referencia expresa.",
       "id": "national-placsp-11",
       "expediente": "5100078959 AM suministro equipos informáticos",
       "authority": "Comité Central de Compras de Navantia S.A., S.M.E.",
       "title": "El objeto de la presente contratación, mediante Acuerdo Marco, es el suministro de equipos informáticos portátiles, con el fin de cubrir la necesidades de los alumnos para el adecuado seguimiento de las actividades formativas de los programas de adiestramiento impartidos por Navantia.",
-      "reason": "Objeto oficial ajeno al desarrollo web, software o IA: El objeto de la presente contratación, mediante Acuerdo Marco, es el suministro de equipos informáticos portátiles, con el fin de cubrir la necesidades de los alumnos para el adecuado seguimiento de las actividades formativas de los programas de adiestramiento impartidos por Navantia."
+      "reason": "PPT §3, pp. 4–5: portátiles; la configuración, instalación de aplicaciones, parametrización e integración en redes las realiza Navantia y quedan expresamente fuera del suministro."
     },
     {
       "authorityId": "S2801395A",
@@ -18001,7 +18652,13 @@ export const review:Dataset={
       "variables": "No extraídas",
       "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
       "abnormality": [],
-      "documents": [],
+      "documents": [
+        {
+          "name": "PPT Exp 34 2026.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmKM1NVoL/sUcQNe0friEBXNNxebqmIMVPrnqY/zTv0GXDisr7GQ0Pwz/RYwe4rukFX8d9vEQHjOCAgjB1AacTKB0nvVKRzfe4rpHcnlPhSZ",
+          "state": "revisado"
+        }
+      ],
       "evidence": [
         {
           "field": "feed",
@@ -18010,6 +18667,13 @@ export const review:Dataset={
           "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
           "state": "verificado",
           "note": "Revisión del registro de publicación; no se presume desarrollo por el CPV."
+        },
+        {
+          "field": "scope",
+          "document": "PPT Exp 34 2026.pdf",
+          "locator": "§§3.1–3.2, pp. 2–3 y catálogo de productos",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmKM1NVoL/sUcQNe0friEBXNNxebqmIMVPrnqY/zTv0GXDisr7GQ0Pwz/RYwe4rukFX8d9vEQHjOCAgjB1AacTKB0nvVKRzfe4rpHcnlPhSZ",
+          "state": "verificado"
         }
       ],
       "discrepancies": [],
@@ -18019,7 +18683,7 @@ export const review:Dataset={
       "expediente": "34/2026",
       "authority": "Gerència de la Fundació Institut Socioeducatiu s'Estel",
       "title": "Suministro de material informático, equipamiento electrónico y electrodomésticos destinados a los centros gestionados por la Fundació Institut\nSocioeducatiu s´Estel.",
-      "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro de material informático, equipamiento electrónico y electrodomésticos destinados a los centros gestionados por la Fundació Institut\nSocioeducatiu s´Estel."
+      "reason": "PPT: equipos informáticos, electrónica y electrodomésticos con controladores y software de funcionamiento; no exige crear aplicaciones ni implantar IA."
     },
     {
       "authorityId": "Q8555011I",
@@ -23352,77 +24016,6 @@ export const review:Dataset={
       "publicationReview": "no-inicial-confirmado"
     },
     {
-      "authorityId": "Q1818002F",
-      "status": "excluido",
-      "source": "national-placsp",
-      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D",
-      "initialDate": "2026-11-24",
-      "budgetNet": 5000000,
-      "budgetGross": 6050000,
-      "estimatedValue": 6050000,
-      "originalAmounts": {},
-      "scope": "pendiente",
-      "summary": "No extraído: candidato de cribado amplio.",
-      "duration": "No extraída",
-      "extensions": "No extraídas",
-      "payment": "No extraído",
-      "deadline": {
-        "original": "No verificado",
-        "local": null,
-        "timezone": null,
-        "platform": "No verificada",
-        "url": null
-      },
-      "publications": [
-        {
-          "kind": "licitacion",
-          "date": "2026-11-24",
-          "original": "DOC_CN 2026-11-24 — DOUE",
-          "timezone": null,
-          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
-        },
-        {
-          "kind": "desconocido",
-          "date": "2026-11-24",
-          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
-          "timezone": null,
-          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
-        },
-        {
-          "kind": "licitacion",
-          "date": "2026-11-24",
-          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
-          "timezone": null,
-          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
-        }
-      ],
-      "lots": [],
-      "criteria": [],
-      "priceFormula": "No extraída",
-      "variables": "No extraídas",
-      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
-      "abnormality": [],
-      "documents": [],
-      "evidence": [
-        {
-          "field": "feed",
-          "document": "Registro oficial placsp",
-          "locator": "Página 27; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009714",
-          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
-          "state": "verificado",
-          "note": "Revisión del registro de publicación; no se presume desarrollo por el CPV."
-        }
-      ],
-      "discrepancies": [],
-      "pending": [],
-      "version": "Información estructurada oficial; documentos no revisados salvo referencia expresa.",
-      "id": "national-placsp-134",
-      "expediente": "UGR/2026/0114",
-      "authority": "Rectorado de la Universidad de Granada",
-      "title": "Adquisición de un Sistema de Inteligencia Artificial Generativa.",
-      "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €."
-    },
-    {
       "authorityId": "Q1567004E",
       "status": "excluido",
       "source": "national-placsp",
@@ -24067,6 +24660,11 @@ export const review:Dataset={
           "name": "PPT",
           "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
           "state": "Descargado. Revisión según evidencias de la ficha."
+        },
+        {
+          "name": "4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
+          "state": "revisado"
         }
       ],
       "evidence": [
@@ -24077,6 +24675,13 @@ export const review:Dataset={
           "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
           "state": "verificado",
           "note": "Revisión del registro de publicación; no se presume desarrollo por el CPV."
+        },
+        {
+          "field": "scope",
+          "document": "4222935-Pliego-61PPTMegafoniaPintoressubsanado.pdf",
+          "locator": "Objeto y alcance, pp. 3–5",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
+          "state": "verificado"
         }
       ],
       "discrepancies": [],
@@ -24086,7 +24691,7 @@ export const review:Dataset={
       "expediente": "1126.1026R",
       "authority": "Presidencia de la Diputación Provincial de Cáceres",
       "title": "Suministro e instalación del sistema de megafonía.",
-      "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro e instalación del sistema de megafonía."
+      "reason": "PPT pp. 3–5: megafonía y evacuación por voz, controladores comerciales y configuración mediante asistente/IRIS-Net. La programación citada se refiere al sistema de megafonía; no encarga desarrollo de una aplicación ni IA."
     },
     {
       "authorityId": "S4611001A",
@@ -39355,13 +39960,2056 @@ export const review:Dataset={
         }
       ],
       "discrepancies": [],
-      "pending": [],
+      "pending": [
+        "El feed no enlaza PPT; exclusión por el objeto publicado (equipo informático), sin afirmar revisión de un pliego no obtenido."
+      ],
       "version": "Información estructurada oficial; documentos no revisados salvo referencia expresa.",
       "id": "national-menores-346",
       "expediente": "CM 431-2026",
       "authority": "Comisión Delegada del Patronato de la Fundación para la Investigación Biomédica del Hospital Gregorio Marañón",
       "title": "Equipo informático para el grupo de Oncología de la FIBHGM",
       "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Equipo informático para el grupo de Oncología de la FIBHGM"
+    },
+    {
+      "id": "second-20997586",
+      "expediente": "CS/AH01/1101489037/26/PSS",
+      "authority": "ICS - Hospital Universitari Vall Hebron",
+      "authorityId": null,
+      "title": "Subministrament i instal·lació de les impressores de tiquets dels terminals d’admissió de l’Hospital Universitari Vall d’Hebron",
+      "status": "excluido",
+      "reason": "PPT revisado: Renovación de 17 impresoras térmicas, controladores Ubuntu, configuración y prueba con la aplicación de admisión existente. No exige desarrollar ni modificar dicha aplicación.",
+      "source": "second-pass-agregadas",
+      "officialUrl": "https://contractaciopublica.cat/ca/detall-publicacio/d1758925-7605-4e37-939e-35aa1ae6dd38/300945686",
+      "initialDate": "2026-11-24",
+      "budgetNet": 11050,
+      "budgetGross": null,
+      "estimatedValue": 11050,
+      "originalAmounts": {
+        "budgetNet": "11050",
+        "budgetGross": "",
+        "estimatedValue": "11050"
+      },
+      "scope": "no",
+      "summary": "Renovación de 17 impresoras térmicas, controladores Ubuntu, configuración y prueba con la aplicación de admisión existente. No exige desarrollar ni modificar dicha aplicación.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/d1758925-7605-4e37-939e-35aa1ae6dd38/300945686"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "3.1 PPT - PSS 1101489037.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302822777/77EB1B626503A2CD752E7DAD7D57FF6B",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997586",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§1–3.4, pp. 1–3",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302822777/77EB1B626503A2CD752E7DAD7D57FF6B",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-20997587",
+      "expediente": "CS/AH01/1101488952/26/PSS",
+      "authority": "ICS - Hospital Universitari Vall Hebron",
+      "authorityId": null,
+      "title": "Subministrament i instal·lació per a l’ampliació de la cabina corporativa de l’Hospital Universitari Vall d’Hebron amb disc NL-SAS",
+      "status": "excluido",
+      "reason": "PPT revisado: Ampliación física del almacenamiento NL-SAS/HyperSwap y su configuración, pruebas y documentación. No exige desarrollo de aplicaciones ni IA.",
+      "source": "second-pass-agregadas",
+      "officialUrl": "https://contractaciopublica.cat/ca/detall-publicacio/08207b70-df9b-49e7-814e-0c971306a5fd/300945442",
+      "initialDate": "2026-11-24",
+      "budgetNet": 59504,
+      "budgetGross": null,
+      "estimatedValue": 59504,
+      "originalAmounts": {
+        "budgetNet": "59504",
+        "budgetGross": "",
+        "estimatedValue": "59504"
+      },
+      "scope": "no",
+      "summary": "Ampliación física del almacenamiento NL-SAS/HyperSwap y su configuración, pruebas y documentación. No exige desarrollo de aplicaciones ni IA.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/08207b70-df9b-49e7-814e-0c971306a5fd/300945442"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "3.1 PPT - PSS 1101488952.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830277/509587038FC663C0F5A692C0B25D5F9D",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997587",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§1–3.4, pp. 1–3",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830277/509587038FC663C0F5A692C0B25D5F9D",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-20997596",
+      "expediente": "SMC-2026-141",
+      "authority": "Servei Meteorològic de Catalunya",
+      "authorityId": null,
+      "title": "Subministrament de 23 enregistradors destinats a la renovació tecnològica de la Xarxa d'Estacions Meteorològiques Automàtiques (XEMA)",
+      "status": "excluido",
+      "reason": "PPT revisado: Suministro de 23 dataloggers. La compatibilidad con el software existente evita expresamente nuevas adaptaciones de software; no se contratan desarrollos.",
+      "source": "second-pass-agregadas",
+      "officialUrl": "https://contractaciopublica.cat/ca/detall-publicacio/7dc2ff92-677f-41fb-8c48-7a1cf3f3ade2/300948726",
+      "initialDate": "2026-11-24",
+      "budgetNet": 59800,
+      "budgetGross": null,
+      "estimatedValue": 59800,
+      "originalAmounts": {
+        "budgetNet": "59800",
+        "budgetGross": "",
+        "estimatedValue": "59800"
+      },
+      "scope": "no",
+      "summary": "Suministro de 23 dataloggers. La compatibilidad con el software existente evita expresamente nuevas adaptaciones de software; no se contratan desarrollos.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/7dc2ff92-677f-41fb-8c48-7a1cf3f3ade2/300948726"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "PPT SMC-2026-141.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833073/89F39F803EA520FB6CE618C08A049E0C",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997596",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§3, p. 2",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833073/89F39F803EA520FB6CE618C08A049E0C",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-20997670",
+      "expediente": "914778/26",
+      "authority": "Àrea Metropolitana de Barcelona",
+      "authorityId": null,
+      "title": "Contracte administratiu de subministrament consistent en l’adquisició de 82 portàtils estàndard de 15,6 polzades i els seus accessoris.",
+      "status": "excluido",
+      "reason": "PPT revisado: Adquisición de 82 portátiles estándar, accesorios y Windows 11 Pro; entrega y garantía, sin desarrollo ni IA.",
+      "source": "second-pass-agregadas",
+      "officialUrl": "https://contractaciopublica.cat/ca/detall-publicacio/99cedc98-18e1-440e-84df-63cf5b3a3fce/300948412",
+      "initialDate": "2026-11-24",
+      "budgetNet": 59860,
+      "budgetGross": null,
+      "estimatedValue": 59860,
+      "originalAmounts": {
+        "budgetNet": "59860",
+        "budgetGross": "",
+        "estimatedValue": "59860"
+      },
+      "scope": "no",
+      "summary": "Adquisición de 82 portátiles estándar, accesorios y Windows 11 Pro; entrega y garantía, sin desarrollo ni IA.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contractaciopublica.cat/ca/detall-publicacio/99cedc98-18e1-440e-84df-63cf5b3a3fce/300948412"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "914778-26 plec tècnic.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831609/22CA12AA35FE1FC4C2148D0F0B614760",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "PlataformasAgregadasSinMenores_20261126_030048_2.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997670",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§1–3, pp. 1–2",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831609/22CA12AA35FE1FC4C2148D0F0B614760",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21009698",
+      "expediente": "2026-0056",
+      "authority": "Consejo de Administración de la Empresa Municipal de Transportes de Valencia, S.A.U.",
+      "authorityId": "A46318416",
+      "title": "Suministro, instalación y mantenimiento preventivo de un sistema de control de acceso a las dependencias del almacén de repuestos de Depósito San Isidro, así como de la adecuación de la puerta de entrada a dichas dependencias para la Empresa Municipal de Transportes de València S.A.U (Medio Propio)",
+      "status": "excluido",
+      "reason": "PPT revisado: Control de dos puertas, instalación y configuración de SaaS comercial, alta de usuarios y franjas horarias. No requiere programación, migración personalizada ni funciones de IA.",
+      "source": "second-pass-placsp",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 35000,
+      "budgetGross": 42350,
+      "estimatedValue": 35000,
+      "originalAmounts": {
+        "budgetNet": "35000",
+        "budgetGross": "42350",
+        "estimatedValue": "35000"
+      },
+      "scope": "no",
+      "summary": "Control de dos puertas, instalación y configuración de SaaS comercial, alta de usuarios y franjas horarias. No requiere programación, migración personalizada ni funciones de IA.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=drs7mqdiOuKExvMJXBMHHQ%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "20260056_PliegoPrescripcionesTecnicas_SistemaControlAcceso_signed.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=g1DPnfSTfpbKBZguYRY6wbt%2B0uBnn4fS7zoj5HRAm%2BOvCb8LegokOKG7B8uPlCLW6qEDbXG1hzWXE7vTV/hjSn00ehWKQT%2BbPD8mgUIaEayHAj0WEJrB5sP7amrh2jBD",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "placsp-27.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009698",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§1 y 4, pp. 3 y 5–6",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=g1DPnfSTfpbKBZguYRY6wbt%2B0uBnn4fS7zoj5HRAm%2BOvCb8LegokOKG7B8uPlCLW6qEDbXG1hzWXE7vTV/hjSn00ehWKQT%2BbPD8mgUIaEayHAj0WEJrB5sP7amrh2jBD",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21009904",
+      "expediente": "AB28/2026",
+      "authority": "Rectorado de la Universidad Internacional de Andalucía",
+      "authorityId": "Q7350007F",
+      "title": "Suministro de Conmutadores de Red para la Ampliación de la Infraestructura de Comunicaciones de la Universidad Internacional de Andalucía.",
+      "status": "excluido",
+      "reason": "PPT revisado: Conmutadores y suscripciones de gestión/diagnóstico Juniper Mist y Marvis. Se excluyen expresamente instalación física, migración de configuraciones y puesta en producción; no exige desarrollar IA o software.",
+      "source": "second-pass-placsp",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 18923.52,
+      "budgetGross": 22897.46,
+      "estimatedValue": 18923.52,
+      "originalAmounts": {
+        "budgetNet": "18923.52",
+        "budgetGross": "22897.46",
+        "estimatedValue": "18923.52"
+      },
+      "scope": "no",
+      "summary": "Conmutadores y suscripciones de gestión/diagnóstico Juniper Mist y Marvis. Se excluyen expresamente instalación física, migración de configuraciones y puesta en producción; no exige desarrollar IA o software.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4CeqKUodME0kJPJS%2BPS9vg%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "PPT AB28 2026.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A6oIeAl%2B48aRD0JutJBzyKFYU%2BLilnJ1JAPOc12P8BX9Pfv1O0EFk01VK8ohtbPiBflIiGnWho6vSrI10RvFR2l5uL8iAZ8848pvWiZH6qVt/o8fNevwsujgRzaBbugn",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "placsp-29.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009904",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§1, 4 y 6, pp. 1, 4–5",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A6oIeAl%2B48aRD0JutJBzyKFYU%2BLilnJ1JAPOc12P8BX9Pfv1O0EFk01VK8ohtbPiBflIiGnWho6vSrI10RvFR2l5uL8iAZ8848pvWiZH6qVt/o8fNevwsujgRzaBbugn",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21009607",
+      "expediente": "SUM-29/26BA",
+      "authority": "Rectorado de la Universidad Politécnica de Madrid",
+      "authorityId": "Q2818015F",
+      "title": "Suministro e instalación de dos pantallas LED tipo VIDEOWALL, para comunicación institucional de la Universidad Politécnica de Madrid",
+      "status": "excluido",
+      "reason": "PPT revisado: Pantallas y electrónica audiovisual con software y licencias del fabricante, configuración y formación. No exige desarrollo de aplicaciones o IA.",
+      "source": "second-pass-placsp",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 30000,
+      "budgetGross": 36300,
+      "estimatedValue": 30000,
+      "originalAmounts": {
+        "budgetNet": "30000",
+        "budgetGross": "36300",
+        "estimatedValue": "30000"
+      },
+      "scope": "no",
+      "summary": "Pantallas y electrónica audiovisual con software y licencias del fabricante, configuración y formación. No exige desarrollo de aplicaciones o IA.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WdAiPNAhUljzAq95uGTrDQ%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "938465-PliegodePres-PPTsuministrosPantallaHall.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UbAsMLz%2BmSCPPobYQz%2BK%2BFK3%2BYJG2R1M7HyPhlCogsnhXRaswGStnfejtlKYilAoyr3aWVEKGwABb5dP7j2piL108/zGw26cu0QrcRmkhG2HAj0WEJrB5sP7amrh2jBD",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "placsp-26.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009607",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§2.3–2.9, pp. 6–8",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UbAsMLz%2BmSCPPobYQz%2BK%2BFK3%2BYJG2R1M7HyPhlCogsnhXRaswGStnfejtlKYilAoyr3aWVEKGwABb5dP7j2piL108/zGw26cu0QrcRmkhG2HAj0WEJrB5sP7amrh2jBD",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21009389",
+      "expediente": "24/2026",
+      "authority": "Director de la Agencia Pública para la Gestión de la Casa Natal de Pablo Ruiz Picasso y otros Equipamientos Museístico y Culturales",
+      "authorityId": "P7906703I",
+      "title": "Suministro del equipamiento audiovisual para el MUCAC Mayoristas.",
+      "status": "excluido",
+      "reason": "PPT revisado: Suministro y entrega de equipamiento audiovisual del MUCAC. El objeto excluye instalación y montaje; las capacidades HTML5/API son características del producto, no desarrollo contratado.",
+      "source": "second-pass-placsp",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 59497.89,
+      "budgetGross": 71992.45,
+      "estimatedValue": 59497.89,
+      "originalAmounts": {
+        "budgetNet": "59497.89",
+        "budgetGross": "71992.45",
+        "estimatedValue": "59497.89"
+      },
+      "scope": "no",
+      "summary": "Suministro y entrega de equipamiento audiovisual del MUCAC. El objeto excluye instalación y montaje; las capacidades HTML5/API son características del producto, no desarrollo contratado.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6OnNrQVnQACFlFRHfEzEaw%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVSwbh1LIrZZouhDPuYWSQ1CT9uxeb8Bn9XrmQGpDCsKQ45i/OUigNw1kuafE6bd6R4DRXuzNoWs2llC7WDswn22OCx2e6p7hqtlp2aFupgHMr",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "placsp-25.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009389",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§1, p. 3; §2, pp. 4–6",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVSwbh1LIrZZouhDPuYWSQ1CT9uxeb8Bn9XrmQGpDCsKQ45i/OUigNw1kuafE6bd6R4DRXuzNoWs2llC7WDswn22OCx2e6p7hqtlp2aFupgHMr",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21009352",
+      "expediente": "B41632266-2026/000118-PcAB",
+      "authority": "Gerencia de Aguas de Huesna SL.",
+      "authorityId": "B41632266",
+      "title": "Suministro de un sistema portátil de inspección de redes de saneamiento mediante cámara de empuje oscilo giratoria",
+      "status": "excluido",
+      "reason": "PPT revisado: Cámara portátil e inspección de saneamiento con software comercial embarcado. Se excluyen desarrollos específicos realizados para esta licitación.",
+      "source": "second-pass-placsp",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 24875,
+      "budgetGross": 30098.75,
+      "estimatedValue": 24875,
+      "originalAmounts": {
+        "budgetNet": "24875",
+        "budgetGross": "30098.75",
+        "estimatedValue": "24875"
+      },
+      "scope": "no",
+      "summary": "Cámara portátil e inspección de saneamiento con software comercial embarcado. Se excluyen desarrollos específicos realizados para esta licitación.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FkC1yy%2F0M1g3vLk2DU2Ddg%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "1795533523804_Pliego_de_Prescripciones_T_cnica.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A68DYukcczY3WIdZMPsFEK0Rc1Xjr4BGKZSFokBt/lo9f50S1XRBTkPHd%2BZm1j/KpucMcYHu3SCr%2B6nOhjJmGx3J5wxx9fGpzEdiZGLMfyKCx2e6p7hqtlp2aFupgHMr",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "placsp-24.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009352",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§4, p. 4; §§14 y 34–37",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A68DYukcczY3WIdZMPsFEK0Rc1Xjr4BGKZSFokBt/lo9f50S1XRBTkPHd%2BZm1j/KpucMcYHu3SCr%2B6nOhjJmGx3J5wxx9fGpzEdiZGLMfyKCx2e6p7hqtlp2aFupgHMr",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21009323",
+      "expediente": "MM/2026/205",
+      "authority": "Dirección General de Mutua Montañesa",
+      "authorityId": "G39008321",
+      "title": "Suministro, instalación y soporte de equipamiento audiovisual de la Sala Multiusos del Hospital Mutua Montañesa",
+      "status": "pendiente",
+      "reason": "Revisión de alcance: el mínimo son escenas configuradas en software de fabricantes; la mejora de tablet exige interfaz integrada y ficheros de programación. No se presume desarrollo obligatorio.",
+      "source": "second-pass-placsp",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 34054.89,
+      "budgetGross": 41206.42,
+      "estimatedValue": 34054.89,
+      "originalAmounts": {
+        "budgetNet": "34054.89",
+        "budgetGross": "41206.42",
+        "estimatedValue": "34054.89"
+      },
+      "scope": "pendiente",
+      "summary": "Equipamiento audiovisual, instalación y configuración de cinco escenas. La mejora valorable de tablet añade interfaz única, controles y entrega de programación; no se exige a toda oferta.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "desconocido",
+          "date": "2026-11-24",
+          "original": "DOC_CD 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drif4X0ddPQzjChw4z%2FXvw%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [
+        {
+          "name": "PPT.pdf",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0eUinkfo9MQBus95nBEosUQwyYtIu6HM80Xnjn3YPK2YaGDQuB5O0IBq6ZzhmxmcU5wgOSLN59AWctk9nNX%2B6%2BBj1QmG0VJCN2Znf/roWzwZyAJWGsSt0OzTSTyw9JAs",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "placsp-24.atom; https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/21009323",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT",
+          "locator": "§§2.3.2–2.3.4, p. 7",
+          "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0eUinkfo9MQBus95nBEosUQwyYtIu6HM80Xnjn3YPK2YaGDQuB5O0IBq6ZzhmxmcU5wgOSLN59AWctk9nNX%2B6%2BBj1QmG0VJCN2Znf/roWzwZyAJWGsSt0OzTSTyw9JAs",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [
+        "Determinar si el alcance solicitado por la prueba incluye programación de control audiovisual ofrecida únicamente como mejora opcional."
+      ],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-21000476",
+      "expediente": "570/2026",
+      "authority": "Junta de Gobierno Local del Ayuntamiento de Callosa d'en Sarrià",
+      "authorityId": "P0304800F",
+      "title": "Sistema de cámaras de videovigilancia",
+      "status": "excluido",
+      "reason": "Publicación retrospectiva el 24/11; adjudicación del 2026-10-30 y cierre de ofertas anterior. No es convocatoria inicial del día.",
+      "source": "second-pass-menores",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 39669.42,
+      "budgetGross": 48000,
+      "estimatedValue": null,
+      "originalAmounts": {
+        "budgetNet": "39669.42",
+        "budgetGross": "48000",
+        "estimatedValue": ""
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "DOC_CAN_ADJ 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "contratosMenoresPerfilesContratantes_20261126_031606_4.atom; https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21000476",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "CODICE TenderResult y TenderSubmissionDeadlinePeriod",
+          "locator": "AwardDate 2026-10-30; cierre 2026-10-30",
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tg0xfXsWTbe2gkLQ8TeYKA%3D%3D",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [
+        "DOC_CN etiquetado el 24/11 después de adjudicar el contrato."
+      ],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-21000626",
+      "expediente": "567/2026",
+      "authority": "Junta de Gobierno Local del Ayuntamiento de Callosa d'en Sarrià",
+      "authorityId": "P0304800F",
+      "title": "Pilonas automáticas para control de accesos",
+      "status": "excluido",
+      "reason": "Publicación retrospectiva el 24/11; adjudicación del 2026-11-18 y cierre de ofertas anterior. No es convocatoria inicial del día.",
+      "source": "second-pass-menores",
+      "officialUrl": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D",
+      "initialDate": "2026-11-24",
+      "budgetNet": 39669.42,
+      "budgetGross": 48000,
+      "estimatedValue": null,
+      "originalAmounts": {
+        "budgetNet": "39669.42",
+        "budgetGross": "48000",
+        "estimatedValue": ""
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "DOC_CAN_ADJ 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D"
+        },
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "contratosMenoresPerfilesContratantes_20261126_031606_4.atom; https://contrataciondelestado.es/sindicacion/datosAbiertosMenores/21000626",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "CODICE TenderResult y TenderSubmissionDeadlinePeriod",
+          "locator": "AwardDate 2026-11-18; cierre 2026-11-18",
+          "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aJgGGm21oqIadbH3CysQuQ%3D%3D",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [
+        "DOC_CN etiquetado el 24/11 después de adjudicar el contrato."
+      ],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-euskadi-api-1424390",
+      "expediente": "Eustat_Expte_CM_31_2026",
+      "authority": "EUSTAT - Instituto Vasco de Estadística",
+      "authorityId": null,
+      "title": "Compra de la licencia de la herramienta \"SABI\", sistema de análisis de balances ibéricos",
+      "status": "excluido",
+      "reason": "Contrato menor directo publicado en fase de adjudicación el 24/11; no se acredita convocatoria inicial de licitación.",
+      "source": "second-pass-euskadi-api",
+      "officialUrl": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html",
+      "initialDate": null,
+      "budgetNet": 9950,
+      "budgetGross": null,
+      "estimatedValue": null,
+      "originalAmounts": {
+        "budgetNet": "9950",
+        "budgetGross": "",
+        "estimatedValue": ""
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "24/11/2026 11:35; estado Adjudicación; Directo/Contrato Menor",
+          "timezone": null,
+          "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "API REST 1424390; euskadi-api-1424390",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Perfil oficial y API Euskadi",
+          "locator": "Estado Adjudicación; procedimiento Directo/Contrato Menor",
+          "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expcm552503/es_doc/index.html",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-20997756",
+      "expediente": "202601194",
+      "authority": "Ayuntamiento de Barakaldo-Alcalde",
+      "authorityId": null,
+      "title": "Suministro e instalación de un sistema de videovigilancia de las rampas mecánicas de la Calle Andikollano",
+      "status": "incluido",
+      "reason": "PPT §2, pp. 3–4 y PCAP §2: implantación e integración de análisis con IA, reconocimiento y búsqueda de vídeo por texto libre en el VMS municipal existente. Incluido por trabajos relacionados con IA; no exige crear un modelo ni una aplicación a medida.",
+      "source": "second-pass-agregadas",
+      "officialUrl": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html",
+      "initialDate": "2026-11-24",
+      "budgetNet": 34710.75,
+      "budgetGross": 42000,
+      "estimatedValue": 34710.75,
+      "originalAmounts": {
+        "budgetNet": "34.710,75 €",
+        "budgetGross": "42.000,00 €",
+        "estimatedValue": "34.710,75 €",
+        "vat": "7.289,25 €"
+      },
+      "scope": "si",
+      "summary": "Ampliar el CCTV de las rampas de Andikollano, conectarlo con la Policía Local e integrarlo con HIKCENTRAL. Instalar grabador y cámaras con análisis de IA, lectura de matrículas y clasificación mediante aprendizaje profundo. Incorporar 14 licencias de canal con búsqueda de vídeo por texto libre, configurar grabación, usuarios y permisos, integrar el sistema y entregar pruebas y documentación.",
+      "duration": "Cuatro semanas desde la formalización mediante aceptación de la adjudicación (PCAP carátula §§10 y 24; PPT §4).",
+      "extensions": "No procede (PCAP carátula §12, p. 4).",
+      "payment": "Factura única al finalizar la prestación, previa recepción conforme de los técnicos municipales; factura electrónica (PCAP carátula §25, p. 7).",
+      "deadline": {
+        "original": "09/12/2026 13:00; PCAP: 13:00 del décimo día hábil posterior al anuncio.",
+        "local": "2026-12-09T13:00:00",
+        "timezone": null,
+        "platform": "Kontratazio Publikoa Euskadin / KPE",
+        "url": "https://www.contratacion.euskadi.eus/KPELicitacion"
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-11-24",
+          "original": "DOC_CN 2026-11-24 — Perfil del contratante",
+          "timezone": null,
+          "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html"
+        }
+      ],
+      "lots": [],
+      "criteria": [
+        {
+          "name": "Oferta económica",
+          "points": 100,
+          "type": "automatico",
+          "calculation": "V = 100 × (B / D). B: baja de la oferta valorada; D: baja de la oferta económica más baja (mayor baja).",
+          "evidence": "PCAP carátula §16, pp. 4–5"
+        }
+      ],
+      "priceFormula": "V = 100 × (B/D)",
+      "variables": "V: puntos económicos. B: baja de la oferta valorada. D: baja correspondiente a la oferta de menor precio. Las bajas deben expresarse en unidades homogéneas.",
+      "formulaCaveat": "La fórmula no define D=0 cuando ninguna oferta rebaja el presupuesto. Ejemplo hipotético con baja máxima del 20 %: baja del 10 % recibe 50 puntos y la del 20 % recibe 100.",
+      "abnormality": [
+        "PCAP carátula §16, p. 5: remisión expresa al artículo 85 del Real Decreto 1098/2001. Una oferta: inferior al presupuesto en más del 25 %. Dos: inferior a la otra en más del 20 %. Tres: inferior en más del 10 % a la media, con depuración prevista en el artículo; una baja superior al 25 % se considera desproporcionada. Cuatro o más: inferior en más del 10 % a la media, con la depuración y mínimo de tres ofertas que establece la norma. La presunción requiere su procedimiento de justificación."
+      ],
+      "documents": [
+        {
+          "name": "PCAP (31 páginas)",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+          "state": "revisado"
+        },
+        {
+          "name": "PPT (6 páginas)",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557836&R01HNoPortal=true",
+          "state": "revisado"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "PlataformasAgregadasSinMenores_20261126_030048_3.atom; https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997756",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+          "state": "verificado"
+        },
+        {
+          "field": "scope",
+          "document": "PPT y PCAP",
+          "locator": "PPT §2, pp. 3–4; PCAP §2, p. 2",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557836&R01HNoPortal=true",
+          "state": "verificado"
+        },
+        {
+          "field": "budgetNet",
+          "document": "PCAP",
+          "locator": "Carátula §§5–6, pp. 2–3",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+          "state": "verificado"
+        },
+        {
+          "field": "initialDate",
+          "document": "Perfil oficial y API Euskadi 1424131",
+          "locator": "Fecha de publicación 24/11/2026 09:00; firstPublicationDate; DOC_CN 24/11",
+          "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html",
+          "state": "verificado"
+        },
+        {
+          "field": "criteria",
+          "document": "PCAP",
+          "locator": "Carátula §16, pp. 4–5",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+          "state": "verificado"
+        },
+        {
+          "field": "deadline",
+          "document": "Perfil oficial y PCAP",
+          "locator": "Tablón: 09/12/2026 13:00; PCAP §22, p. 6",
+          "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766270/es_doc/index.html",
+          "state": "verificado"
+        },
+        {
+          "field": "payment",
+          "document": "PCAP",
+          "locator": "Carátula §25, p. 7",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+          "state": "verificado"
+        },
+        {
+          "field": "duration",
+          "document": "PCAP",
+          "locator": "Carátula §§10 y 12, pp. 3–4",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+          "state": "verificado"
+        },
+        {
+          "field": "abnormality",
+          "document": "PCAP y RD1098/2001",
+          "locator": "Carátula §16, p. 5; RD1098/2001 art.85",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+          "state": "verificado"
+        },
+        {
+          "field": "abnormality",
+          "document": "BOE: Reglamento de contratación",
+          "locator": "RD 1098/2001, art. 85",
+          "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-19995#a85",
+          "state": "verificado",
+          "note": "Remisión de PCAP contrastada con el texto de los supuestos reglamentarios; la aplicación concreta depende de las ofertas recibidas."
+        }
+      ],
+      "discrepancies": [
+        "Trabajos de implantación e integración de IA comercial sobre CCTV; no desarrollo de un modelo nuevo.",
+        "PCAP §32: garantía no procede; PPT §3: dos años de garantía. No se ha localizado aclaración que resuelva la diferencia."
+      ],
+      "pending": [
+        "Zona horaria no declarada expresamente en el anuncio consultado.",
+        "PCAP carátula §32 dice que no procede garantía, mientras el PPT §3 exige dos años de garantía del fabricante: discrepancia conservada."
+      ],
+      "version": "Perfil y pliegos oficiales descargados el 02/12/2026. Perfil indica ausencia de históricos; no se observó rectificación."
+    },
+    {
+      "id": "second-andalucia-1014247",
+      "expediente": "EXPT26-00068",
+      "authority": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL)",
+      "authorityId": null,
+      "title": "SERVICIO DE MANTENIMIENTO, SOPORTE TÉCNICO Y EVOLUCIÓN DE LOS SISTEMAS DE BUSINESS INTELLIGENCE DEL CENTRO DE INFORMACIÓN Y SERVICIOS (CEIS) Y PROYECTOS BI GESTIONADOS POR SANDETEL",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-13; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247",
+      "initialDate": "2026-10-13",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 491700,
+      "originalAmounts": {
+        "portalImporteLicitacion": "268200"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-10-13",
+          "original": "CONTNOT 2026-10-13",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1014247; andalucia-1014247",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1014247; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014247",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-775703",
+      "expediente": "CONTR 2025 0000111770",
+      "authority": "Servicio Andaluz de Salud",
+      "authorityId": null,
+      "title": "Servicio de mantenimiento de la licencia del producto software para el diagnóstico por imagen del Servicio Andaluz de Salud. 806/2024 CCA: +6.CD32+SS",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2025-02-06; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703",
+      "initialDate": "2025-02-06",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 9473838.54,
+      "originalAmounts": {
+        "portalImporteLicitacion": "3508829.09"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2025-02-06",
+          "original": "CONTNOT 2025-02-06",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 775703; andalucia-775703",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 775703; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=775703",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-623412",
+      "expediente": "2023/000747",
+      "authority": "Agencia de Vivienda y Rehabilitación de Andalucía (AVRA)",
+      "authorityId": null,
+      "title": "SERVICIO DE MANTENIMIENTO REMOTO ONLINE PARA DAR SOPORTE AL SISTEMA DE VIGILANCIA Y PROSPECTIVA DEL ENTORNO",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2023-12-04; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412",
+      "initialDate": "2023-12-04",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 14399.2,
+      "originalAmounts": {
+        "portalImporteLicitacion": "3310"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2023-12-04",
+          "original": "CONTNOT 2023-12-04",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 623412; andalucia-623412",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 623412; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=623412",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-1039245",
+      "expediente": "CONTR 2026 0000348323",
+      "authority": "IFAPA Centro Alameda del Obispo",
+      "authorityId": null,
+      "title": "Pedido 309  Envío datos sensores ensayos",
+      "status": "excluido",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245",
+      "initialDate": null,
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 3200,
+      "originalAmounts": {
+        "portalImporteLicitacion": "3200"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1039245; andalucia-1039245",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1039245; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039245",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-andalucia-432274",
+      "expediente": "EXPT22-00008",
+      "authority": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL)",
+      "authorityId": null,
+      "title": "Ampliación de Entornos Virtuales",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2022-09-21; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274",
+      "initialDate": "2022-09-21",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 1254403,
+      "originalAmounts": {
+        "portalImporteLicitacion": "719221"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2022-09-21",
+          "original": "CONTNOT 2022-09-21",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 432274; andalucia-432274",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 432274; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=432274",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-1035064",
+      "expediente": "CONTR 2026 0000236002",
+      "authority": "Agencia de Medio Ambiente y Agua de Andalucía",
+      "authorityId": null,
+      "title": "SERV MANTEN. PLATAFORMA DE ACTUALIZACIÓN Y MANEJO DEL SIST.  INFORM",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2026-10-27; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064",
+      "initialDate": "2026-10-27",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 96259.19,
+      "originalAmounts": {
+        "portalImporteLicitacion": "96259.19"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-10-27",
+          "original": "CONTNOT 2026-10-27",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1035064; andalucia-1035064",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1035064; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1035064",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-1039200",
+      "expediente": "EXPT26-00118",
+      "authority": "Sociedad Andaluza para el Desarrollo de las Telecomunicaciones, S.A. (SANDETEL)",
+      "authorityId": null,
+      "title": "Servicios del programa de publicación de aplicaciones para dispositivos iOS",
+      "status": "excluido",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200",
+      "initialDate": null,
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 328.93,
+      "originalAmounts": {
+        "portalImporteLicitacion": "328.93"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1039200; andalucia-1039200",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1039200; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039200",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-andalucia-1034719",
+      "expediente": "CF050-26-036",
+      "authority": "Verificaciones Industriales de Andalucía, S.A. (VEIASA)",
+      "authorityId": null,
+      "title": "Adquisición de webcam para Oficinas Centrales de VEIASA",
+      "status": "excluido",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719",
+      "initialDate": null,
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 2100,
+      "originalAmounts": {
+        "portalImporteLicitacion": "2100"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1034719; andalucia-1034719",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1034719; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1034719",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-andalucia-1037121",
+      "expediente": "B0210IR1026-0442",
+      "authority": "Empresa Pública para la Gestión del Turismo y el Deporte de Andalucía, S.A.",
+      "authorityId": null,
+      "title": "Adquisición de material de informática",
+      "status": "excluido",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121",
+      "initialDate": null,
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 14899.85,
+      "originalAmounts": {
+        "portalImporteLicitacion": "14899.85"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1037121; andalucia-1037121",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1037121; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1037121",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-andalucia-1011685",
+      "expediente": "CONTR 2026 0000048893",
+      "authority": "Consejería de Sostenibilidad y Medio Ambiente. Dirección General de Espacios Naturales Protegidos (En Transición)",
+      "authorityId": null,
+      "title": "SERVICIO PARA EL DESARROLLO DE ACCIONES DE DIFUSIÓN CUSTODIA DEL TERRITORIO",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2026-09-30; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685",
+      "initialDate": "2026-09-30",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 238021.52,
+      "originalAmounts": {
+        "portalImporteLicitacion": "238021.52"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-09-30",
+          "original": "CONTNOT 2026-09-30",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1011685; andalucia-1011685",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1011685; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1011685",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-1039133",
+      "expediente": "CONTR 2026 0000331445",
+      "authority": "Agencia Andaluza de Instituciones Culturales",
+      "authorityId": null,
+      "title": "Participación en un encuentro sobre cultura digital en actividades de IAAPV",
+      "status": "excluido",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133",
+      "initialDate": null,
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 3333,
+      "originalAmounts": {
+        "portalImporteLicitacion": "3333"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1039133; andalucia-1039133",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1039133; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039133",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
+    },
+    {
+      "id": "second-andalucia-1038898",
+      "expediente": "CONTR 2026 0000164144",
+      "authority": "Consorcio de Transportes de la Bahía de Cádiz",
+      "authorityId": null,
+      "title": "Servicio de adaptación  de la actual venta anticipada del CMTBC a tarjeta",
+      "status": "excluido",
+      "reason": "Convocatoria inicial CONTNOT publicada el 2026-11-23; actualización del portal el 24/11.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898",
+      "initialDate": "2026-11-23",
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 72625.1,
+      "originalAmounts": {
+        "portalImporteLicitacion": "72625.1"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "licitacion",
+          "date": "2026-11-23",
+          "original": "CONTNOT 2026-11-23",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1038898; andalucia-1038898",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1038898; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038898",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento."
+    },
+    {
+      "id": "second-andalucia-1039149",
+      "expediente": "CONTR 2026 0000400251",
+      "authority": "Instituto Andaluz del Patrimonio Histórico",
+      "authorityId": null,
+      "title": "IMPLANTACIÓN DE SOLUCIÓN INTEGRAL DE PRODUCTIVIDAD  OFIMÁTICA",
+      "status": "excluido",
+      "reason": "Publicación el 24/11 de contrato resuelto, con adjudicación/formalización registrada; el portal no conserva anuncio inicial CONTNOT de ese día.",
+      "source": "second-pass-andalucia",
+      "officialUrl": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149",
+      "initialDate": null,
+      "budgetNet": null,
+      "budgetGross": null,
+      "estimatedValue": 12901.5,
+      "originalAmounts": {
+        "portalImporteLicitacion": "12901.5"
+      },
+      "scope": "pendiente",
+      "summary": "Candidato descubierto al revisar todos los anuncios del día sin filtro temático.",
+      "duration": "No extraída",
+      "extensions": "No extraídas",
+      "payment": "No extraído",
+      "deadline": {
+        "original": "No verificado",
+        "local": null,
+        "timezone": null,
+        "platform": "No verificada",
+        "url": null
+      },
+      "publications": [
+        {
+          "kind": "adjudicacion",
+          "date": "2026-11-24",
+          "original": "Portal: publicación de contrato resuelto el 24/11; adjudicación/formalización ya registrada",
+          "timezone": null,
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149"
+        }
+      ],
+      "lots": [],
+      "criteria": [],
+      "priceFormula": "No extraída",
+      "variables": "No extraídas",
+      "formulaCaveat": "No se reconstruye una fórmula sin respaldo documental.",
+      "abnormality": [],
+      "documents": [],
+      "evidence": [
+        {
+          "field": "feed",
+          "document": "ATOM/CODICE oficial; segunda pasada sin filtro",
+          "locator": "Registro oficial 1039149; andalucia-1039149",
+          "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+          "state": "verificado"
+        },
+        {
+          "field": "feed",
+          "document": "API del portal oficial de Andalucía",
+          "locator": "Registro 1039149; anuncios, estado y adjudicaciones",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149",
+          "state": "verificado"
+        },
+        {
+          "field": "noticeEligibility",
+          "document": "Portal oficial: anuncios y adjudicaciones",
+          "locator": "Estado RES; anuncios sin CONTNOT; adjudicaciones/formalizaciones anteriores o del propio día",
+          "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1039149",
+          "state": "verificado"
+        }
+      ],
+      "discrepancies": [],
+      "pending": [],
+      "version": "Segunda pasada del 02/12/2026; condiciones extraídas solo cuando se cita el documento.",
+      "publicationReview": "no-inicial-confirmado"
     }
   ],
   "limitations": [
@@ -39371,6 +42019,10 @@ export const review:Dataset={
     "ICUB: contraste TED del cierre pendiente; Mobility: VEC discrepante, zona y fórmulas abiertas; Reus: fórmula por componentes frente a oferta total y denominador cero. La inclusión acredita los filtros del objetivo, no que todos los campos carezcan de dudas.",
     "La ventana estatal del día y el ZIP de menores ahora están procesados. No equivalen por sí solos a certificación de recepción íntegra de todas las plataformas ni de todos sus históricos.",
     "Galicia PcPG/2026/829652: perfil oficial con HTTP 500, cuerpo vacío y error JavaScript. Sigue pendiente el PPT y la distinción de importes del feed; no se presenta como incluido confirmado.",
-    "Las consultas autonómicas completas se refieren a los filtros concretos documentados. Para el resto de territorios se acredita el canal estatal/agregado consultado, sin inventar comprobaciones independientes."
+    "Las consultas autonómicas completas se refieren a los filtros concretos documentados. Para el resto de territorios se acredita el canal estatal/agregado consultado, sin inventar comprobaciones independientes.",
+    "Cabecera placsp en contrataciondelestado.es consultada 2026-12-02T17:24:00.063Z: feedUpdated 2026-11-30T20:15:26.312+01:00; no se presume más actual que esa fecha.",
+    "Cabecera placsp en contrataciondelsectorpublico.gob.es consultada 2026-12-02T17:24:00.067Z: feedUpdated 2026-11-30T20:15:26.312+01:00; no se presume más actual que esa fecha.",
+    "Cabecera agregadas en contrataciondelestado.es consultada 2026-12-02T17:24:05.262Z: feedUpdated 2026-12-02T03:00:49.782+01:00; no se presume más actual que esa fecha.",
+    "Cabecera agregadas en contrataciondelsectorpublico.gob.es consultada 2026-12-02T17:24:05.262Z: feedUpdated 2026-12-02T03:00:49.782+01:00; no se presume más actual que esa fecha."
   ]
 };

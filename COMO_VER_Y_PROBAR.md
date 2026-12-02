@@ -33,8 +33,8 @@ La dirección es local: cada persona debe descargar y arrancar su copia. Subir e
 
 ## 3. Qué comprobar en la pantalla
 
-1. Verás **7 incluidos, 458 excluidos y 1 pendiente**, con el aviso **Cobertura incompleta**.
-2. El filtro inicial muestra los incluidos. Selecciona **Todos los candidatos** para ver los **466 registros**, como en las capturas compartidas.
+1. Verás **8 incluidos, 482 excluidos y 2 pendientes**, con el aviso **Cobertura incompleta**.
+2. El filtro inicial muestra los incluidos. Selecciona **Todos los candidatos** para ver los **492 registros**, como en las capturas compartidas.
 3. Busca `Mobility`, `CONMIX-0310/2026` o `006_26001719` y pulsa **Abrir ficha**.
 4. Comprueba objeto, importes, duración, pago, baremo, fórmula, cierre, documentos y evidencia por dato. Los enlaces oficiales se abren en otra pestaña y necesitan conexión a Internet.
 5. Cambia a **Pendientes** o **Excluidos** para consultar los motivos. Un registro excluido puede tener un presupuesto inferior a 70.000 € y quedar fuera por su fecha o por su objeto.
@@ -85,7 +85,7 @@ Los documentos originales se enlazan a sus fuentes oficiales. Los PDF y volcados
 | `EADDRINUSE` | El puerto 4173 está ocupado. Si ya arrancaste este proyecto, usa la web existente o detenlo con Ctrl+C. |
 | `npm.ps1` bloqueado en PowerShell | Usa `npm.cmd`, como en los ejemplos. |
 | Un enlace oficial falla | Puede ser una restricción o caída de la plataforma oficial. No convierte el expediente en verificado; revisa sus evidencias y limitaciones. |
-| Veo más de siete tarjetas | Revisa el selector de estado: **Todos los candidatos** muestra 466; **Incluidos** muestra siete. |
+| Veo más de ocho tarjetas | Revisa el selector de estado: **Todos los candidatos** muestra 492; **Incluidos** muestra ocho. |
 
 Para usar otro puerto en PowerShell:
 

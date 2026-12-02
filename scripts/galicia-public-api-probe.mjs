@@ -1,0 +1,36 @@
+import {chromium} from '@playwright/test';
+import {mkdir, writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+const root='evidence/national/second-pass/galicia';
+await mkdir(root,{recursive:true});
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const context=await browser.newContext({javaScriptEnabled:false});
+const log=[];
+try {
+ const org='https://www.contratosdegalicia.gal/consultaOrganismo.jsp?OR=215&N=215&lang=es';
+ const response=await context.request.get(org,{timeout:20000,maxRedirects:0});
+ log.push({method:'GET',url:org,status:response.status(),bytes:(await response.body()).length});
+ const url='https://www.contratosdegalicia.gal/licitacion';
+ const payload={N:'829652',OR:'215',ID:'LC',ID2:'215',lang:'es',S:'C'};
+ const r=await context.request.post(url,{form:payload,headers:{Referer:org},timeout:20000,maxRedirects:0});
+ const bytes=await r.body();
+ if(bytes.length>8388608)throw Error('HTML excesivo');
+ await writeFile(root+'/invox-post.html',bytes);
+ log.push({method:'POST',url,payload,status:r.status(),bytes:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex')});
+ const page=await context.newPage();
+ await page.route('**/*',route=>route.abort());
+ await page.setContent(bytes.toString('utf8'));
+ const links=await page.locator('a').evaluateAll(nodes=>nodes.map(n=>({text:n.textContent.trim(),href:n.getAttribute('href'),onclick:n.getAttribute('onclick')})).filter(n=>/pliego|prego|t[eé]cnic|document|descarg|pdf|anuncio|download/i.test(n.text+' '+n.href+' '+n.onclick)));
+ const result={at:new Date().toISOString(),url,log,text:await page.locator('body').innerText(),links};
+ await writeFile(root+'/post-result.json',JSON.stringify(result,null,2));
+ console.log({log,text:result.text.slice(0,10000),links});
+ const u=new URL('https://www.contratosdegalicia.gal/api/v1/organismos/215/licitaciones/table');
+ const parameters={draw:'1',start:'0',length:'10','search[value]':'AMT-2027-0009','search[regex]':'false','order[0][column]':'0','order[0][dir]':'desc',idioma:'es',total:'',estados:''};
+ for(const [k,v]of Object.entries(parameters))u.searchParams.set(k,v);
+ const api=await context.request.get(u.href,{headers:{Referer:org},timeout:20000,maxRedirects:0});
+ const raw=await api.body();
+ if(raw.length>8388608)throw Error('JSON excesivo');
+ await writeFile(root+'/api-invox.json',raw);
+ console.log('API',api.status(),raw.toString('utf8').slice(0,1500));
+ await writeFile(root+'/api-access.json',JSON.stringify({at:new Date().toISOString(),url:u.href,status:api.status(),bytes:raw.length,sha256:createHash('sha256').update(raw).digest('hex')},null,2));
+} finally { await browser.close(); }

@@ -298,5 +298,95 @@
     "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=mwEwjpzAqO/wkHc%2BB/eTCyEd5KgGApYbdaC/zPkof/vWg8rsLymQZSct6DzspXXd1WHbCUE1HVuqAwUfEqWKQ1v8PpnVZmMhCJWyQW839q3fdyQgZAdTm3EfcUAC7CJ6",
     "sha256": "ea30dd473e814ff3cb4b2d05f30f68f8c388f56ad9f9d5baa9857e4b23becf9c",
     "bytes": 547346
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-0.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302822777/77EB1B626503A2CD752E7DAD7D57FF6B",
+    "sha256": "2922ad3eeb95a52005bfc0489b46ab41ee227efb01cb1018d666305784493da9",
+    "bytes": 727295
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-1.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830277/509587038FC663C0F5A692C0B25D5F9D",
+    "sha256": "aa50c7e568cf01209e63155aa26c49732b4a25a8975649a1f07338ea69628aff",
+    "bytes": 301749
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-2.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833073/89F39F803EA520FB6CE618C08A049E0C",
+    "sha256": "af494b425922e6576a4b591ef3705925766532933c22ce47301fff4544cdd876",
+    "bytes": 209914
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-3.pdf",
+    "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831609/22CA12AA35FE1FC4C2148D0F0B614760",
+    "sha256": "6aede27b801a24f8237a7055c8c69d8663b3eac455c8cc0186be2ec2483b900b",
+    "bytes": 221461
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-4.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=g1DPnfSTfpbKBZguYRY6wbt%2B0uBnn4fS7zoj5HRAm%2BOvCb8LegokOKG7B8uPlCLW6qEDbXG1hzWXE7vTV/hjSn00ehWKQT%2BbPD8mgUIaEayHAj0WEJrB5sP7amrh2jBD",
+    "sha256": "57835090aa374ad18c6934039bec5d8484bf8826589e5ea43f1215de646184b0",
+    "bytes": 438637
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-5.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A6oIeAl%2B48aRD0JutJBzyKFYU%2BLilnJ1JAPOc12P8BX9Pfv1O0EFk01VK8ohtbPiBflIiGnWho6vSrI10RvFR2l5uL8iAZ8848pvWiZH6qVt/o8fNevwsujgRzaBbugn",
+    "sha256": "e8e76ce7f54933b10af5c8fcea90e51c68b3f5e4727c83a4630fa042bb78e52b",
+    "bytes": 370486
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-6.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=UbAsMLz%2BmSCPPobYQz%2BK%2BFK3%2BYJG2R1M7HyPhlCogsnhXRaswGStnfejtlKYilAoyr3aWVEKGwABb5dP7j2piL108/zGw26cu0QrcRmkhG2HAj0WEJrB5sP7amrh2jBD",
+    "sha256": "04181595b4b93a73d44a59e8c4c9b9369350b59d71a56450c4ebbc987da243e3",
+    "bytes": 331272
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-7.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=0eUinkfo9MQBus95nBEosUQwyYtIu6HM80Xnjn3YPK2YaGDQuB5O0IBq6ZzhmxmcU5wgOSLN59AWctk9nNX%2B6%2BBj1QmG0VJCN2Znf/roWzwZyAJWGsSt0OzTSTyw9JAs",
+    "sha256": "85d94e8932821d1c11a7830bc3ffcc4143189937f1637cc46e04301394b82501",
+    "bytes": 660773
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-8.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVSwbh1LIrZZouhDPuYWSQ1CT9uxeb8Bn9XrmQGpDCsKQ45i/OUigNw1kuafE6bd6R4DRXuzNoWs2llC7WDswn22OCx2e6p7hqtlp2aFupgHMr",
+    "sha256": "d0b9e83d915af47f3ce25f7dcb48185f86b4f5d7b6761f0d37036f26aadd7fdc",
+    "bytes": 325235
+  },
+  {
+    "path": "evidence/national/second-pass/docs/check-9.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=A68DYukcczY3WIdZMPsFEK0Rc1Xjr4BGKZSFokBt/lo9f50S1XRBTkPHd%2BZm1j/KpucMcYHu3SCr%2B6nOhjJmGx3J5wxx9fGpzEdiZGLMfyKCx2e6p7hqtlp2aFupgHMr",
+    "sha256": "f177c9014055178043a2b34b2f7c836619c959bef60ad1f52c886e2fe290ee7b",
+    "bytes": 277252
+  },
+  {
+    "path": "evidence/national/second-pass/docs/barakaldo-ppt.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557836&R01HNoPortal=true",
+    "sha256": "038be7c6c85a8ad3db4f00b50fdd12811c2a7aafc6be0b4e0d9d22ecaec049ea",
+    "bytes": 187396
+  },
+  {
+    "path": "evidence/national/second-pass/docs/barakaldo-pcap.pdf",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPorIdFichero?idFichero=6557838&R01HNoPortal=true",
+    "sha256": "4c1c04da2fb22febf757dd9680eb9396b5e2ce414885e363be5bc7e0bebd090e",
+    "bytes": 809755
+  },
+  {
+    "path": "evidence/national/second-pass/docs/last-hardware-0.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Pqb/X1x//oB/hhTHB7UVS6cTFfbMMLOLkyR6dm04iZ1oEB3ZhnjHST0dCNa6mhxOQAlBm%2B1anaBeguxlgWLuB4lZ12FzS1fzlAu7/KHQO0K1aXEvq3KHa/AEHgtDrQw0",
+    "sha256": "902150c53a0eba01ad6871e9c0abd59e7c6846f7b1c53f7f01687112f447b341",
+    "bytes": 2929550
+  },
+  {
+    "path": "evidence/national/second-pass/docs/last-hardware-1.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=79wiNDW6aMxon6FenrGzxmKM1NVoL/sUcQNe0friEBXNNxebqmIMVPrnqY/zTv0GXDisr7GQ0Pwz/RYwe4rukFX8d9vEQHjOCAgjB1AacTKB0nvVKRzfe4rpHcnlPhSZ",
+    "sha256": "c01eec8d9312d740202fc4f09ae12eeea478c72b098a59e4bb07bdf3b7dc5061",
+    "bytes": 881887
+  },
+  {
+    "path": "evidence/national/second-pass/docs/last-hardware-2.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
+    "sha256": "67ebf013919b9203ddeb28fa778ae9049305855c9242015c88c9870be97731ad",
+    "bytes": 1421918
   }
 ]

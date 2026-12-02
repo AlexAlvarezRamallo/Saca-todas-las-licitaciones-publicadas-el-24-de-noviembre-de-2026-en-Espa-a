@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T15:53:09.683Z",
+  "at": "2026-12-02T17:41:36.372Z",
   "browser": "Microsoft Edge / Playwright, headless",
   "results": [
     {
@@ -15,7 +15,7 @@
       "status": "superada"
     },
     {
-      "test": "Seis fichas ampliadas: búsqueda, baremo de 100 puntos, fórmula y sin desbordamiento en móvil/escritorio",
+      "test": "Siete fichas ampliadas: búsqueda, baremo de 100 puntos, fórmula y sin desbordamiento en móvil/escritorio",
       "status": "superada"
     },
     {

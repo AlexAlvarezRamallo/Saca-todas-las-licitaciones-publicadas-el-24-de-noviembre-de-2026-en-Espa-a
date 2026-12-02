@@ -1,0 +1,157 @@
+{
+  "at": "2026-12-02T17:06:17.821Z",
+  "source": "API REST oficial Euskadi, OpenAPI procurements",
+  "total": 780,
+  "received": 780,
+  "paginationComplete": true,
+  "firstDay": 274,
+  "lastDay": 444,
+  "outsideWindow": 0,
+  "candidates": 113,
+  "logs": [
+    {
+      "page": 1,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=1",
+      "currentPage": 1,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:08.867Z",
+      "sha256": "854c5a14afa6788144fac06c27d5c7b4adabf908c41c1167c3d7db5aef3d1633"
+    },
+    {
+      "page": 2,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=2",
+      "currentPage": 2,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:09.458Z",
+      "sha256": "88d2f5936f4412e7c6c54ac9fdd20a8faf98c42e1304e77432fc1855f5e4451d"
+    },
+    {
+      "page": 3,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=3",
+      "currentPage": 3,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:10.046Z",
+      "sha256": "c4bfea644d04a0936dbfac0a8d05f5f1f183e77ade46b73c544f99f8b29a7134"
+    },
+    {
+      "page": 4,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=4",
+      "currentPage": 4,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:10.681Z",
+      "sha256": "2f1fa5bf34be06b99e7721276dcc109d59b496910962e84c9529c4232e3e5499"
+    },
+    {
+      "page": 5,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=5",
+      "currentPage": 5,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:11.297Z",
+      "sha256": "4ad47fc1a7cb8ce351e33ea0ce43bd867960002a25a5eb47d60cde16f4cfdcb7"
+    },
+    {
+      "page": 6,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=6",
+      "currentPage": 6,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:11.907Z",
+      "sha256": "7c4c44ef04b2648b16938c7a8ad693d892b65e039e0a36fc4883b52de9d145bc"
+    },
+    {
+      "page": 7,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=7",
+      "currentPage": 7,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:12.495Z",
+      "sha256": "22afcd478d2016d98c7423e44e7f07f3feb7b45aa43df67388e3640de6c73ceb"
+    },
+    {
+      "page": 8,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=8",
+      "currentPage": 8,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:13.095Z",
+      "sha256": "48d23a29eb52f73ecda0390fd4488955d04d0ed4c96f9d543f0aa8f4402796b4"
+    },
+    {
+      "page": 9,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=9",
+      "currentPage": 9,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:13.718Z",
+      "sha256": "03669d112d103401dd43da7a0751d4647ba4c3b9b08ae3c13d0580a1fee049c0"
+    },
+    {
+      "page": 10,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=10",
+      "currentPage": 10,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:14.329Z",
+      "sha256": "3658138f8adce8873d942140d7d291e2445e19738f039753b4385fa10a2d9579"
+    },
+    {
+      "page": 11,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=11",
+      "currentPage": 11,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:14.907Z",
+      "sha256": "15b4e0136b2bd98dc6145d5665732aa0e54311f33b0b697f8276d136d832d929"
+    },
+    {
+      "page": 12,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=12",
+      "currentPage": 12,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:15.487Z",
+      "sha256": "b327c2d8e36f23806f0019ed33004a0532fdc009d2042ca5994c5d1b9b427bc7"
+    },
+    {
+      "page": 13,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=13",
+      "currentPage": 13,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:16.109Z",
+      "sha256": "a7b1ade3a95be07d56810322f2abd2e4a05bf7d802a97cc96e109792ee8ae2a9"
+    },
+    {
+      "page": 14,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=14",
+      "currentPage": 14,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:16.686Z",
+      "sha256": "ded0f61f94ad83b5e5a3bfb1a93e1fba39ed9b3e0b0b3a01b8ede7e8858df1ca"
+    },
+    {
+      "page": 15,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=15",
+      "currentPage": 15,
+      "totalPages": 16,
+      "received": 50,
+      "at": "2026-12-02T17:06:17.263Z",
+      "sha256": "1f55a3182dc79b8820b2737a7f3996266fc13a0920c1ca8d2e02e978705330dc"
+    },
+    {
+      "page": 16,
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&itemsOfPage=50&publication-date.lt=2026-11-25&currentPage=16",
+      "currentPage": 16,
+      "totalPages": 16,
+      "received": 30,
+      "at": "2026-12-02T17:06:17.819Z",
+      "sha256": "b03770f6970658a730936cbd3e3c1847b11e348595ded0d5f26b4d90cf526f84"
+    }
+  ]
+}

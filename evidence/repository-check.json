@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-02T15:56:03.129Z",
+  "at": "2026-12-02T17:31:12.221Z",
   "status": "superada",
   "test": "Distribución: servidor y datos sin dependencias instaladas",
   "port": 4182,
-  "candidates": 466,
+  "candidates": 492,
   "counts": {
-    "incluido": 7,
-    "excluido": 458,
-    "pendiente": 1
+    "incluido": 8,
+    "excluido": 482,
+    "pendiente": 2
   }
 }

@@ -168,5 +168,45 @@
     "access": "Cuatro resultados, una página; ningún objeto relevante. Fechas ISO contrastadas.",
     "aggregation": "Consulta independiente; otras entidades madrileñas también aparecen en PLACSP.",
     "limitations": "Solo convocatorias del portal con el filtro indicado; no sustituye PLACSP ni menores."
+  },
+  {
+    "id": "eu-api-day",
+    "name": "API REST oficial de contratación de Euskadi",
+    "territory": "País Vasco",
+    "url": "https://api.euskadi.eus/procurements/contracting-notices",
+    "status": "completa",
+    "access": "16/16 páginas, 780 registros de ventana 23–25/11; se filtra el día 24 en los valores realmente recibidos.",
+    "aggregation": "Contraste independiente de anuncios y menores de la plataforma vasca.",
+    "limitations": "firstPublicationDate puede corresponder a publicación inicial de adjudicación directa. No equivale por sí sola a anuncio inicial de licitación."
+  },
+  {
+    "id": "rioja-day",
+    "name": "Buscador oficial de La Rioja",
+    "territory": "La Rioja",
+    "url": "https://ias1.larioja.org/cex/sistemas/coe/perfil/exp_ini.jsp",
+    "status": "completa",
+    "access": "Todas las fases, sin CPV ni texto, publicación/adjudicación del 24/11: 4/4 expedientes en una página.",
+    "aggregation": "Consulta independiente del buscador enlazado desde el portal oficial.",
+    "limitations": "La selección incluye adjudicaciones y anulaciones, que no se convierten en convocatorias iniciales."
+  },
+  {
+    "id": "eu-api-wide",
+    "name": "API Euskadi: contraste ampliado hasta diciembre",
+    "territory": "País Vasco",
+    "url": "https://api.euskadi.eus/procurements/contracting-notices",
+    "status": "completa",
+    "access": "51/51 páginas; 2547 registros únicos; 282 con firstPublicationDate exactamente 24/11.",
+    "aggregation": "Consulta independiente ampliada para recuperar anuncios del 24 actualizados después del 25.",
+    "limitations": "Primera publicación no significa convocatoria: se conserva estado y procedimiento. Adjudicaciones directas diferenciadas."
+  },
+  {
+    "id": "andalucia-overlap-day",
+    "name": "Portal andaluz: ventana completa con solapamiento",
+    "territory": "Andalucía",
+    "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/buscador-general",
+    "status": "completa",
+    "access": "15 páginas de 200 con 50 de solapamiento comprobado en cada transición: 2.300 registros únicos hasta cruzar al 23/11. 253 registros con algún anuncio del 24 y 14 candidatos tecnológicos revisados.",
+    "aggregation": "Contraste independiente del archivo agregado; recuperación por ventana descendente sin depender del rango ignorado.",
+    "limitations": "Sin instantánea transaccional; no certifica que el organismo haya comunicado todos los anuncios. Los 253 incluyen publicaciones posteriores de contratos anteriores."
   }
 ]

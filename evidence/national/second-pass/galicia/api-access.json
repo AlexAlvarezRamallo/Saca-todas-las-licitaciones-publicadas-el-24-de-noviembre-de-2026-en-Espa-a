@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-02T17:43:53.106Z",
+  "url": "https://www.contratosdegalicia.gal/api/v1/organismos/215/licitaciones/table?draw=1&start=0&length=10&search%5Bvalue%5D=AMT-2027-0009&search%5Bregex%5D=false&order%5B0%5D%5Bcolumn%5D=0&order%5B0%5D%5Bdir%5D=desc&idioma=es&total=&estados=",
+  "status": 500,
+  "bytes": 341,
+  "sha256": "d32c3eb442d8bbc7d3a2f91ac3f15f736b1385ac5f788a478761e868e2199327"
+}

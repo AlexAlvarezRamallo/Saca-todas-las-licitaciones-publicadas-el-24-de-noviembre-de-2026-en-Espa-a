@@ -18,7 +18,14 @@ export function classify(c:Candidate,target='2026-11-24'):Status{
  return 'incluido';
 }
 export function lotScopeReview(c:Candidate):boolean{return c.budgetNet!==null&&c.budgetNet>=70000&&c.lots.some(l=>l.relevant&&l.budgetNet!==null&&l.budgetNet<70000);}
-export function deduplicate(rows:Candidate[]):Candidate[]{const map=new Map<string,Candidate>();for(const c of rows){const key=(c.authorityId??c.authority.normalize('NFKC').trim().toLowerCase())+'|'+c.expediente.normalize('NFKC').trim().toLowerCase();const old=map.get(key);if(!old){map.set(key,structuredClone(c));continue;}if(old.budgetNet!==null&&c.budgetNet!==null&&old.budgetNet!==c.budgetNet){old.budgetNet=null;old.status='pendiente';old.pending.push('Presupuestos discrepantes entre plataformas');}old.publications=[...new Map([...old.publications,...c.publications].map(p=>[p.url+'|'+p.kind+'|'+p.original,p])).values()];old.evidence.push(...c.evidence);}return [...map.values()];}
+export function deduplicate(rows:Candidate[]):Candidate[]{
+ const result:Candidate[]=[];const normalize=(s:string)=>s.normalize('NFKC').trim().toLowerCase();
+ for(const c of rows){const old=result.find(r=>normalize(r.expediente)===normalize(c.expediente)&&((r.authorityId&&c.authorityId)?r.authorityId===c.authorityId:normalize(r.authority)===normalize(c.authority)));
+ if(!old){result.push(structuredClone(c));continue;}old.authorityId??=c.authorityId;
+ if(old.budgetNet!==null&&c.budgetNet!==null&&old.budgetNet!==c.budgetNet){old.budgetNet=null;old.status='pendiente';old.pending.push('Presupuestos discrepantes entre plataformas');}
+ old.publications=[...new Map([...old.publications,...c.publications].map(p=>[p.url+'|'+p.kind+'|'+p.original,p])).values()];old.evidence.push(...c.evidence);
+ }return result;
+}
 export function priceScore(bid:number,budget:number,bestDiscount:number):number{if(!amount(bid)||!amount(budget)||budget<=0||bid>budget||bestDiscount<=0||bestDiscount>100)throw Error('Fórmula no definida o parámetros inválidos');const discount=(budget-bid)/budget*100;if(discount>bestDiscount+1e-8)throw Error('Baja mayor que BMax');return 50*discount/bestDiscount;}
 export function csvCell(value:string|number|null):string{if(typeof value==='number'){if(!amount(value))throw Error('Importe inválido');return String(value);}let s=value??'';if(/^[\s\u0000-\u0020]*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';}
 // Operación matemática común a Reus e ICUB; no resuelve ambigüedades de aplicación del pliego.

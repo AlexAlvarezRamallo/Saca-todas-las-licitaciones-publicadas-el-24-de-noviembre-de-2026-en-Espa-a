@@ -1,0 +1,195 @@
+{
+  "at": "2026-12-02T17:06:11.812Z",
+  "url": "https://ias1.larioja.org/cex/sistemas/coe/perfil/busca.jsp",
+  "query": "Todas las fases; publicación o adjudicación entre 24/11/2026 y 24/11/2026; sin CPV ni texto",
+  "text": "Expedientes de Contratación Pública\n4 expedientes encontrados, pertenecientes a la fase de Anuncio previo o a la fase de En plazo de presentación o a la fase de Pendientes de adjudicación o a la fase de Adjudicación\nCriterios de Búsqueda: Fecha de Publicación del 24 de noviembre de 2026 al 24 de noviembre de 2026 , Modificados y Complementarios\n\t4 EXPEDIENTES SELECCIONADOS CON LOS CRITERIOS INDICADOS\tExportar a EXCEL\nExportar a PDF\n\nConsejería de Economía, Innovación, Empresa y Trabajo Autónomo\nExpediente\tDescripción\tFase\tP. Contrata (con IVA)\tFechas\n\n Presentación de ofertas\tServicio de redacción del proyecto de instalaciones y dirección técnica de su ejecución para el edificio de oficinas y espacios flexibles en alquiler en el TechRioja de Albelda de Iregua (La Rioja).\tEn plazo\npresentación\t205.675,80 €\t\nPlazo presentación:\n 10-12-2026\n\n\nConsejería de Salud y Políticas Sociales\nExpediente\tDescripción\tFase\tP. Contrata (con IVA)\tFechas\n\n Presentación de ofertas\tServicio de traducción e interpretación para los órganos judiciales adscritos a la Administración de Justicia de la Comunidad Autónoma de La Rioja y la Oficina de Atención a la Víctima del Delito\tEn plazo\npresentación\t121.992,01 €\t\nPlazo presentación:\n 07-01-2027\n\n\n\tSuministro del sistema Next Generation eCall (NG-eCall) en el CECOP SOS Rioja\tAdjudicación\t37.428,18 €\t\nPublicación plataforma:\n Anulación:\t26-11-2026\n\n\nLa Rioja 360 grados Avanza, Sociedad de Promoción de La Rioja, SAU\nExpediente\tDescripción\tFase\tP. Contrata (con IVA)\tFechas\n\n\tActuaciones programadas en el marco del Festival Actual 2027: ¡BIBE Actual!\tAdjudicación\t58.080,00 €\t\nPublicación plataforma:\n Adjudicación:\t24-11-2026\n\n",
+  "links": [
+    {
+      "text": "",
+      "href": ""
+    },
+    {
+      "text": "Exportar a EXCEL",
+      "href": "javascript:excelTable()"
+    },
+    {
+      "text": "Exportar a PDF",
+      "href": "javascript:pdfTable()"
+    },
+    {
+      "text": "Presentación de ofertas",
+      "href": "https://www.larioja.org/contratacion-publica/es/licitaciones/licitacion-electronica"
+    },
+    {
+      "text": "Presentación de ofertas",
+      "href": "https://www.larioja.org/contratacion-publica/es/licitaciones/licitacion-electronica"
+    }
+  ],
+  "fields": [
+    {
+      "name": "",
+      "type": "submit",
+      "value": " Nueva Búsqueda "
+    },
+    {
+      "name": "",
+      "type": "submit",
+      "value": "19-7-2.01-0008/2026"
+    },
+    {
+      "name": "p_cod_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_ano_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_num_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_perfil",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_asunto",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_registro",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "",
+      "type": "submit",
+      "value": "06-7-2.01-0023/2027"
+    },
+    {
+      "name": "p_cod_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_ano_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_num_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_perfil",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_asunto",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_registro",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "",
+      "type": "submit",
+      "value": "06-4-3.04-0106/2026"
+    },
+    {
+      "name": "p_cod_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_ano_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_num_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_perfil",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_asunto",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_registro",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "",
+      "type": "submit",
+      "value": "60-7-3.04-0065/2026"
+    },
+    {
+      "name": "p_cod_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_ano_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_num_exp",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_perfil",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_asunto",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "p_registro",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "instalacion",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "lista_exped",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "nombreDocumento",
+      "type": "hidden",
+      "value": "[omitido]"
+    },
+    {
+      "name": "extDocumento",
+      "type": "hidden",
+      "value": "[omitido]"
+    }
+  ]
+}

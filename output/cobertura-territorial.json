@@ -2,58 +2,65 @@
   {
     "region": "Andalucía",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Buscador oficial: 5.000 registros recientes leídos hasta fechas anteriores al 24; el servidor ignoró el rango solicitado, por lo que se filtraron las fechas realmente devueltas. Consulta de apoyo; sin certificación de histórico íntegro.",
+    "independent": "Nueva consulta independiente: 15 páginas de 200, con solapamiento de 50 IDs comprobado en cada transición, hasta cruzar al 23/11. 2.300 IDs únicos; 253 con algún anuncio del 24, aunque se hayan actualizado después. Catorce candidatos tecnológicos descartados por anuncio inicial anterior o publicación de contrato adjudicado. Sin nuevo incluido.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "Consulta pública sin instantánea transaccional; no certifica que el organismo haya comunicado todos los anuncios ni excluye modificaciones posteriores."
   },
   {
     "region": "Aragón",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "El punto autonómico indica que su información complementa el perfil alojado en PLACSP. [Fuente oficial](https://www.aragon.es/plataforma-de-contratacion-del-sector-publico/perfil-del-contratante). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.aragon.es/plataforma-de-contratacion-del-sector-publico/perfil-del-contratante"
   },
   {
     "region": "Asturias",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "El portal declara publicación simultánea en PLACSP. [Fuente oficial](https://tramita.asturias.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=HOME_CONTRATANTE). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://tramita.asturias.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=HOME_CONTRATANTE"
   },
   {
     "region": "Illes Balears",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "La plataforma autonómica remite las licitaciones desde el 24/07/2017 a PLACSP. [Fuente oficial](https://plataformadecontractacio.caib.es/ListaOrganos.jsp?idi=es). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://plataformadecontractacio.caib.es/ListaOrganos.jsp?idi=es"
   },
   {
     "region": "Canarias",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "El portal sitúa las nuevas licitaciones sujetas a LCSP en el perfil alojado en PLACSP. [Fuente oficial](https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/contratacion-y-concesion-servicios/actividad-contractual/contratos/). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/contratacion-y-concesion-servicios/actividad-contractual/contratos/"
   },
   {
     "region": "Cantabria",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "El convenio declara alojamiento directo de los perfiles del Gobierno de Cantabria en PLACSP. [Fuente oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25220). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25220"
   },
   {
     "region": "Castilla-La Mancha",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "El convenio declara todos sus perfiles de contratante alojados en PLACSP. [Fuente oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25221). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25221"
   },
   {
     "region": "Castilla y León",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "Cláusula segunda: todos sus perfiles de contratante alojados en PLACSP. [Fuente oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26793). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26793"
   },
   {
     "region": "Cataluña",
@@ -65,16 +72,18 @@
   {
     "region": "Comunitat Valenciana",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "Cláusula segunda: todos los perfiles de la Generalitat alojados en PLACSP. [Fuente oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25225). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25225"
   },
   {
     "region": "Extremadura",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "Cláusula segunda: todos sus perfiles de contratante alojados en PLACSP. [Fuente oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25222). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25222"
   },
   {
     "region": "Galicia",
@@ -93,9 +102,10 @@
   {
     "region": "Región de Murcia",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "El portal explica la interconexión con PLACSP y separa el buscador anterior al 19/05/2020. No se toma ese buscador antiguo como fuente de convocatorias nuevas. [Fuente oficial](https://transparencia.carm.es/plataforma-de-contratacion-carm). La consulta de anuncios se realiza en los canales nacionales procesados; no se declara un segundo censo autonómico independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta de publicación está documentada; ello no certifica que nunca existan omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://transparencia.carm.es/plataforma-de-contratacion-carm"
   },
   {
     "region": "Navarra",
@@ -107,29 +117,31 @@
   {
     "region": "País Vasco",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "JSON reciente: 524 registros, 36 del día. Ventana limitada, más archivo agregado y revisión documental puntual.",
+    "independent": "API REST oficial: contraste ampliado de 51 páginas, 2547 registros únicos y 282 con firstPublicationDate del 24. Ventana hasta 03/12 para no perder anuncios del 24 actualizados después; 31 candidatos de filtro amplio evaluados. Además, contraste inicial de 16 páginas y revisión de PPT.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La primera publicación de un contrato menor puede ser su adjudicación; no toda firstPublicationDate es una convocatoria inicial."
   },
   {
     "region": "La Rioja",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "Buscador oficial: todas las fases y modificados, fecha publicación/adjudicación del 24; 4/4 expedientes en una página. Sin incluido del ámbito. Acceso directo al buscador enlazado desde el portal oficial; el portal principal devolvió 403.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "El resultado incluye adjudicación/anulación; se distingue de convocatoria inicial."
   },
   {
     "region": "Ceuta",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "Convenio de enero de 2026, cláusula segunda: todos sus perfiles de contratante alojados directamente en PLACSP. [Fuente oficial](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2592). Consulta de anuncios en los canales nacionales procesados; no se presenta como un censo independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta oficial está documentada; no certifica ausencia de omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2592"
   },
   {
     "region": "Melilla",
     "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
-    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "independent": "Convenio de febrero de 2026 publicado en BOME 6361: alojamiento directo de los perfiles de sus órganos de contratación en PLACSP. [Fuente oficial](https://bomemelilla.es/bome/BOME-B-2026-6361/articulo/254). Consulta de anuncios en los canales nacionales procesados; no se presenta como un censo independiente.",
     "status": "limitada",
-    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+    "limitation": "La ruta oficial está documentada; no certifica ausencia de omisiones o retrasos del organismo publicador.",
+    "officialRoute": "https://bomemelilla.es/bome/BOME-B-2026-6361/articulo/254"
   }
 ]
