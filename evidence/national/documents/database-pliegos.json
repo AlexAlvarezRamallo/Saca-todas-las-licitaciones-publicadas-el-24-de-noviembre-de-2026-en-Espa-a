@@ -1,0 +1,20 @@
+[
+  {
+    "name": "↗ Pliego.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=T02sHW8YnFYgjCEBH1mFazcPRrKxq9hcBLVEVcUK7zD2xu%2BwNpZsZZ4EPK391uS6T6B9KPvK6OVUcBtRPWqgGURGC2TWuJIwA59/81DGFZ61aXEvq3KHa/AEHgtDrQw0",
+    "file": "database-pliego-1.pdf",
+    "bytes": 1107401,
+    "sha256": "f48159563e7bec72db3985f3decb5ccc20ecf416801a86d00aa151da0d973550",
+    "at": "2026-12-02T12:08:33.499Z",
+    "status": "superada"
+  },
+  {
+    "name": "↗ Pliego.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jQq/ED3oSwUmo%2B1uPPIOqHTWGjPSmcDUrVQdTQ6DikbmZ5xJaK%2By%2BzyCyun0ZAJnA/d8CoEO3owutiWFdr0UVXWxeuTmwtYxnAUtGGe9Vh/DdQD9RyhUmzT4jZ2In4zL",
+    "file": "database-pliego-2.pdf",
+    "bytes": 1107401,
+    "sha256": "f48159563e7bec72db3985f3decb5ccc20ecf416801a86d00aa151da0d973550",
+    "at": "2026-12-02T12:08:43.321Z",
+    "status": "superada"
+  }
+]

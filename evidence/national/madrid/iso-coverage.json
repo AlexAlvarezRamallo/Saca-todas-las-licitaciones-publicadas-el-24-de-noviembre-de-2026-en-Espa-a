@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-02T11:52:41.945Z",
+  "paginationComplete": true,
+  "log": [
+    {
+      "page": 0,
+      "url": "https://contratos-publicos.comunidad.madrid/contratos?tipo_publicacion=4&createddate=2026-11-24&createddate_1=2026-11-24",
+      "filters": [
+        {
+          "name": "tipo_publicacion",
+          "value": "4"
+        },
+        {
+          "name": "createddate",
+          "value": "2026-11-24"
+        },
+        {
+          "name": "createddate_1",
+          "value": "2026-11-24"
+        }
+      ]
+    }
+  ]
+}

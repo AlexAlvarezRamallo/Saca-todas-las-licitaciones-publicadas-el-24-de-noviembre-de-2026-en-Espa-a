@@ -1,34 +1,35 @@
-# Licitaciones verificadas · 24/11/2026
+# Observatorio de licitaciones · 24/11/2026
 
-**Empieza por [Cómo ver y probar la aplicación](COMO_VER_Y_PROBAR.md).** La web ya está generada: con Node.js 24+ puedes ejecutar `node scripts/server.mjs` y abrir http://127.0.0.1:4173/ sin instalar dependencias.
+**7 incluidos, 458 excluidos y 1 pendiente; 466 candidatos. Cobertura no certificada como exhaustiva.**
 
-El repositorio incluye código, resultados, capturas y registros de cobertura. Los originales completos de investigación se excluyen por contener firmas o contactos; la compilación conserva sus hashes documentados si no encuentra los PDF. Los enlaces oficiales siguen disponibles en las fichas. Consulta [qué evidencias se comparten](evidence/README.md).
-
-**Empieza por [Cómo ver y probar la aplicación](COMO_VER_Y_PROBAR.md).** La web ya está generada: con Node.js 24+ puedes ejecutar `node scripts/server.mjs` y abrir http://127.0.0.1:4173/ sin instalar dependencias.
-
-El repositorio incluye código, resultados, capturas y registros de cobertura. Los originales completos de investigación se excluyen por contener firmas o contactos; la compilación conserva sus hashes documentados si no encuentra los PDF. Los enlaces oficiales siguen disponibles en las fichas. Consulta [qué evidencias se comparten](evidence/README.md).
-
-3 incluidos, 103 excluidos y 13 pendientes sobre 119 candidatos. Cobertura nacional incompleta. Véanse [informe](output/informe.md), [guion para exponer](output/resumen-exposicion.md) y [QA](output/qa.md).
-
-Requiere Node.js 24+ y npm. En PowerShell:
+Empieza por [cómo ver y probar](COMO_VER_Y_PROBAR.md). Con Node.js 24+ y el proyecto descargado, ejecuta:
 
 ```powershell
-npm.cmd ci --cache .npm-cache
-npm.cmd run build
-npm.cmd test
-npm.cmd start
+node scripts/server.mjs
 ```
 
-Abrir http://127.0.0.1:4173/; Ctrl+C detiene el servidor. Escucha solo en loopback. La entrada soportada usa servidor, no file://. Con Microsoft Edge instalado y servidor activo: `npm.cmd run test:browser`.
+Abre http://127.0.0.1:4173/. No hace falta instalar dependencias para ver la web preparada. La URL es local y no es una web alojada. Ctrl+C detiene el servidor.
 
-El conjunto ensamblado se exporta desde src/data.ts, con la ampliación documental en src/review-data.ts. Genera web, Markdown, JSON y CSV sin datos sintéticos. Los filtros son fecha oficial del anuncio inicial 24/11/2026, PBL total sin IVA estrictamente menor de 70.000 € y alcance web/software/IA. ICUB se identifica como consultoría técnica relacionada con desarrollo web, sin programación directa. Las licencias estándar solo entran con desarrollo confirmado.
+Para reconstruir y probar:
 
-La ampliación está en evidence/recheck/: ZIP y trazas de los 52 ATOM, 24.245 entradas/versiones; consulta PSCP de 257 filas; JSON reciente de Euskadi, pliegos y revisiones de navegador. scripts/process-monthly.mjs procesa el ZIP ya descargado. scripts/integrate-review.mjs reconstruye src/review-data.ts desde baseline.json y las evidencias locales; después ejecutar build. No reconsulta Internet ni inventa verificaciones. Los scripts de investigación separados no son un recolector nacional completo.
+```powershell
+npm.cmd ci
+npm.cmd run build
+npm.cmd test
+```
 
-Completados: lectura del ZIP agregado de noviembre y consulta concreta del conjunto catalán. Limitados: PLACSP alojadas, menores, histórico territorial y otros canales. «Completa» en una fuente se refiere únicamente al archivo o consulta descritos, nunca a todo un territorio.
+En macOS/Linux usa npm. Con Edge y servidor activo, npm.cmd run test:browser ejecuta las comprobaciones de interfaz.
 
-Documentos con SHA-256 en output/document-hashes.json. Extracción/render con PDF.js; páginas críticas revisadas visualmente. Sin OCR real: la prueba de escaneado solo verifica su derivación a pendiente.
+- [Informe y fichas completas](output/informe.md)
+- [Guion/resumen para exponer](output/resumen-exposicion.md)
+- [Cobertura: 17 comunidades y 2 ciudades](output/cobertura-territorial.md)
+- [JSON](output/licitaciones.json), [CSV](output/licitaciones.csv), [fuentes](output/fuentes.json), [búsquedas](output/busquedas.json)
+- [QA](output/qa.md), [capturas](evidence/screenshots), [hashes documentales](output/document-hashes.json)
 
-Seguridad: HTTPS y dominios oficiales exactos, DNS público validado por salto, cuatro redirecciones como máximo. Descarga por defecto 15 s y 8 MiB; configuración acotada a 60 s y 64 MiB para archivos oficiales grandes. Scripts de reintento secuenciales, máximo dos intentos por página. No hay fijación de DNS a la conexión TLS: limitación documentada. ZIP acotado a 64 MiB por miembro y 1 GiB descomprimido total; XML sin DTD. Texto externo mediante textContent, CSP y CSV neutralizado.
+Se usa fecha oficial del anuncio inicial y PBL total sin IVA <70.000 €. La implantación, migración personalizada y adaptación técnica de software se incluyen cuando el pliego las exige, identificando su alcance. No se equiparan licencias o hardware sin esos trabajos a desarrollo.
 
-Las pruebas cubren reglas, fórmulas, seguridad y coherencia de exportaciones. Edge verifica 390/768/1440 px, teclado, fichas, filtros, fallos y reintentos. No equivale a auditoría WCAG integral. No se usaron credenciales, no se enviaron ofertas ni se publicó la web.
+Canales procesados: ventana estatal de 29 páginas, ZIP de menores (98 ATOM/48.603 entradas) y ZIP agregado (52 ATOM/24.245 entradas). Las consultas territoriales concretas y sus límites se describen en la matriz. Invox Galicia sigue pendiente por HTTP 500 y PPT inaccesible. No se promete coincidencia con una lista de referencia no facilitada.
+
+Los originales documentales y volcados completos quedan fuera del repositorio por contener firmas/contactos. La compilación conserva los hashes documentados si no encuentra los PDF; no equivale a una nueva descarga o auditoría. Los scripts de investigación necesitan originales locales; no son necesarios para arrancar la web. El conjunto ensamblado es src/review-data.ts, exportado por src/data.ts.
+
+Descargas generales: HTTPS, lista exacta de dominios, DNS público por salto, cuatro redirecciones, 15 s/8 MiB por defecto y configuración acotada. Investigación nacional: ZIP acotado a 256 MiB/15 min, inactividad 30 s; ATOM grandes hasta 32 MiB/3 min ; cadena ATOM secuencial y precarga con hasta tres solicitudes simultáneas. El ZIP estatal agotó su tiempo; la ventana se completó después mediante su cadena ATOM. Miembros ZIP de hasta 64 MiB, total descomprimido hasta 3 GiB; CRC comprobado al reutilizar miembros del ZIP parcial. DNS no fijado a TLS: limitación documentada. No se ejecutan instrucciones externas.

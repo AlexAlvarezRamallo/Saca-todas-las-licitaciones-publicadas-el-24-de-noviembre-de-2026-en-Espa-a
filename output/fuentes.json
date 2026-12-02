@@ -128,5 +128,45 @@
     "access": "524 registros leídos; 36 del 24/11. Mobility y Parlamento contrastados; nuevo caso de 190.000 € descartado.",
     "aggregation": "Coincidencias cruzadas con ZIP agregado.",
     "limitations": "Ventana reciente; no cubre todos los estados ni histórico completo."
+  },
+  {
+    "id": "state-window",
+    "name": "PLACSP alojadas — ventana de actualizaciones del día",
+    "territory": "España / perfiles alojados",
+    "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3.atom",
+    "status": "completa",
+    "access": "29 páginas ATOM encadenadas; frontera alcanzada el 23/11. 220 candidatos distintos del cribado.",
+    "aggregation": "Perfiles alojados; canal separado de agregadas y menores.",
+    "limitations": "Completa la ventana desde la cabecera recibida, no el ZIP estatal ni la integridad de todas las fuentes autonómicas."
+  },
+  {
+    "id": "minor-month",
+    "name": "PLACSP menores — noviembre completo",
+    "territory": "España / menores alojados",
+    "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip",
+    "status": "completa",
+    "access": "98 ATOM; 48603 entradas/versiones; 132 candidatos distintos.",
+    "aggregation": "Canal de menores alojados, separado de las plataformas agregadas.",
+    "limitations": "No demuestra cobertura íntegra de menores publicados únicamente en portales autonómicos."
+  },
+  {
+    "id": "navarra-day",
+    "name": "Navarra: buscador oficial del 24/11",
+    "territory": "Navarra / anuncios de licitación",
+    "url": "https://hacienda.navarra.es/sicpportal/mtoBuscadorAnuncios.aspx",
+    "status": "completa",
+    "access": "Cuatro anuncios; paginación agotada; ningún objeto relevante tras leer los cuatro.",
+    "aggregation": "Consulta independiente del canal agregado.",
+    "limitations": "Solo anuncios y filtro descritos, no una auditoría de todos los documentos del portal."
+  },
+  {
+    "id": "madrid-day",
+    "name": "Madrid: convocatorias del 24/11",
+    "territory": "Comunidad de Madrid / portal",
+    "url": "https://contratos-publicos.comunidad.madrid/contratos?tipo_publicacion=4&createddate=2026-11-24&createddate_1=2026-11-24",
+    "status": "completa",
+    "access": "Cuatro resultados, una página; ningún objeto relevante. Fechas ISO contrastadas.",
+    "aggregation": "Consulta independiente; otras entidades madrileñas también aparecen en PLACSP.",
+    "limitations": "Solo convocatorias del portal con el filtro indicado; no sustituye PLACSP ni menores."
   }
 ]

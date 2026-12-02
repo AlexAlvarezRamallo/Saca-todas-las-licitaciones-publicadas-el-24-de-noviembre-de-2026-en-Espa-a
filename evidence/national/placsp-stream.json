@@ -1,0 +1,17 @@
+{
+  "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
+  "startedAt": "2026-12-02T11:39:51.629Z",
+  "maximumBytes": 268435456,
+  "totalLimitMs": 900000,
+  "idleLimitMs": 30000,
+  "headers": {
+    "content-type": "application/zip",
+    "content-length": null,
+    "last-modified": "Tue, 01 Dec 2026 05:00:28 GMT",
+    "etag": "\"b709e72-6618b67adf4bb\""
+  },
+  "status": "fallida",
+  "bytes": 157022688,
+  "error": "Error: Límite total 15 minutos",
+  "finishedAt": "2026-12-02T11:54:51.634Z"
+}

@@ -3,6 +3,8 @@ export function safeUrl(s) { const u = new URL(s); if (u.protocol !== 'https:' |
     throw Error('URL HTTPS requerida'); return u.href; }
 export function amount(n) { return typeof n === 'number' && Number.isFinite(n) && n >= 0 && Number.isSafeInteger(Math.round(n * 100)) && Math.abs(n * 100 - Math.round(n * 100)) < 1e-5; }
 export function classify(c, target = '2026-11-24') {
+    if (c.publicationReview === 'no-inicial-confirmado')
+        return 'excluido';
     if (c.initialDate !== null && c.initialDate !== target)
         return 'excluido';
     if (c.budgetNet !== null && c.budgetNet >= 70000)
@@ -53,6 +55,8 @@ export function validate(data) {
         if (!c.id || ids.has(c.id) || !c.expediente || !c.authority || !c.title || !['incluido', 'excluido', 'pendiente'].includes(c.status) || !['si', 'no', 'pendiente'].includes(c.scope))
             throw Error('Identidad/estado inválido');
         ids.add(c.id);
+        if (c.publicationReview !== undefined && (c.publicationReview !== 'no-inicial-confirmado' || !c.evidence.some(e => e.field === 'noticeEligibility' && e.state === 'verificado')))
+            throw Error('Revisión de publicación sin evidencia');
         for (const key of ['budgetNet', 'budgetGross', 'estimatedValue'])
             if (c[key] !== null && !amount(c[key]))
                 throw Error('Importe inválido');

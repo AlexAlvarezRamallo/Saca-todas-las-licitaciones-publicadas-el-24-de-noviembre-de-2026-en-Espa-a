@@ -1,1 +1,1 @@
-﻿import './summarize-review-qa.mjs';
+﻿import './summarize-national-qa.mjs';

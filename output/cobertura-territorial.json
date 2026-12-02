@@ -1,0 +1,135 @@
+[
+  {
+    "region": "Andalucía",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Buscador oficial: 5.000 registros recientes leídos hasta fechas anteriores al 24; el servidor ignoró el rango solicitado, por lo que se filtraron las fechas realmente devueltas. Consulta de apoyo; sin certificación de histórico íntegro.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Aragón",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Asturias",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Illes Balears",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Canarias",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Cantabria",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Castilla-La Mancha",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Castilla y León",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Cataluña",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Datos abiertos: 257/257 filas con fecha de anuncio del 24; histórico inicial contrastado para los incluidos. El campo puede reflejar rectificaciones.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Comunitat Valenciana",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Extremadura",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Galicia",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Archivo agregado consultado. El perfil de Invox responde HTTP 500; no fue posible obtener su PPT. La consulta independiente queda limitada.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Comunidad de Madrid",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Convocatorias del portal: 4/4 resultados del 24 con fechas ISO. Sin coincidencias del ámbito en ese filtro. Otras entidades madrileñas se consultan también en PLACSP.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Región de Murcia",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Navarra",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Buscador oficial: 4/4 anuncios publicados el 24; sin coincidencias del ámbito en ese filtro.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "País Vasco",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "JSON reciente: 524 registros, 36 del día. Ventana limitada, más archivo agregado y revisión documental puntual.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "La Rioja",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Ceuta",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  },
+  {
+    "region": "Melilla",
+    "channel": "PLACSP alojadas + archivo agregado + menores alojados, según la plataforma del órgano",
+    "independent": "Consulta por los canales estatales y de agregación. No se acredita una búsqueda autónoma independiente completa.",
+    "status": "limitada",
+    "limitation": "La lectura completa de un canal no certifica por sí sola la recepción íntegra de todos los anuncios del territorio."
+  }
+]

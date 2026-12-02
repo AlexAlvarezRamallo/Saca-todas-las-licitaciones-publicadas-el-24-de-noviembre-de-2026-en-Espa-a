@@ -1,0 +1,182 @@
+[
+  {
+    "exp": "LIC_000014/2026",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=P58Z26Ns4HsL8qFLSC2g8Tfjm9X025Fx4TfEbAX%2BNiPdQ0i1/ECO5mNfcdDglem81YN3WeXxCeE86rCBPGfKG/R0VOfjzFKMUMXt/8pxRk0ZyAJWGsSt0OzTSTyw9JAs",
+    "file": "state-LIC_000014_2026-PCAP-0.pdf",
+    "at": "2026-12-02T12:15:37.030Z",
+    "status": "superada",
+    "bytes": 908677,
+    "sha256": "b67ab06a4068039dc945ee030248627cede2e9db2ba8b3bf912b8140b6aa0706"
+  },
+  {
+    "exp": "LIC_000014/2026",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=1JNPi5gbZ6xxK/LDHEBZuG0Ga0g7CZW83ySH9Ao2YAstSegQTE2ilAcKrUjnMPXFr/zTTVPVZ5OkxM1q6wDJYYEpqYIqvwH9ESAUIh/JxpaB0nvVKRzfe4rpHcnlPhSZ",
+    "file": "state-LIC_000014_2026-PPT-0.pdf",
+    "at": "2026-12-02T12:15:41.394Z",
+    "status": "superada",
+    "bytes": 490304,
+    "sha256": "83e9def240752daa316537c9021baecf6fc4da32ef2f3a292298ae80baf72158"
+  },
+  {
+    "exp": "2026-065",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nWdW7Kt%2BHT689y5Sv19ngQd4cJSVgTFM%2BUQDlIKd2pv4i44G8ND1niUhLR74AzGxHcaDFyqhRPosHytfqAYm8pmAnMW5iY%2B%2B0yxb%2Bfp6fFrVTD3T98KC0nSgQFM0q%2B5s",
+    "file": "state-2026-065-PCAP-0.pdf",
+    "at": "2026-12-02T12:15:45.938Z",
+    "status": "superada",
+    "bytes": 575326,
+    "sha256": "92de65a0c08eb05a512b330e94746391d9dc5f7182542734f9f885cac0150748"
+  },
+  {
+    "exp": "2026-065",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NHKfhEI5KjlupDxKl4Fq2v7sqU2D%2BVaRBity6c3eNeb2FtGrLAtEJ9RtzbLK2bNH/6iYkFMKfkmfsDI%2BH8SJz1FDAPiH11DPqMvnKpvYE6Bt/o8fNevwsujgRzaBbugn",
+    "file": "state-2026-065-PPT-0.pdf",
+    "at": "2026-12-02T12:15:47.452Z",
+    "status": "superada",
+    "bytes": 182059,
+    "sha256": "c476dfcc5df607cdd4d77978748d162a1a4828a7e5bc41de825d60957978a9b5"
+  },
+  {
+    "exp": "2026CONTRA000112",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2Bl0bg3tkbr33KSyq1vY4dExWnP369BokrlPLXB/fATmwD4hd82JT7lC6SabBcv5v5cJA3aw7reRgCOn2wrnT/vxeTid5BYlR%2BmqxcVV1pPJJOVDbGCDM%2BMigrvuVS7Rv",
+    "file": "state-2026CONTRA000112-PCAP-0.pdf",
+    "at": "2026-12-02T12:15:55.829Z",
+    "status": "superada",
+    "bytes": 859635,
+    "sha256": "ea0f3d17541084a4ad592ae17d494045b4e4241813092f892e2071f1acd97593"
+  },
+  {
+    "exp": "2026CONTRA000112",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=3G3vQoC%2BSko6j12vE62hL7pFgUez6GH2Rd/XVPieLt2ZKzZYkepeRZz%2BmL4obRdiS2z77kWdi63oh6dxK3ktnkYYhCiI/9zd0GoRE/NB9uY//q7NB2iMZvNyf0xrJmjt",
+    "file": "state-2026CONTRA000112-PPT-0.pdf",
+    "at": "2026-12-02T12:15:59.666Z",
+    "status": "superada",
+    "bytes": 421947,
+    "sha256": "b589e2c5e5feddd5e62cbc3757a5695a95349d7b603f3d4c325cc71109eb9700"
+  },
+  {
+    "exp": "S-04790-2026",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=aKOU3WH6VbDOtXftsSSqXJp/mPeDrk1TYPF5QWxXCy5gXdBYIrzOW7yIsICsYkwg5tHt13oZz08HGw0vNBR%2BS0/bCTSaJbSfRfqMRngB5SLDdQD9RyhUmzT4jZ2In4zL",
+    "file": "state-S-04790-2026-PCAP-0.pdf",
+    "at": "2026-12-02T12:16:03.972Z",
+    "status": "superada",
+    "bytes": 464702,
+    "sha256": "e89cf3b4d3495f239e2faf04d54db6be4ac4dc26f913070da0bc4c2e74b4fab5"
+  },
+  {
+    "exp": "S-04790-2026",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=REzdDAHhlvzeKZliL4xk4YOa2oJnRRZdtMQIZvQlLx09FeLBZ9f4H2i6Lcv81oMmYHauD9RikSIS6EIucJL7eKFCqt1F/4oUnfyJ3S0zz1qHAj0WEJrB5sP7amrh2jBD",
+    "file": "state-S-04790-2026-PPT-0.pdf",
+    "at": "2026-12-02T12:16:08.300Z",
+    "status": "superada",
+    "bytes": 290246,
+    "sha256": "6fcb5d568a5e482124d0edf7cca5e92bcb0731fc50cc3e85a8f9e88c8fc174ff"
+  },
+  {
+    "exp": "1126.1026R",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=QeM03088B25TepjEjOGgaNsQ2L1BaVFGjKP2l7Yn5/uVevJvHBDfXp03kaiKjywfq8GfuD5KARG9KeRLEXmZwy63QImuF0KjR5tVrqwSKYAC1/zDIE0Kw/PWNnLS0Z0z",
+    "file": "state-1126_1026R-PCAP-0.pdf",
+    "at": "2026-12-02T12:16:14.647Z",
+    "status": "superada",
+    "bytes": 397102,
+    "sha256": "e8db0068cc9f34a5575f53e04275d6dfc82cf9db69fa69b842c8d5ee3c2730ba"
+  },
+  {
+    "exp": "1126.1026R",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TFunwTPjTgAewV4BwdIWjY/3CeO5Twrg80FL3WkKvPvnHQlEq5mdJILlYuTXQn1aB4kxA60Icj4TkF5rmLoPdFXfcvNuxQTF2GTKNRMI3euB0nvVKRzfe4rpHcnlPhSZ",
+    "file": "state-1126_1026R-PPT-0.pdf",
+    "at": "2026-12-02T12:16:33.013Z",
+    "status": "superada",
+    "bytes": 1421918,
+    "sha256": "67ebf013919b9203ddeb28fa778ae9049305855c9242015c88c9870be97731ad"
+  },
+  {
+    "exp": "2026000129/SERV/HAC",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK",
+    "file": "state-2026000129_SERV_HAC-PCAP-0.pdf",
+    "at": "2026-12-02T12:16:36.351Z",
+    "status": "superada",
+    "bytes": 317886,
+    "sha256": "c2806d5bc4a73db7a79c06bb8994bf22dbe8bb17d8abad20a455e0c014822e76"
+  },
+  {
+    "exp": "2026000129/SERV/HAC",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn",
+    "file": "state-2026000129_SERV_HAC-PPT-0.pdf",
+    "at": "2026-12-02T12:16:39.307Z",
+    "status": "superada",
+    "bytes": 352742,
+    "sha256": "9177f8d91a36e9f951b96c3a05b74c75e27c6355247e57b8af6ef63db7c57d4e"
+  },
+  {
+    "exp": "26/ANT/59252",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=K7DqUoR/vq4ernjbruHTPxbcvHKzaAAQ0tYb5IFLBgeKptu9u27XzCS4OTzeFuG/z/0tnRACEhSPpNE4N2zBfw2LqpuA5xqnEew6YdJjdb4C1/zDIE0Kw/PWNnLS0Z0z",
+    "file": "state-26_ANT_59252-PCAP-0.pdf",
+    "at": "2026-12-02T15:32:27.024Z",
+    "status": "superada",
+    "bytes": 257357,
+    "sha256": "72444594613fd1379980d97d471673557594b5bb9f38a4bfb42641e6b99638fc"
+  },
+  {
+    "exp": "26/ANT/59252",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=n2%2B1gp/CtdxkgKMD1hXRNrVwolo7Fa3Ig4V3EwQ4A%2B6gE94Xd0m/Ahc59l3wVdUrdIIagG3HKDz%2BGg3Ajb60QzJfQb3LqR3GB9XgQcJiyXj6CYyL7SIrUOBFfNf52ZqA",
+    "file": "state-26_ANT_59252-PPT-0.pdf",
+    "at": "2026-12-02T15:32:27.537Z",
+    "status": "superada",
+    "bytes": 202307,
+    "sha256": "4b280a033e6b0f9154aa694b85027ef8db190666e1cab67e6fa543830c1295a0"
+  },
+  {
+    "exp": "310/26",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16/RuggqotHDsiWeR921ji6hT9b%2BY5C4Yc/ciL1ht/o8fNevwsujgRzaBbugn",
+    "file": "state-310_26-PCAP-0.pdf",
+    "at": "2026-12-02T15:32:28.349Z",
+    "status": "superada",
+    "bytes": 494779,
+    "sha256": "34f776515e909d2da9dea7806733a2912f1e208c583903faaf7a4af5d97e05db"
+  },
+  {
+    "exp": "310/26",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ",
+    "file": "state-310_26-PPT-0.pdf",
+    "at": "2026-12-02T15:32:28.820Z",
+    "status": "superada",
+    "bytes": 267433,
+    "sha256": "91fdd5ae38c67e7560bd04f802a03b91025dedbe18f360c31e7a9d0c9ca02fb3"
+  },
+  {
+    "exp": "300/2026/00590",
+    "kind": "PCAP",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WGglP8hnlLCE1wW48ebeDnY9v19wtE4T/6QtdoYAnBVRkheuRajZZnZRSG93yvdsj23F5JRZ0AeU7Y6wk9I0PP/d%2BBCstsjh/23c1QMG4cffdyQgZAdTm3EfcUAC7CJ6",
+    "file": "state-300_2026_00590-PCAP-0.pdf",
+    "at": "2026-12-02T15:32:30.387Z",
+    "status": "superada",
+    "bytes": 439936,
+    "sha256": "7bc9fa6a096d445397efbc211f9001aa6b76c0df5a11439633e33791cd70b4aa"
+  },
+  {
+    "exp": "300/2026/00590",
+    "kind": "PPT",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z5vv4YzyFjNHHEWJL6DlszXJIzmxTbAbMtZORBurClColOGEb3ChaHFJMemJlaaM7ygwPdoZzfOiRhZ%2BJv3Srjwf66Zx612p1zMC41pIkSgZyAJWGsSt0OzTSTyw9JAs",
+    "file": "state-300_2026_00590-PPT-0.pdf",
+    "at": "2026-12-02T15:32:31.665Z",
+    "status": "superada",
+    "bytes": 392470,
+    "sha256": "14cca84efcca00ca93bd83fc88b931aac7a51ecf413e57d87b51343be24f48dd"
+  }
+]

@@ -64,25 +64,25 @@
   },
   {
     "id": "burgos-lead",
-    "expediente": "2026000129/SERV/HAC (identificador pendiente de fuente oficial)",
-    "status": "pendiente",
-    "reason": "Pista de búsqueda: falta acceso al anuncio oficial y PPT para determinar si hay desarrollo; no se incluyen importes secundarios como verificados.",
-    "url": null,
+    "expediente": "2026000129/SERV/HAC",
+    "status": "incluido",
+    "reason": "Mantenimiento adaptativo de software: el lote 2 incluye 50 horas anuales para adaptación de informes, migraciones e integraciones (PPT §5.3). PBL total 25.200 € sin IVA y convocatoria del 24/11.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
     "discoveryUrl": "https://licto.es/licitaciones/castilla-y-leon/burgos/servicio-de-mantenimiento-del-sistema-de-control-de-presencia-y-de-las-tabletas-de-firma-electronica-biometrica-2026000129servhac"
   },
   {
     "id": "calvia-lead",
-    "expediente": "Sin identificar: pista Calvià A3NNUVA",
-    "status": "pendiente",
-    "reason": "Pista de búsqueda sin evidencia oficial accesible. Una licencia estándar no basta: falta comprobar si el PPT exige desarrollo.",
-    "url": null,
+    "expediente": "2026-065",
+    "status": "incluido",
+    "reason": "Contrato mixto con implantación, análisis funcional, configuración y migración personalizada de datos (PPT §§1 y 3.2), además de SaaS y soporte. Incluido como trabajo relacionado con implantación/integración de software; no se especifica programación a medida.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
     "discoveryUrl": "https://licitaciones.io/licitacion/licitacion-de-saas-gestion-rrhh-y-nominas-a3innuva-c9430bde1a52"
   },
   {
     "id": "gesplan-lead",
-    "expediente": "24802/2026 (identificador pendiente de fuente oficial)",
-    "status": "pendiente",
-    "reason": "Pista secundaria informa de adjudicación publicada el 24/11, no convocatoria inicial; pendiente de contraste oficial para cerrar la clasificación.",
+    "expediente": "24802/2026",
+    "status": "excluido",
+    "reason": "Registro oficial de menores: adjudicación de 10/11/2026 publicada el 24/11 como DOC_CAN_ADJ, no convocatoria inicial.",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ONOXKbqfcW8ebB%2FXTwy0A%3D%3D",
     "discoveryUrl": "https://www.alicitar.es/licitacion/31178728/servicio-denominado-mantenimiento-de-seguridad-desarrollos-evolutivos-y-desarrol"
   },
@@ -90,14 +90,14 @@
     "id": "selae-336",
     "expediente": "26/336",
     "status": "excluido",
-    "reason": "El feed oficial sitúa la convocatoria inicial antes del día objetivo; el 24/11 corresponde a adjudicación. Descartado por fecha, sin evaluar alcance técnico.",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QZI0BcodmlYZDGvgaZEVxQ%3D%3D"
   },
   {
     "id": "selae-301",
     "expediente": "26/301",
     "status": "excluido",
-    "reason": "El feed oficial sitúa la convocatoria inicial antes del día objetivo; el 24/11 corresponde a adjudicación. Descartado por fecha, sin evaluar alcance técnico.",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
     "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YCwQJ4KkzldxseVhcqrkhw%3D%3D"
   },
   {
@@ -194,15 +194,15 @@
   {
     "id": "recheck-ag-14",
     "expediente": "601.2026.149",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "Formalización publicada el 24/11 de contrato formalizado el 20/11; negociado sin publicidad. No es convocatoria inicial.",
     "url": "https://contractaciopublica.cat/ca/detall-publicacio/b57ca3cc-d3fb-4598-b82f-be079816bbcd/300949514"
   },
   {
     "id": "recheck-ag-15",
     "expediente": "SA-2027-95",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "Publicación de adjudicación directa no menor, sin anuncio inicial de licitación en el perfil consultado.",
     "url": "https://contractaciopublica.cat/ca/detall-publicacio/0d890773-18bc-4c5d-a3fa-9037193cae5a/300949508"
   },
   {
@@ -215,8 +215,8 @@
   {
     "id": "recheck-ag-17",
     "expediente": "SA-2027-104",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "Publicación de adjudicación directa no menor, sin anuncio inicial de licitación en el perfil consultado.",
     "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c4eabd4-7692-4c64-bc94-5d3390adf794/300949488"
   },
   {
@@ -285,8 +285,8 @@
   {
     "id": "recheck-ag-27",
     "expediente": "2026/CO_SSUM/0046",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "PPT p. 2: soporte del fabricante y mantenimiento de diez licencias CA-Plex ya existentes, sin encargo de desarrollo a medida.",
     "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html"
   },
   {
@@ -467,8 +467,8 @@
   {
     "id": "recheck-ag-53",
     "expediente": "2024.10.SDA.037",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "El anuncio oficial del 24/11 es DOC_FORM (formalización), no convocatoria inicial.",
     "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso752952/es_doc/index.html"
   },
   {
@@ -642,8 +642,8 @@
   {
     "id": "recheck-ag-78",
     "expediente": "MNAC-2026-210",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "Formalización publicada el 24/11 de contrato formalizado el 23/11; negociado sin publicidad. No es convocatoria inicial.",
     "url": "https://contractaciopublica.cat/ca/detall-publicacio/1372c1bb-18bd-4179-8e54-17b43444c3c5/300947980"
   },
   {
@@ -663,8 +663,8 @@
   {
     "id": "recheck-ag-81",
     "expediente": "26_11_L1_34",
-    "status": "pendiente",
-    "reason": "Título clínico poco descriptivo, pero CPV 72225000. Solo consta adjudicación del 24/11; no se descarta por el título sin comprobar el alcance y la publicación inicial.",
+    "status": "excluido",
+    "reason": "Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial.",
     "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571"
   },
   {
@@ -705,8 +705,8 @@
   {
     "id": "recheck-ag-87",
     "expediente": "51/26 PN",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "PPT §1–3: renovación de licencias ANSYS, nuevas versiones y asistencia técnica; otros aspectos de alcance: no aplica.",
     "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751393/es_doc/index.html"
   },
   {
@@ -761,8 +761,8 @@
   {
     "id": "recheck-ag-95",
     "expediente": "A/SER-035830/2026",
-    "status": "pendiente",
-    "reason": "Falta contrastar el alcance y/o la publicación inicial y los importes con los documentos del perfil.",
+    "status": "excluido",
+    "reason": "El perfil oficial clasifica la publicación del 24/11 como «Contratos adjudicados por procedimientos sin publicidad»; no es convocatoria inicial.",
     "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-integracion-pacs-hospital-general-universitario-gregorio-maranon-vna"
   },
   {
@@ -834,5 +834,2434 @@
     "status": "excluido",
     "reason": "PBL total sin IVA de 436000 €: supera el umbral de 70.000 €.",
     "url": "https://contractaciopublica.cat/ca/detall-publicacio/8599960c-17e4-4fc1-a620-c143a0af85c3/300948380"
+  },
+  {
+    "id": "database-00301-2026-434",
+    "expediente": "00301-2026/434",
+    "status": "incluido",
+    "reason": "El feed oficial conserva convocatoria inicial del 24/11/2026, PBL sin IVA de 3.700 € y el pliego exige desarrollo de formularios, lógica, automatismos e integración de datos en REDCap.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pRk93XVJX%2FfCfVQHDepjGQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-1",
+    "expediente": "37P/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s3QiG0zY0ESExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-2",
+    "expediente": "AYAL-2026000137",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lHA8B9lBZmSopEMYCmrbmw%3D%3D"
+  },
+  {
+    "id": "national-placsp-3",
+    "expediente": "26UPN2IN0219",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=h4Iz602z2ko4NavIWzMcHA%3D%3D"
+  },
+  {
+    "id": "national-placsp-4",
+    "expediente": "300/2026/00549",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9xKnECXCP%2BqFlFRHfEzEaw%3D%3D"
+  },
+  {
+    "id": "national-placsp-5",
+    "expediente": "SE 310/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8%2FNZUhMuYT7N3k3tjedSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-6",
+    "expediente": "SER/2026/0000006959",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4BY6IAi3e7c3vLk2DU2Ddg%3D%3D"
+  },
+  {
+    "id": "national-placsp-7",
+    "expediente": "UBU/2026/0040",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6%2Bp7wfpULOYZDGvgaZEVxQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-8",
+    "expediente": "C51260826003",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9c1b%2F3Vuj6jua%2Fi14w%2FPLA%3D%3D"
+  },
+  {
+    "id": "national-placsp-9",
+    "expediente": "2026/000529-PeAB",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7moMJ7%2F8coScTfjQf3USOg%3D%3D"
+  },
+  {
+    "id": "national-placsp-10",
+    "expediente": "SUM/2026/0000221328",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sKauUl2bmxzs%2BnLj3vAg5A%3D%3D"
+  },
+  {
+    "id": "national-placsp-11",
+    "expediente": "5100078959 AM suministro equipos informáticos",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: El objeto de la presente contratación, mediante Acuerdo Marco, es el suministro de equipos informáticos portátiles, con el fin de cubrir la necesidades de los alumnos para el adecuado seguimiento de las actividades formativas de los programas de adiestramiento impartidos por Navantia.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pyAMbSg6oWCExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-12",
+    "expediente": "202600000109",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2dIVvWBaAb3E6P%2FuLemXRw%3D%3D"
+  },
+  {
+    "id": "national-placsp-13",
+    "expediente": "2026/22706/034",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=creUq%2FL8ylPmnwcj%2BxbdTg%3D%3D"
+  },
+  {
+    "id": "national-placsp-14",
+    "expediente": "JS260039",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tvVSj9ebBXheKgd8LfVV9g%3D%3D"
+  },
+  {
+    "id": "national-placsp-15",
+    "expediente": "2.26/30108.0216",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0YtXlfKr3iGHCIsjvJ3rhQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-16",
+    "expediente": "26RBN3OM0136",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fVCfBdNrH5RrhBlEHQFSKA%3D%3D"
+  },
+  {
+    "id": "national-placsp-17",
+    "expediente": "2026/SP03032007/0000000707E",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=avq6NxqRY4g7u6%2B%2FR7DUoA%3D%3D"
+  },
+  {
+    "id": "national-placsp-18",
+    "expediente": "2026/SP03032007/00000970E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kFt6sYfep5YzjChw4z%2FXvw%3D%3D"
+  },
+  {
+    "id": "national-placsp-19",
+    "expediente": "2026/SP03032007/00000407",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qTQ2NyguBHd70UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-20",
+    "expediente": "2026/EA15/00002788",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: EA0414 Asistencia técnica de apoyo logístico y distribución de material informático del ejército del aire y del espacio",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aK%2FzedsGRelrSd8H4b2soA%3D%3D"
+  },
+  {
+    "id": "national-placsp-21",
+    "expediente": "PC-2026-053",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-10-30; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Pw1piKbd9m%2BLAncw3qdZkA%3D%3D"
+  },
+  {
+    "id": "national-placsp-22",
+    "expediente": "2026_052",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wstPCtoK2nmGCFcHcNGIlQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-23",
+    "expediente": "GEST-PPT-SERCOM-11.26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nj%2BDM7JdoqgIYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-24",
+    "expediente": "EC25-C05-05640",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jO9fEWWgdpB9PLkba5eRog%3D%3D"
+  },
+  {
+    "id": "national-placsp-25",
+    "expediente": "2026/000675-PeAB",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=STost4Nzzbh%2FP7lJ7Fu0SA%3D%3D"
+  },
+  {
+    "id": "national-placsp-26",
+    "expediente": "342026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y6cTbjPk7ICKeVWTb9Scog%3D%3D"
+  },
+  {
+    "id": "national-placsp-27",
+    "expediente": "26/ANT/46592",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSs3h%2FUMrMn%2B3JAijKO%2Bkg%3D%3D"
+  },
+  {
+    "id": "national-placsp-28",
+    "expediente": "202600000099",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pPE8r72vAf%2FgL1BHd3qjQA%3D%3D"
+  },
+  {
+    "id": "national-placsp-29",
+    "expediente": "2026/SP02002001/00001510E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VGSOiYJEcfhQFSeKCRun4Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-30",
+    "expediente": "S-37/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OfIpIrQ3X8GFlFRHfEzEaw%3D%3D"
+  },
+  {
+    "id": "national-placsp-31",
+    "expediente": "2026/NSP/001175",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uWmcCnx9ob7CfVQHDepjGQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-32",
+    "expediente": "2026/NSP/001174",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q07YtqBxt184NavIWzMcHA%3D%3D"
+  },
+  {
+    "id": "national-placsp-33",
+    "expediente": "2025/SP03032003/00002230E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=y9ltxs%2Fy3ghLAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-placsp-34",
+    "expediente": "CB_SDA21 2026_05 2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4fZ%2Bdq61yGTjHF5qKI4aaw%3D%3D"
+  },
+  {
+    "id": "national-placsp-35",
+    "expediente": "AYAL-2026000264",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z%2BChD55R%2Fr7jHF5qKI4aaw%3D%3D"
+  },
+  {
+    "id": "national-placsp-36",
+    "expediente": "E65/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JmIEBFcZGZvzAq95uGTrDQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-37",
+    "expediente": "45/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cwEoLUGVl5LVGIpKDxgsAQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-38",
+    "expediente": "CBA5650/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3rUIsoIwak%2F5Rey58Yagpg%3D%3D"
+  },
+  {
+    "id": "national-placsp-39",
+    "expediente": "CBA5635/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KHC6xrvE%2FqaP66GS%2BONYvQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-40",
+    "expediente": "CBA5543/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J%2FWzA%2FvaSCLI8aL3PRS10Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-41",
+    "expediente": "CBA5885/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YXjVOL6zqQtt5r0ngvMetA%3D%3D"
+  },
+  {
+    "id": "national-placsp-42",
+    "expediente": "A30-1026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N7NDnfUZf7xxseVhcqrkhw%3D%3D"
+  },
+  {
+    "id": "national-placsp-43",
+    "expediente": "TSA0083100-015",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k3wVbX5UAiQtm4eBPtV6eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-44",
+    "expediente": "20261015-00373",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=v%2BLgvP3l1DEtm4eBPtV6eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-45",
+    "expediente": "2026/AR46U/00002113E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HlABaSsn0NuOUi78BmzhOQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-46",
+    "expediente": "2026Qd600736",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Contrato de suministro de Gasóleo C para la calefacción de la sede principal de la Agencia Española de Cooperación Internacional para el Desarrollo (AECID).",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CvRwZtgHJ08kJPJS%2BPS9vg%3D%3D"
+  },
+  {
+    "id": "national-placsp-47",
+    "expediente": "SCT2026000011",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ASafukO5LOGOUi78BmzhOQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-48",
+    "expediente": "2026-04650",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=K%2Bfl0wSQZ0G7JOCXkOhcDg%3D%3D"
+  },
+  {
+    "id": "national-placsp-49",
+    "expediente": "0617/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zRuC7XIQEvvyoM4us5k4vw%3D%3D"
+  },
+  {
+    "id": "national-placsp-50",
+    "expediente": "TSA0084265",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZNaXAQ168%2B8S7pcxhTeWOg%3D%3D"
+  },
+  {
+    "id": "national-placsp-51",
+    "expediente": "5100077608 MAD-26-10-29 Serv Soport evalua proveed",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9odLu%2B4noXLyoM4us5k4vw%3D%3D"
+  },
+  {
+    "id": "national-placsp-52",
+    "expediente": "SDA-SPD-2026-028 L1 CD1",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ig%2FsBwXn%2Fnn5Rey58Yagpg%3D%3D"
+  },
+  {
+    "id": "national-placsp-53",
+    "expediente": "SER/2026/0000114426",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sTcRRJ4Pu%2FwmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-placsp-54",
+    "expediente": "LIC_000014/2026",
+    "status": "excluido",
+    "reason": "Equipamiento informático y licencia comercial AutoCAD LT; sin desarrollo a medida exigido.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xpSApMdhJMvN3k3tjedSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-55",
+    "expediente": "2026/7318",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro de carpintería exterior del Centro Cívico de Costa Teguise, cofinanciado por la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER) en el marco del Programa Plurirregional de España 2021-2027 dentro de la Estrategia de Desarrollo Integrado Local (Plan Edil). Tramitación anticipada.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Svv3lGS8lTOsNfRW6APEDw%3D%3D"
+  },
+  {
+    "id": "national-placsp-56",
+    "expediente": "040-2026-0286",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k%2BIDp%2B7JZg%2BExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-57",
+    "expediente": "415/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S%2BL373DAlGoUqXM96WStVA%3D%3D"
+  },
+  {
+    "id": "national-placsp-58",
+    "expediente": "C2026-00056",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VmzlmrW7BradkQsA7ROvsg%3D%3D"
+  },
+  {
+    "id": "national-placsp-59",
+    "expediente": "Contrato de Obras 6/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qcgq%2Fj2TpDDs%2BnLj3vAg5A%3D%3D"
+  },
+  {
+    "id": "national-placsp-60",
+    "expediente": "274/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rutYASGvmC710HRJw8TEnQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-61",
+    "expediente": "2026/AR45U/00001501E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tVfShJCa%2BfH9pbnDwlaUlg%3D%3D"
+  },
+  {
+    "id": "national-placsp-62",
+    "expediente": "PSS/2026/0000095867",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NmxQB3Oa9A9VkTabT%2FRM8A%3D%3D"
+  },
+  {
+    "id": "national-placsp-63",
+    "expediente": "565/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qZYqL7nvrR6opEMYCmrbmw%3D%3D"
+  },
+  {
+    "id": "national-placsp-64",
+    "expediente": "2026/002141",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ug13GDdF3wlxseVhcqrkhw%3D%3D"
+  },
+  {
+    "id": "national-placsp-65",
+    "expediente": "34/2026",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro de material informático, equipamiento electrónico y electrodomésticos destinados a los centros gestionados por la Fundació Institut\nSocioeducatiu s´Estel.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0XE4t91T%2BrpWhbmkna2nXQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-66",
+    "expediente": "SER/2026/0000135336",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Q9vou%2FEIjd43vLk2DU2Ddg%3D%3D"
+  },
+  {
+    "id": "national-placsp-67",
+    "expediente": "9558/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FHSHRpnmMjT%2B3JAijKO%2Bkg%3D%3D"
+  },
+  {
+    "id": "national-placsp-68",
+    "expediente": "2026-01108",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yAK%2B8m7UP%2BgaF6cS8TCh%2FA%3D%3D"
+  },
+  {
+    "id": "national-placsp-69",
+    "expediente": "891/2026",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: El objeto del presente contrato es la contratación del espectáculo itinirante \"ANGEL MICE\" de la compañía CARDINALI EVENTI, que se llevará a cabo en el desarrollo de la Cabalgata de Reyes el día 5 de enero de 2027desde las 18:30 horas por las calles del Distrito 1 - Centro - de Valladolid que se determine por la FMC.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=W7h2i0L8ugJJ8Trn0ZPzLw%3D%3D"
+  },
+  {
+    "id": "national-placsp-70",
+    "expediente": "SER/2026/0000135334",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Zl6FfS7YbRA7u6%2B%2FR7DUoA%3D%3D"
+  },
+  {
+    "id": "national-placsp-71",
+    "expediente": "2026CONTRA000112",
+    "status": "excluido",
+    "reason": "Tres licencias comerciales Autodesk y soporte de instalación/mantenimiento; sin desarrollo a medida exigido.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qyvu%2BZ7rojcaF6cS8TCh%2FA%3D%3D"
+  },
+  {
+    "id": "national-placsp-72",
+    "expediente": "55027/2026",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-11-09; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GSVdLbvLasidkQsA7ROvsg%3D%3D"
+  },
+  {
+    "id": "national-placsp-73",
+    "expediente": "1747/2026 Venta de entradas",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jOrlLHh2XQOKeVWTb9Scog%3D%3D"
+  },
+  {
+    "id": "national-placsp-74",
+    "expediente": "2020017170",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x4IeZQOo20VVkTabT%2FRM8A%3D%3D"
+  },
+  {
+    "id": "national-placsp-75",
+    "expediente": "PSS/2026/0000058872",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lqCwUhd8U7n%2Fa9DgO%2BoYKQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-76",
+    "expediente": "4954/2024",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G7IeAVSrAuf%2B3JAijKO%2Bkg%3D%3D"
+  },
+  {
+    "id": "national-placsp-77",
+    "expediente": "2026/036831",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UWCzPSX1ZRPI8aL3PRS10Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-78",
+    "expediente": "26/ANT/61612",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AvKvqNZf4rbmnwcj%2BxbdTg%3D%3D"
+  },
+  {
+    "id": "national-placsp-79",
+    "expediente": "0098-26",
+    "status": "excluido",
+    "reason": "La invitación a contratación específica §3, pp. 1–2, exige renovar Veeam y Microsoft VDA; no incluye desarrollo de software.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pxmLNYJ%2FKRZ70UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-80",
+    "expediente": "1322/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nHkBqcJ9u6B6nTs9LZ9RhQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-81",
+    "expediente": "FPNCYL-36/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eZ2LrfpZK0%2BLAncw3qdZkA%3D%3D"
+  },
+  {
+    "id": "national-placsp-82",
+    "expediente": "149CM26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=L%2BERe%2FRCYvOqb7rCcv76BA%3D%3D"
+  },
+  {
+    "id": "national-placsp-83",
+    "expediente": "26.82 2026/0007",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-11-19; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hO2GRIU4Nq4eIBJRHQiPkQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-84",
+    "expediente": "145/2023/00612.2.115",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ea883%2FDHCZri0Kd8%2Brcp6w%3D%3D"
+  },
+  {
+    "id": "national-placsp-85",
+    "expediente": "15655/2025",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SyZs%2B%2BukbjNVq4S9zvaQpQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-86",
+    "expediente": "3079/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qrfoit1a%2BZA7%2B9FIQYNjeQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-87",
+    "expediente": "DPCR2026/64182",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fQdNlOgFNSqkU02jNGj1Fw%3D%3D"
+  },
+  {
+    "id": "national-placsp-88",
+    "expediente": "PR26-0262.1",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iv4wpzHEExKHCIsjvJ3rhQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-89",
+    "expediente": "2502/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tE2uf97F0teS81gZFETWmA%3D%3D"
+  },
+  {
+    "id": "national-placsp-90",
+    "expediente": "CON-SERV-2026000086",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Organización y desarrollo integral de la Media Maratón Cáceres Patrimonio de la Humanidad, ejercicios 2027",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3jbTr0adSmo%2FbjW6njtWLw%3D%3D"
+  },
+  {
+    "id": "national-placsp-91",
+    "expediente": "29/26.-Privado",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QBp20E4G3xdLAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-placsp-92",
+    "expediente": "PCA/126/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gOWsMaLvJvyqb7rCcv76BA%3D%3D"
+  },
+  {
+    "id": "national-placsp-93",
+    "expediente": "2026-P215",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MjpAtMXGuZl9PLkba5eRog%3D%3D"
+  },
+  {
+    "id": "national-placsp-94",
+    "expediente": "04101/2021/11-bis",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FXvH3UqpC7xvYnTkQN0%2FZA%3D%3D"
+  },
+  {
+    "id": "national-placsp-95",
+    "expediente": "PRORROGA 1 PAS02-24 CDENUNCIAS",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZAHrcihYlfM3vLk2DU2Ddg%3D%3D"
+  },
+  {
+    "id": "national-placsp-96",
+    "expediente": "7795/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pFdDa9EwKTDua%2Fi14w%2FPLA%3D%3D"
+  },
+  {
+    "id": "national-placsp-97",
+    "expediente": "TEC0007314",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9Y4gIrm87%2BDmnwcj%2BxbdTg%3D%3D"
+  },
+  {
+    "id": "national-placsp-98",
+    "expediente": "Serv.-2026/006",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8sHMt4rH9BBeKgd8LfVV9g%3D%3D"
+  },
+  {
+    "id": "national-placsp-99",
+    "expediente": "UNED TENERIFE PAS 2/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zi6kHUfy0lHXOjazN1Dw9Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-100",
+    "expediente": "2025/26",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MKyn16%2BKx3SGCFcHcNGIlQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-101",
+    "expediente": "CU-0183-2026-00-A",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JdAg3WikTw5LAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-placsp-102",
+    "expediente": "172/2026/148",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0YzRPVpj9%2FEIYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-103",
+    "expediente": "MT260316",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GehmWKXThPOdkQsA7ROvsg%3D%3D"
+  },
+  {
+    "id": "national-placsp-104",
+    "expediente": "37/2023",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TVgqz0I4Sb9eKgd8LfVV9g%3D%3D"
+  },
+  {
+    "id": "national-placsp-105",
+    "expediente": "PA 14/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=h0iWv1ES%2F8asNfRW6APEDw%3D%3D"
+  },
+  {
+    "id": "national-placsp-106",
+    "expediente": "2026-056",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5wRHfxlCi8vCfVQHDepjGQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-107",
+    "expediente": "V-SS/2026/000557",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Servicio de mantenimiento de dos puertas correderas automáticas de la Facultad de Bellas Artes de la Universidad Complutense de Madrid",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kR3OyMyIMlCAAM7L03kM8A%3D%3D"
+  },
+  {
+    "id": "national-placsp-108",
+    "expediente": "202505250028 P",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mH01khg8J3aIzo3LHNPGcQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-109",
+    "expediente": "P4103400J-2026/000463-PCA",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=emg7X5g3yjydkQsA7ROvsg%3D%3D"
+  },
+  {
+    "id": "national-placsp-110",
+    "expediente": "PSS/2026/0000123216",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x%2FmjIFtXNOfi0Kd8%2Brcp6w%3D%3D"
+  },
+  {
+    "id": "national-placsp-111",
+    "expediente": "T-SU 20.03/042024 7.16",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9KUw8frzCBgeC9GJQOEBkQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-112",
+    "expediente": "2026/7316",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro e instalación de paneles fonoabsorbentes en el Salón 2  del Centro Cívico de Costa Teguise, cofinanciado por la Unión Europea a través del Fondo Europeo de Desarrollo Regional (FEDER) en el marco del Programa Plurirregional de España 2021-2027 dentro de la Estrategia de Desarrollo Integrado Local (Plan Edil)",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5Gkts1IzSp2zz8fXU2i3eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-113",
+    "expediente": "S-04790-2026",
+    "status": "excluido",
+    "reason": "Conectividad de fibra y protección de red; no encarga desarrollo de aplicaciones.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q7FNF4boseO7JOCXkOhcDg%3D%3D"
+  },
+  {
+    "id": "national-placsp-114",
+    "expediente": "2026SU00026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=30Z7wKJlVSS5HQrHoP3G5A%3D%3D"
+  },
+  {
+    "id": "national-placsp-115",
+    "expediente": "04101/2021/229-O",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B3orPj28ClDnSoTX3z%2F7wA%3D%3D"
+  },
+  {
+    "id": "national-placsp-116",
+    "expediente": "SSCC PA 320/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DPAZ1lxAKkq8ebB%2FXTwy0A%3D%3D"
+  },
+  {
+    "id": "national-placsp-117",
+    "expediente": "04101/2020/98-SER",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ypMO9H1vicoSugstABGr5A%3D%3D"
+  },
+  {
+    "id": "national-placsp-118",
+    "expediente": "OBRA-A-PA-47-2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LxvrwOR5ur2S81gZFETWmA%3D%3D"
+  },
+  {
+    "id": "national-placsp-119",
+    "expediente": "SDA TIC 3-21CC/2026/SGISE/0016/CES",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pTiWdh1EddHXOjazN1Dw9Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-120",
+    "expediente": "PSS/2026/0000104435",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F0h0vGDr7A0tm4eBPtV6eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-121",
+    "expediente": "T-SU 20.03/042024 10.7",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=adnwru5DhW5%2FP7lJ7Fu0SA%3D%3D"
+  },
+  {
+    "id": "national-placsp-122",
+    "expediente": "CG-2026/9998/0010",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ETKQlDeapeVVYjgxA4nMUw%3D%3D"
+  },
+  {
+    "id": "national-placsp-123",
+    "expediente": "G-2026/08",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qI6%2FoPrNREB%2FP7lJ7Fu0SA%3D%3D"
+  },
+  {
+    "id": "national-placsp-124",
+    "expediente": "SE2026/43",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gkrJ3AqSYBF70UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-125",
+    "expediente": "TVPC_07SU_26",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-02-19; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6qogjT045yO5HQrHoP3G5A%3D%3D"
+  },
+  {
+    "id": "national-placsp-126",
+    "expediente": "025/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=i%2Bsks8lqODWcCF8sV%2BqtYA%3D%3D"
+  },
+  {
+    "id": "national-placsp-127",
+    "expediente": "2026/ETSAE0921/00001827E",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-11-06; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NY1c7jdesp1PpzdqOdhuWg%3D%3D"
+  },
+  {
+    "id": "national-placsp-128",
+    "expediente": "2026000020",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OzRAd%2FF6ewyzz8fXU2i3eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-129",
+    "expediente": "CP00155/2026",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-10-27; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OoYQZ5dHzvx9Zh%2FyRJgM8w%3D%3D"
+  },
+  {
+    "id": "national-placsp-130",
+    "expediente": "ZAZ-30/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3BV4ChqK4jkaF6cS8TCh%2FA%3D%3D"
+  },
+  {
+    "id": "national-placsp-131",
+    "expediente": "2026-00163",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RNTowDkTJCaFlFRHfEzEaw%3D%3D"
+  },
+  {
+    "id": "national-placsp-132",
+    "expediente": "T-SU 20.03/042024 5.2",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fk3cw4%2F4WwlQFSeKCRun4Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-133",
+    "expediente": "AYT/1515/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eHRa9yDJXkB6nTs9LZ9RhQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-134",
+    "expediente": "UGR/2026/0114",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Lkw%2BhGjukMjECtSnloz%2BZQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-135",
+    "expediente": "690/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oFd4V6SmpYMQyBAnWzHfCg%3D%3D"
+  },
+  {
+    "id": "national-placsp-136",
+    "expediente": "129/25",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BPtdgt1vnokZDGvgaZEVxQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-137",
+    "expediente": "0570/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=P%2FUbxdNCjav9pbnDwlaUlg%3D%3D"
+  },
+  {
+    "id": "national-placsp-138",
+    "expediente": "2026/PASA/011",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UeMXR039mpU%2Bk2oCbDosIw%3D%3D"
+  },
+  {
+    "id": "national-placsp-139",
+    "expediente": "382/2026/CMA",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vAalSYhkVZ%2FLIx6q1oPaMg%3D%3D"
+  },
+  {
+    "id": "national-placsp-140",
+    "expediente": "DTC-445/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f4r1irz7rZ04NavIWzMcHA%3D%3D"
+  },
+  {
+    "id": "national-placsp-141",
+    "expediente": "43763/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vuadtOGxCpNrhBlEHQFSKA%3D%3D"
+  },
+  {
+    "id": "national-placsp-142",
+    "expediente": "1126.1026R",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Suministro e instalación del sistema de megafonía.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1v7l5lkVrYeGCFcHcNGIlQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-143",
+    "expediente": "CESDA 2109/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UM2mYafD58nmnwcj%2BxbdTg%3D%3D"
+  },
+  {
+    "id": "national-placsp-144",
+    "expediente": "14016/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MQDqT6UB5JoXhk1FZxEyvw%3D%3D"
+  },
+  {
+    "id": "national-placsp-145",
+    "expediente": "26/ANT/59252",
+    "status": "excluido",
+    "reason": "Licencia comercial ChemDraw para docencia y su soporte; sin desarrollo adicional exigido.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbMA4HVOSVV9PLkba5eRog%3D%3D"
+  },
+  {
+    "id": "national-placsp-146",
+    "expediente": "1626645E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6MSY10bxtTKOUi78BmzhOQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-147",
+    "expediente": "17-26/AM-SE-16-24",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0Bgj9jwcD0Q%2B1TMyIiZmzw%3D%3D"
+  },
+  {
+    "id": "national-placsp-148",
+    "expediente": "18-26/AM-SE-16-24",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V%2BSwyCTOFTsXhk1FZxEyvw%3D%3D"
+  },
+  {
+    "id": "national-placsp-149",
+    "expediente": "SU-07/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ym0GetG17qScCF8sV%2BqtYA%3D%3D"
+  },
+  {
+    "id": "national-placsp-150",
+    "expediente": "2026/ABSSUM027",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UsSg%2Fg5rWAcQyBAnWzHfCg%3D%3D"
+  },
+  {
+    "id": "national-placsp-151",
+    "expediente": "2026/CTR/0900296",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OFYKy8S0K5npxJFXpLZ%2B2A%3D%3D"
+  },
+  {
+    "id": "national-placsp-152",
+    "expediente": "871/2026",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: El objeto del presente contrato es la contratación del espectáculo itinerante \"Cortejos Reales\" de Carrozas Álvarez, S.L., que se llevará a cabo en el desarrollo de la Cabalgata de Reyes el día 5 de enero de 2027, desde las 18:30 horas por las calles del Distrito 1 - Centro - de Valladolid, que se determine por la FMC.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hEo4%2Fy%2Fs8I79pbnDwlaUlg%3D%3D"
+  },
+  {
+    "id": "national-placsp-153",
+    "expediente": "310/26",
+    "status": "incluido",
+    "reason": "Licencias con una bolsa técnica de 50 horas para actualización, adaptación, mejora y migración de DocuWare (PPT §16). Incluido por evolución de software, expresamente diferenciada de una simple compra de licencias.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-154",
+    "expediente": "388/2026/CMA",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GOWkxun9Auh%2FP7lJ7Fu0SA%3D%3D"
+  },
+  {
+    "id": "national-placsp-155",
+    "expediente": "S-03892-2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BrlVzUipwLG2gkLQ8TeYKA%3D%3D"
+  },
+  {
+    "id": "national-placsp-156",
+    "expediente": "GEX 2026/10933 La Carlota",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AE14YnqeaBuzz8fXU2i3eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-157",
+    "expediente": "CS/99/1126047769/26/PNSP",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XHGkNgEUYIbVGIpKDxgsAQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-158",
+    "expediente": "202601GE0028",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9mD%2FejJhgRaIzo3LHNPGcQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-159",
+    "expediente": "P/0247/R/26/2",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LzqQfWzRRQp%2BF6L2uCfUWg%3D%3D"
+  },
+  {
+    "id": "national-placsp-160",
+    "expediente": "A2024/000115",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ULxOue46WDiExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-161",
+    "expediente": "PIC2026_33946",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t1my8MuPD1K8ebB%2FXTwy0A%3D%3D"
+  },
+  {
+    "id": "national-placsp-162",
+    "expediente": "SU0162026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=weM1C1bZp2Z70UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-163",
+    "expediente": "3632/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=l6rbvbhB8yyopEMYCmrbmw%3D%3D"
+  },
+  {
+    "id": "national-placsp-164",
+    "expediente": "FPNCYL-31/2025",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=geoJX611RDmOUi78BmzhOQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-165",
+    "expediente": "CBA5421/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FsEU2vOmkDAmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-placsp-166",
+    "expediente": "CBA5798/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7U8mig8R6kZ%2FR5QFTlaM4A%3D%3D"
+  },
+  {
+    "id": "national-placsp-167",
+    "expediente": "2026PL097",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=g7%2FE9OooOXGAAM7L03kM8A%3D%3D"
+  },
+  {
+    "id": "national-placsp-168",
+    "expediente": "1565113T",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=u2faJpc0TAi9Hd5zqvq9cg%3D%3D"
+  },
+  {
+    "id": "national-placsp-169",
+    "expediente": "100/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Yx%2FxNR9RXfe2gkLQ8TeYKA%3D%3D"
+  },
+  {
+    "id": "national-placsp-170",
+    "expediente": "CS/99/1126027865/26/PA",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SlJx6ltLDcjgL1BHd3qjQA%3D%3D"
+  },
+  {
+    "id": "national-placsp-171",
+    "expediente": "LIC-10408",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QGm6pYnjiLgIYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-172",
+    "expediente": "S-NS/2026/000314",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jw4SDuOfkTcwYTJJ03sHog%3D%3D"
+  },
+  {
+    "id": "national-placsp-173",
+    "expediente": "SER/2026/0000111429",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YPhUCGOTTSS8ebB%2FXTwy0A%3D%3D"
+  },
+  {
+    "id": "national-placsp-174",
+    "expediente": "26/ANT/54046",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-11-13; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9orIFFyGl6jIGlsa0Wad%2Bw%3D%3D"
+  },
+  {
+    "id": "national-placsp-175",
+    "expediente": "2026/23",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qBxdW%2BN9bGBSYrkJkLlFdw%3D%3D"
+  },
+  {
+    "id": "national-placsp-176",
+    "expediente": "A2027/000043",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=onqSLo3r1LJLAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-placsp-177",
+    "expediente": "92353/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UZWXB9OH5hVWhbmkna2nXQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-178",
+    "expediente": "482/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=H3BV8Qu2V9bXOjazN1Dw9Q%3D%3D"
+  },
+  {
+    "id": "national-placsp-179",
+    "expediente": "2026/AR42U/00002351E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yLjuVfs9ve5%2FP7lJ7Fu0SA%3D%3D"
+  },
+  {
+    "id": "national-placsp-180",
+    "expediente": "300/2026/01061",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lNRGaLx6w7qFQ%2FlhRK79lA%3D%3D"
+  },
+  {
+    "id": "national-placsp-181",
+    "expediente": "SER/2026/0000004804",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1yD9cjGDjwu8ebB%2FXTwy0A%3D%3D"
+  },
+  {
+    "id": "national-placsp-182",
+    "expediente": "2026/0006923",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xx940OuMLcgmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-placsp-183",
+    "expediente": "2026Rg800203",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7jPW4%2B984AiopEMYCmrbmw%3D%3D"
+  },
+  {
+    "id": "national-placsp-184",
+    "expediente": "S-02958-2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w%2Bv%2FVsd1aeCFQ%2FlhRK79lA%3D%3D"
+  },
+  {
+    "id": "national-placsp-185",
+    "expediente": "2026/124",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NGZZFCN%2FImW5HQrHoP3G5A%3D%3D"
+  },
+  {
+    "id": "national-placsp-186",
+    "expediente": "300/2026/00590",
+    "status": "excluido",
+    "reason": "Arrendamiento de plataforma de clubes de lectura y ebooks. Funcionalidades y personalización de imagen de plataforma existente; no encarga programación o nuevas funcionalidades a medida.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8B%2BBQLiuBxw3vLk2DU2Ddg%3D%3D"
+  },
+  {
+    "id": "national-placsp-187",
+    "expediente": "CESDA 2089/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BhwtL4yOrv2P66GS%2BONYvQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-188",
+    "expediente": "834/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=INBshlp0ZBiFlFRHfEzEaw%3D%3D"
+  },
+  {
+    "id": "national-placsp-189",
+    "expediente": "DNA 412/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xv2swJNNzF0IYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-190",
+    "expediente": "DNA 252/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j1ZxS6CEWJM7u6%2B%2FR7DUoA%3D%3D"
+  },
+  {
+    "id": "national-placsp-191",
+    "expediente": "AYAL-2026000212",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dcXMBoNNksazz8fXU2i3eQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-192",
+    "expediente": "180/2026 Medellín",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BqSO6NVZstowYTJJ03sHog%3D%3D"
+  },
+  {
+    "id": "national-placsp-193",
+    "expediente": "TSA0083732",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WzKH%2FCL9hb9SYrkJkLlFdw%3D%3D"
+  },
+  {
+    "id": "national-placsp-194",
+    "expediente": "2026/65C SUM",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nfmWqOQcEReHCIsjvJ3rhQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-195",
+    "expediente": "2026000304",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pk0qlVYQ37J6nTs9LZ9RhQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-196",
+    "expediente": "70058/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MFdr5iyqw1KOUi78BmzhOQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-197",
+    "expediente": "033-2026-0319",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=r8tFI0kKLts%2Bk2oCbDosIw%3D%3D"
+  },
+  {
+    "id": "national-placsp-198",
+    "expediente": "1465/2026",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w%2BIZqsWfLiQwYTJJ03sHog%3D%3D"
+  },
+  {
+    "id": "national-placsp-199",
+    "expediente": "5100073955 Prestación de servicios CC 2027",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=038bSbqSxrIIYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-200",
+    "expediente": "AYT/2026/5097",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7np%2BfvHLTgZ70UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-placsp-201",
+    "expediente": "362026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=js56X1KJupAwYTJJ03sHog%3D%3D"
+  },
+  {
+    "id": "national-placsp-202",
+    "expediente": "2026SU00028",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Fxun8jy5Jxi7JOCXkOhcDg%3D%3D"
+  },
+  {
+    "id": "national-placsp-203",
+    "expediente": "AM Multimedia innovación",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kv4itV2r8IlWhbmkna2nXQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-204",
+    "expediente": "2026/60162454",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NP62zAH8kbweIBJRHQiPkQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-205",
+    "expediente": "16126002",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JZlpW%2BXlsZidkQsA7ROvsg%3D%3D"
+  },
+  {
+    "id": "national-placsp-206",
+    "expediente": "2026/SP03032003/00000820",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vn0a6jufIKQ2wEhQbcAqug%3D%3D"
+  },
+  {
+    "id": "national-placsp-207",
+    "expediente": "2026/EA12/00000832E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=08o81hitJZs4NavIWzMcHA%3D%3D"
+  },
+  {
+    "id": "national-placsp-208",
+    "expediente": "2026/SP03032003/00000915E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cqRPVz%2B%2BOplVYjgxA4nMUw%3D%3D"
+  },
+  {
+    "id": "national-placsp-209",
+    "expediente": "2026/SP03032003/00000916E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cAlYkZ1J99H%2Fa9DgO%2BoYKQ%3D%3D"
+  },
+  {
+    "id": "national-placsp-210",
+    "expediente": "2026/SP03032007/00000759E",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QbJPCnZLxIWS81gZFETWmA%3D%3D"
+  },
+  {
+    "id": "national-placsp-211",
+    "expediente": "EC25-C05-02210",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N%2BcGNQwDogIaF6cS8TCh%2FA%3D%3D"
+  },
+  {
+    "id": "national-placsp-212",
+    "expediente": "CG-2026/2815/0109",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yg1gbLKDLVG7JOCXkOhcDg%3D%3D"
+  },
+  {
+    "id": "national-placsp-213",
+    "expediente": "PSS/2026/0000081917",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NlBlKMdZYXlrhBlEHQFSKA%3D%3D"
+  },
+  {
+    "id": "national-placsp-214",
+    "expediente": "07/2025/CON",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Jmnbe1DHvBzi0Kd8%2Brcp6w%3D%3D"
+  },
+  {
+    "id": "national-placsp-215",
+    "expediente": "1015/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JcRNH2e%2BrLh%2FR5QFTlaM4A%3D%3D"
+  },
+  {
+    "id": "national-placsp-216",
+    "expediente": "DNA 243/2024",
+    "status": "excluido",
+    "reason": "El presupuesto total sin IVA alcanza o supera 70.000 €.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nQ6RN2hM%2FaJLAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-menores-217",
+    "expediente": "CM TU PSTD 2026/07",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hq6rcczT7JOP%2Bo96UAV7cQ%3D%3D"
+  },
+  {
+    "id": "national-menores-218",
+    "expediente": "CM TU PSTD 2026/08",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GxKMGN07Ib3L1rX3q%2FMAPA%3D%3D"
+  },
+  {
+    "id": "national-menores-219",
+    "expediente": "2026/SP01010020/00001216E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3kHlficC3LA%2B1TMyIiZmzw%3D%3D"
+  },
+  {
+    "id": "national-menores-220",
+    "expediente": "2026/1059",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kyJlV3YJyjz9pbnDwlaUlg%3D%3D"
+  },
+  {
+    "id": "national-menores-221",
+    "expediente": "CONTM/2026/0000222174",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Amx6bt9jTC%2BGCFcHcNGIlQ%3D%3D"
+  },
+  {
+    "id": "national-menores-222",
+    "expediente": "2026M00000184",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=c%2Bl1SEb%2Bsn4kJPJS%2BPS9vg%3D%3D"
+  },
+  {
+    "id": "national-menores-223",
+    "expediente": "2.26/20830.5011/01",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mWwtUGIaLGI7%2B9FIQYNjeQ%3D%3D"
+  },
+  {
+    "id": "national-menores-224",
+    "expediente": "1398/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gocAekVrcvn%2B3JAijKO%2Bkg%3D%3D"
+  },
+  {
+    "id": "national-menores-225",
+    "expediente": "300/2026/03665",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2nOp3LQyLOusNfRW6APEDw%3D%3D"
+  },
+  {
+    "id": "national-menores-226",
+    "expediente": "CM-FEI26 013",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j0Xcy34GwaPECtSnloz%2BZQ%3D%3D"
+  },
+  {
+    "id": "national-menores-227",
+    "expediente": "CTRL/28/99/2026/0816",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QRihG1XUg0n%2Fa9DgO%2BoYKQ%3D%3D"
+  },
+  {
+    "id": "national-menores-228",
+    "expediente": "PRM/2026/0000127729",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BSjgNOJM%2FVl%2FR5QFTlaM4A%3D%3D"
+  },
+  {
+    "id": "national-menores-229",
+    "expediente": "PRM/2026/0000115688",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BBh5HiYJKu%2FN3k3tjedSGw%3D%3D"
+  },
+  {
+    "id": "national-menores-230",
+    "expediente": "2026/ETSAE0206/00001434E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hN69Xrtw722zz8fXU2i3eQ%3D%3D"
+  },
+  {
+    "id": "national-menores-231",
+    "expediente": "2026/043208",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qhFOM6UXZ%2Fx%2FR5QFTlaM4A%3D%3D"
+  },
+  {
+    "id": "national-menores-232",
+    "expediente": "PRM/2026/0000127722",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=m7NpVMzHt5JrSd8H4b2soA%3D%3D"
+  },
+  {
+    "id": "national-menores-233",
+    "expediente": "M CU 61/26-04",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzmZS49F2nZ4zIRvjBVCSw%3D%3D"
+  },
+  {
+    "id": "national-menores-234",
+    "expediente": "PRM/2026/0000052613",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OIAv7sDwIH0eIBJRHQiPkQ%3D%3D"
+  },
+  {
+    "id": "national-menores-235",
+    "expediente": "205/2026/52128",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PpdWoY5YDB5Vq4S9zvaQpQ%3D%3D"
+  },
+  {
+    "id": "national-menores-236",
+    "expediente": "B2026/018374",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=avNHQXT8ubecTfjQf3USOg%3D%3D"
+  },
+  {
+    "id": "national-menores-237",
+    "expediente": "2026/043541",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TPs1TJRZjm9QFSeKCRun4Q%3D%3D"
+  },
+  {
+    "id": "national-menores-238",
+    "expediente": "PRM/2026/0000127720",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f0iKpAJuMk68ebB%2FXTwy0A%3D%3D"
+  },
+  {
+    "id": "national-menores-239",
+    "expediente": "2026/10032-GE",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lasNUJ0tmqZJ8Trn0ZPzLw%3D%3D"
+  },
+  {
+    "id": "national-menores-240",
+    "expediente": "3754/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1XiMnwppGIZq1DdmE7eaXg%3D%3D"
+  },
+  {
+    "id": "national-menores-241",
+    "expediente": "MEN/2026001414",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O%2BOD9NJG0tt6nTs9LZ9RhQ%3D%3D"
+  },
+  {
+    "id": "national-menores-242",
+    "expediente": "PRM/2026/0000134742",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BLZyWylH3fZt5r0ngvMetA%3D%3D"
+  },
+  {
+    "id": "national-menores-243",
+    "expediente": "PRM/2026/0000115689",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YdocRcsCOIkmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-menores-244",
+    "expediente": "20260000073C",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YGQW4KIu8%2FskJPJS%2BPS9vg%3D%3D"
+  },
+  {
+    "id": "national-menores-245",
+    "expediente": "2026/ETSAE0206/00002429E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hcj2IoYcOn35Rey58Yagpg%3D%3D"
+  },
+  {
+    "id": "national-menores-246",
+    "expediente": "P4109400D-2026/000105-PEM",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5uTCdlEtCCBxseVhcqrkhw%3D%3D"
+  },
+  {
+    "id": "national-menores-247",
+    "expediente": "AYT/9595/2026",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Contrato menor de patrocinio publicitario del programa \"RED-ASTUR: Red de Apoyo y Desarrollo para el Alto Rendimiento en Asturias\".",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pSPrFpwU91STylGzYmBF9Q%3D%3D"
+  },
+  {
+    "id": "national-menores-248",
+    "expediente": "20260000070C",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A5pOxnGMeD87u6%2B%2FR7DUoA%3D%3D"
+  },
+  {
+    "id": "national-menores-249",
+    "expediente": "873/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ztExJgMvc7b5Rey58Yagpg%3D%3D"
+  },
+  {
+    "id": "national-menores-250",
+    "expediente": "300/2026/03574",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qv4qVU2A7Hh6nTs9LZ9RhQ%3D%3D"
+  },
+  {
+    "id": "national-menores-251",
+    "expediente": "214/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=av4v%2FhkDhpQkJPJS%2BPS9vg%3D%3D"
+  },
+  {
+    "id": "national-menores-252",
+    "expediente": "100/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FLWje0VXuESkU02jNGj1Fw%3D%3D"
+  },
+  {
+    "id": "national-menores-253",
+    "expediente": "2026kqy00047",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5VlgXP1GfbA%2Bk2oCbDosIw%3D%3D"
+  },
+  {
+    "id": "national-menores-254",
+    "expediente": "MEN/2026001336",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KDca8%2BM9z6KLAncw3qdZkA%3D%3D"
+  },
+  {
+    "id": "national-menores-255",
+    "expediente": "CM/2026/050/CND",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UCLbLY7S1x65HQrHoP3G5A%3D%3D"
+  },
+  {
+    "id": "national-menores-256",
+    "expediente": "61/T/26/SS/GE/M/0583",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qfOuKX8uSZ16nTs9LZ9RhQ%3D%3D"
+  },
+  {
+    "id": "national-menores-257",
+    "expediente": "PRM/2026/0000134771",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C3%2FTSB929qQadbH3CysQuQ%3D%3D"
+  },
+  {
+    "id": "national-menores-258",
+    "expediente": "CONTM/2026/0000222418",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=m03LlexBSB8%2Bk2oCbDosIw%3D%3D"
+  },
+  {
+    "id": "national-menores-259",
+    "expediente": "03/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0uj356gAO85Whbmkna2nXQ%3D%3D"
+  },
+  {
+    "id": "national-menores-260",
+    "expediente": "11700/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LSyqwVoKf%2FSopEMYCmrbmw%3D%3D"
+  },
+  {
+    "id": "national-menores-261",
+    "expediente": "9270/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ny5X3htmFUcmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-menores-262",
+    "expediente": "PRM/2026/0000131854",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=05HPRlBOKl1xseVhcqrkhw%3D%3D"
+  },
+  {
+    "id": "national-menores-263",
+    "expediente": "25476/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ewsmnVT6YR4QyBAnWzHfCg%3D%3D"
+  },
+  {
+    "id": "national-menores-264",
+    "expediente": "00/2026-166",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9G%2BeJY9m1NNVYjgxA4nMUw%3D%3D"
+  },
+  {
+    "id": "national-menores-265",
+    "expediente": "CMENOR/2026/CONSE/024",
+    "status": "excluido",
+    "reason": "Publicación del 24/11 posterior a la adjudicación oficial del 2026-11-20. El etiquetado DOC_CN del índice no acredita una convocatoria inicial de ese día.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UxrTkkicklnN3k3tjedSGw%3D%3D"
+  },
+  {
+    "id": "national-menores-266",
+    "expediente": "202/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qvlPuJRy24jECtSnloz%2BZQ%3D%3D"
+  },
+  {
+    "id": "national-menores-267",
+    "expediente": "M AL 175/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CvgFfAggbMKExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "national-menores-268",
+    "expediente": "99/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1Eshky3iUIRLAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-menores-269",
+    "expediente": "PRM/2026/0000134737",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S8SywiwITMiHCIsjvJ3rhQ%3D%3D"
+  },
+  {
+    "id": "national-menores-270",
+    "expediente": "Expte. 2026/057",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t31GoKE9NPq2gkLQ8TeYKA%3D%3D"
+  },
+  {
+    "id": "national-menores-271",
+    "expediente": "Expte. 2026/060",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2m42wY59oQHkY6rls5tG9A%3D%3D"
+  },
+  {
+    "id": "national-menores-272",
+    "expediente": "337/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x1rQEgxv7pE36J9Lctlsuw%3D%3D"
+  },
+  {
+    "id": "national-menores-273",
+    "expediente": "E2026026141",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mQfy8irwxgiopEMYCmrbmw%3D%3D"
+  },
+  {
+    "id": "national-menores-274",
+    "expediente": "CONTM/2026/0000222413",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ixyScZD%2BWviIzo3LHNPGcQ%3D%3D"
+  },
+  {
+    "id": "national-menores-275",
+    "expediente": "CONTM/2026/0000222038",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mTfI1oHPwC0eC9GJQOEBkQ%3D%3D"
+  },
+  {
+    "id": "national-menores-276",
+    "expediente": "MEN/2026001299",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kl1hB1fBNHwIYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-menores-277",
+    "expediente": "898/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4WfL8bkDfZa9Hd5zqvq9cg%3D%3D"
+  },
+  {
+    "id": "national-menores-278",
+    "expediente": "118680/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LajPbzWCZFz%2Fa9DgO%2BoYKQ%3D%3D"
+  },
+  {
+    "id": "national-menores-279",
+    "expediente": "P-2026-979",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PodoRz9UbwkZDGvgaZEVxQ%3D%3D"
+  },
+  {
+    "id": "national-menores-280",
+    "expediente": "CM 21/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yRG8lZc5UtDkY6rls5tG9A%3D%3D"
+  },
+  {
+    "id": "national-menores-281",
+    "expediente": "PRM/2026/0000095149",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OAY%2FaVj2FX5QFSeKCRun4Q%3D%3D"
+  },
+  {
+    "id": "national-menores-282",
+    "expediente": "B2027/000599",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Cdec8zNJIXZrSd8H4b2soA%3D%3D"
+  },
+  {
+    "id": "national-menores-283",
+    "expediente": "B2026/018876",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BiNeJQyCPOlrhBlEHQFSKA%3D%3D"
+  },
+  {
+    "id": "national-menores-284",
+    "expediente": "22026016527",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XN6OGfnjrTaKeVWTb9Scog%3D%3D"
+  },
+  {
+    "id": "national-menores-285",
+    "expediente": "CON-MEN/2026000237",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zCBvEF7CctLyoM4us5k4vw%3D%3D"
+  },
+  {
+    "id": "national-menores-286",
+    "expediente": "306/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=43WIOBzVaGoeC9GJQOEBkQ%3D%3D"
+  },
+  {
+    "id": "national-menores-287",
+    "expediente": "2026M0000179",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6dVXBCJo2ykIYE3ZiZ%2BxmQ%3D%3D"
+  },
+  {
+    "id": "national-menores-288",
+    "expediente": "2026/EA62/00002425E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iv9NUmA8BILs%2BnLj3vAg5A%3D%3D"
+  },
+  {
+    "id": "national-menores-289",
+    "expediente": "1102C2026075",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCOqZXMNbgzgL1BHd3qjQA%3D%3D"
+  },
+  {
+    "id": "national-menores-290",
+    "expediente": "CON-MEN/2026000235",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p5AVSi2JmkWqb7rCcv76BA%3D%3D"
+  },
+  {
+    "id": "national-menores-291",
+    "expediente": "B2026/018475",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F6lM%2FCBFW57zAq95uGTrDQ%3D%3D"
+  },
+  {
+    "id": "national-menores-292",
+    "expediente": "B2026/018438",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vsQZDFB3pd02wEhQbcAqug%3D%3D"
+  },
+  {
+    "id": "national-menores-293",
+    "expediente": "M AL 174/26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hPaXWXkmfsXVGIpKDxgsAQ%3D%3D"
+  },
+  {
+    "id": "national-menores-294",
+    "expediente": "CM 429-2026",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Equipo informático para el grupo de Cardiología de la FIBHGM",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RrpSZevlmfBxseVhcqrkhw%3D%3D"
+  },
+  {
+    "id": "national-menores-295",
+    "expediente": "61/T/26/GP/GE/CU/0384_1",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DvQpP%2BZC0yDCfVQHDepjGQ%3D%3D"
+  },
+  {
+    "id": "national-menores-296",
+    "expediente": "PRM/2026/0000095146",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QuCMfpSSPeEl5NjlNci%2BtA%3D%3D"
+  },
+  {
+    "id": "national-menores-297",
+    "expediente": "CONTM/2026/0000114481",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BPAe5ggEp7oeIBJRHQiPkQ%3D%3D"
+  },
+  {
+    "id": "national-menores-298",
+    "expediente": "XP0973/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7UQiT6NFqmJq1DdmE7eaXg%3D%3D"
+  },
+  {
+    "id": "national-menores-299",
+    "expediente": "CM-EASP26 026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gUOv8%2BFDXInE6P%2FuLemXRw%3D%3D"
+  },
+  {
+    "id": "national-menores-300",
+    "expediente": "2026/043526",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Wm5%2BXgddxjDI8aL3PRS10Q%3D%3D"
+  },
+  {
+    "id": "national-menores-301",
+    "expediente": "B2027/000330",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0FZGNYohoSb9pbnDwlaUlg%3D%3D"
+  },
+  {
+    "id": "national-menores-302",
+    "expediente": "B2026/017741",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oNMY7BrKFx8UqXM96WStVA%3D%3D"
+  },
+  {
+    "id": "national-menores-303",
+    "expediente": "B2026/017790",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oc5Dut4RloKcTfjQf3USOg%3D%3D"
+  },
+  {
+    "id": "national-menores-304",
+    "expediente": "12251/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3JHPbA3TgUzgL1BHd3qjQA%3D%3D"
+  },
+  {
+    "id": "national-menores-305",
+    "expediente": "2026/0000000105",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jf0EQ4L4ZhB%2BF6L2uCfUWg%3D%3D"
+  },
+  {
+    "id": "national-menores-306",
+    "expediente": "2026kqy00032",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kzeHSCz2tF5Whbmkna2nXQ%3D%3D"
+  },
+  {
+    "id": "national-menores-307",
+    "expediente": "2026/EA24/00003567E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J3HFmT8wLtKkU02jNGj1Fw%3D%3D"
+  },
+  {
+    "id": "national-menores-308",
+    "expediente": "INF/2026/85",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZxG%2BfSsQl7IS7pcxhTeWOg%3D%3D"
+  },
+  {
+    "id": "national-menores-309",
+    "expediente": "N202600617",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8QrTQPaOKwzi0Kd8%2Brcp6w%3D%3D"
+  },
+  {
+    "id": "national-menores-310",
+    "expediente": "PRM/2026/0000127705",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q%2FSsCIERppl4zIRvjBVCSw%3D%3D"
+  },
+  {
+    "id": "national-menores-311",
+    "expediente": "202647659",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WBYfpqu0%2FEm5HQrHoP3G5A%3D%3D"
+  },
+  {
+    "id": "national-menores-312",
+    "expediente": "2026IN000240",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QHdR3R4YOMOdkQsA7ROvsg%3D%3D"
+  },
+  {
+    "id": "national-menores-313",
+    "expediente": "PRM/2026/0000127703",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3vPLZqmq826HCIsjvJ3rhQ%3D%3D"
+  },
+  {
+    "id": "national-menores-314",
+    "expediente": "PRM/2026/0000127700",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4MP4zk59qEr5Rey58Yagpg%3D%3D"
+  },
+  {
+    "id": "national-menores-315",
+    "expediente": "050164/26/1",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9TntEEDPQouIzo3LHNPGcQ%3D%3D"
+  },
+  {
+    "id": "national-menores-316",
+    "expediente": "CM 2644/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JhN5P8i8OD5LAIVZdUs8KA%3D%3D"
+  },
+  {
+    "id": "national-menores-317",
+    "expediente": "511/2026/86629",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rGchw5TLRsEmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-menores-318",
+    "expediente": "2026SU21665CM",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ra8eYA4RIpWGCFcHcNGIlQ%3D%3D"
+  },
+  {
+    "id": "national-menores-319",
+    "expediente": "2026/AR44U/00005984E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XkMEV9ZqedSTylGzYmBF9Q%3D%3D"
+  },
+  {
+    "id": "national-menores-320",
+    "expediente": "PRM/2026/0000127698",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UdmTgJOAwyqKeVWTb9Scog%3D%3D"
+  },
+  {
+    "id": "national-menores-321",
+    "expediente": "PRM/2026/0000127694",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oUlBnH6NQCCTylGzYmBF9Q%3D%3D"
+  },
+  {
+    "id": "national-menores-322",
+    "expediente": "26 043 SR FJS CM",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BR93cUu6GPM4NavIWzMcHA%3D%3D"
+  },
+  {
+    "id": "national-menores-323",
+    "expediente": "116194/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mB2kD10XKvh9PLkba5eRog%3D%3D"
+  },
+  {
+    "id": "national-menores-324",
+    "expediente": "PRM/2026/0000134764",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T2KWP7A92q75Rey58Yagpg%3D%3D"
+  },
+  {
+    "id": "national-menores-325",
+    "expediente": "6915/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a%2FH%2BBXudAPTI8aL3PRS10Q%3D%3D"
+  },
+  {
+    "id": "national-menores-326",
+    "expediente": "5680/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jBd%2B8wltMjb%2Fa9DgO%2BoYKQ%3D%3D"
+  },
+  {
+    "id": "national-menores-327",
+    "expediente": "300/2026/03189",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fsfdNuYuR5a2gkLQ8TeYKA%3D%3D"
+  },
+  {
+    "id": "national-menores-328",
+    "expediente": "FUL-185-26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=usgrk3Daw62HCIsjvJ3rhQ%3D%3D"
+  },
+  {
+    "id": "national-menores-329",
+    "expediente": "P4102600F-2026/000199-PES",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ylI3YOsYzLk2wEhQbcAqug%3D%3D"
+  },
+  {
+    "id": "national-menores-330",
+    "expediente": "B2026/019325",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fTqte%2BtfBIsmMOlAXxDEjw%3D%3D"
+  },
+  {
+    "id": "national-menores-331",
+    "expediente": "090311/CM 26-431",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JqyuJLLRlX170UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-menores-332",
+    "expediente": "AST-2026-MN-00023",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bfJibJzYcPd70UvEyYJSGw%3D%3D"
+  },
+  {
+    "id": "national-menores-333",
+    "expediente": "1795/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sJlKiOOe4DtVq4S9zvaQpQ%3D%3D"
+  },
+  {
+    "id": "national-menores-334",
+    "expediente": "118556/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RShiFWRo1KYUqXM96WStVA%3D%3D"
+  },
+  {
+    "id": "national-menores-335",
+    "expediente": "010026P80996",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wCS0Al0M73SKeVWTb9Scog%3D%3D"
+  },
+  {
+    "id": "national-menores-336",
+    "expediente": "2026/AR21U/00003010E",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FnttkQwaYfMXhk1FZxEyvw%3D%3D"
+  },
+  {
+    "id": "national-menores-337",
+    "expediente": "B2026/019314",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Bt3AKTUAfle8ebB%2FXTwy0A%3D%3D"
+  },
+  {
+    "id": "national-menores-338",
+    "expediente": "2026/D22200/006-305/00007",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WKpKBWWifX42wEhQbcAqug%3D%3D"
+  },
+  {
+    "id": "national-menores-339",
+    "expediente": "00/2026-155",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wnWNPLrS9gGExvMJXBMHHQ%3D%3D"
+  },
+  {
+    "id": "national-menores-340",
+    "expediente": "Y10311P20124",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kpCE5CoVktvyoM4us5k4vw%3D%3D"
+  },
+  {
+    "id": "national-menores-341",
+    "expediente": "413cm.26",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rju8CZGQnloS7pcxhTeWOg%3D%3D"
+  },
+  {
+    "id": "national-menores-342",
+    "expediente": "J/0059/M/26/1",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WRG%2Bur2ML%2FAXhk1FZxEyvw%3D%3D"
+  },
+  {
+    "id": "national-menores-343",
+    "expediente": "300/2026/03578",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ph5yNLV%2BRDA7u6%2B%2FR7DUoA%3D%3D"
+  },
+  {
+    "id": "national-menores-344",
+    "expediente": "1243/2026",
+    "status": "excluido",
+    "reason": "Las publicaciones del 24/11 conservadas en el registro oficial son adjudicación o formalización, no convocatoria inicial.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UadGn60QI0KOUi78BmzhOQ%3D%3D"
+  },
+  {
+    "id": "national-menores-345",
+    "expediente": "CM 100/2026",
+    "status": "excluido",
+    "reason": "La convocatoria inicial más antigua conservada es del 2026-11-18; el anuncio del 24/11 es posterior.",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KUOqb2y4PIMl5NjlNci%2BtA%3D%3D"
+  },
+  {
+    "id": "national-menores-346",
+    "expediente": "CM 431-2026",
+    "status": "excluido",
+    "reason": "Objeto oficial ajeno al desarrollo web, software o IA: Equipo informático para el grupo de Oncología de la FIBHGM",
+    "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DDZ18lDd1Gp4zIRvjBVCSw%3D%3D"
   }
 ]

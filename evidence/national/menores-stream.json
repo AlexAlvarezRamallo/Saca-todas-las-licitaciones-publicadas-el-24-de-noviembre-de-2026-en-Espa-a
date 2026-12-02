@@ -1,0 +1,17 @@
+{
+  "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip",
+  "startedAt": "2026-12-02T11:42:28.689Z",
+  "maximumBytes": 268435456,
+  "totalLimitMs": 900000,
+  "idleLimitMs": 30000,
+  "headers": {
+    "content-type": "application/zip",
+    "content-length": null,
+    "last-modified": "Tue, 01 Dec 2026 05:01:09 GMT",
+    "etag": "\"1a6ff15-6618b6a24e012\""
+  },
+  "status": "superada",
+  "bytes": 27721493,
+  "sha256": "1d0759ed94e3c1def9e04b87c85e3fe46bf6243c1394a99879d06d90189abbfb",
+  "finishedAt": "2026-12-02T11:45:00.783Z"
+}

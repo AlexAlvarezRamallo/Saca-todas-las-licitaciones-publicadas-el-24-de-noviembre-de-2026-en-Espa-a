@@ -1,0 +1,32 @@
+[
+  {
+    "exp": "310/26",
+    "file": "santander-extra-0.pdf",
+    "name": "Cuadro de caracteristicas.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0",
+    "bytes": 268306,
+    "sha256": "c64ce0cddc573b36d548395de27fde683e253b0830e37bebc0542219ecae656f",
+    "status": "superada",
+    "at": "2026-12-02T15:36:50.297Z"
+  },
+  {
+    "exp": "310/26",
+    "file": "santander-extra-1.pdf",
+    "name": "Anexos.pdf",
+    "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK",
+    "bytes": 103744,
+    "sha256": "6650ed77c159e6ec26fae9fc7426b7c01c0adcd51692cf19ef6913dffbaa8b98",
+    "status": "superada",
+    "at": "2026-12-02T15:36:50.655Z"
+  },
+  {
+    "exp": "51/26 PN",
+    "file": "ansys-ppt.pdf",
+    "name": "PPT ANSYS",
+    "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991450&R01HNoPortal=true",
+    "bytes": 495827,
+    "sha256": "dfebff35481f72420fb0e4c2f1e142627bdf54de8215b6768b72f8de5f417522",
+    "status": "superada",
+    "at": "2026-12-02T15:36:51.471Z"
+  }
+]

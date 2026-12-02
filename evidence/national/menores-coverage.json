@@ -1,0 +1,502 @@
+{
+  "at": "2026-12-02T11:46:18.948Z",
+  "archive": "menores.zip",
+  "members": 98,
+  "uncompressedBytes": 485909775,
+  "entries": 48603,
+  "candidateVersions": 133,
+  "uniqueCandidates": 132,
+  "allMembersProcessed": true,
+  "log": [
+    {
+      "member": "contratosMenoresPerfilesContratantes.atom",
+      "entries": 211,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261102_030317.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261103_030533.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261104_031052.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261104_031052_1.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261104_031052_2.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261104_031052_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261104_031052_4.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261105_030948.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261105_030948_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261105_030948_2.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261105_030948_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261106_030926.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261106_030926_1.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261106_030926_2.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261107_030952.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261107_030952_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261107_030952_2.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261107_030952_3.atom",
+      "entries": 494,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261108_030551.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261109_030904.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261109_030904_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261109_030904_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261109_030904_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261109_030904_4.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261110_031316.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261110_031316_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261110_031316_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261110_031316_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261110_031316_4.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261110_031316_5.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261111_030856.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261111_030856_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261111_030856_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261111_030856_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261111_030856_4.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261112_031007.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261112_031007_1.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261112_031007_2.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261112_031007_3.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261113_030824.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261113_030824_1.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261113_030824_2.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261113_030824_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261114_030658.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261114_030658_1.atom",
+      "entries": 493,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261114_030658_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261114_030658_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261117_023936.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261117_023936_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261117_023936_2.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261117_023936_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261117_023936_4.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261118_031033.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261118_031033_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261118_031033_2.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261118_031033_3.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261118_031033_4.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261118_031033_5.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261119_030625.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261119_030625_1.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261119_030625_2.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261119_030625_3.atom",
+      "entries": 496,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261120_030657.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261120_030657_1.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261120_030657_2.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261121_031003.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261121_031003_1.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261121_031003_2.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261121_031003_3.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261122_030526.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261122_030526_1.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261122_030526_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261123_030511.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261124_030831.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261124_030831_1.atom",
+      "entries": 493,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261124_030831_2.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261124_030831_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_1.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_3.atom",
+      "entries": 499,
+      "hits": 31
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_4.atom",
+      "entries": 500,
+      "hits": 24
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_5.atom",
+      "entries": 500,
+      "hits": 35
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_6.atom",
+      "entries": 499,
+      "hits": 37
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261126_031606_7.atom",
+      "entries": 497,
+      "hits": 2
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261127_030837.atom",
+      "entries": 498,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261127_030837_1.atom",
+      "entries": 497,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261127_030837_2.atom",
+      "entries": 498,
+      "hits": 1
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261127_030837_3.atom",
+      "entries": 495,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261128_031124.atom",
+      "entries": 498,
+      "hits": 1
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261128_031124_1.atom",
+      "entries": 500,
+      "hits": 1
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261128_031124_2.atom",
+      "entries": 499,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261128_031124_3.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261201_030929.atom",
+      "entries": 494,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261201_030929_1.atom",
+      "entries": 499,
+      "hits": 1
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261201_030929_2.atom",
+      "entries": 500,
+      "hits": 0
+    },
+    {
+      "member": "contratosMenoresPerfilesContratantes_20261201_030929_3.atom",
+      "entries": 499,
+      "hits": 0
+    }
+  ]
+}

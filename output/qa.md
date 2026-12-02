@@ -1,27 +1,27 @@
-# QA de la revisión ampliada
+# QA de la ampliación nacional
 
-Revisión: 02/12/2026. Estados basados en las ejecuciones y evidencias conservadas.
+Revisión: 02/12/2026. **7 incluidos, 458 excluidos y 1 pendiente; 466 candidatos.**
 
 | Área | Estado | Evidencia |
 | --- | --- | --- |
-| Compilación y generación | superada | npm.cmd run build; TypeScript y artefactos generados con 119 candidatos. |
-| Reglas, fórmulas y seguridad | superada | 20 pruebas, 20 superadas, 0 fallidas; evidence/test-results.txt. |
-| Navegador | superada | 7 grupos superados; Edge/Playwright. evidence/browser-results.json. |
-| Responsive y teclado | superada | Listado y ficha a 390/768/1440 px, foco, Escape, filtros, sin desbordamiento de página/diálogo. |
-| Nuevas fichas | superada | Reus e ICUB a 390/1440 px: baremo suma 100, fórmula visible y capturas revisadas. |
-| Error, datos externos y recuperación | superada | HTTP 503, JSON roto, esquema/URL prohibida, reintento y etiquetas HTML literales. |
-| Coherencia | superada | Web/JSON/CSV/Markdown: 119 IDs; 3 incluidos, 103 excluidos, 13 pendientes. CSV comprueba registros respetando comillas y saltos de línea internos. |
-| Documentos nuevos | superada | 19 PDFs descargados y con SHA-256; pdf-log.json y output/document-hashes.json. Incluye PCAP/PPT de Reus e ICUB y descartes documentales. |
-| Revisión visual PDF | superada | Reus PCAP presupuesto/fórmula/anormalidad y PPT pago; ICUB fórmula PCAP p. 21 contrastada como imagen. Textos y páginas en evidence/recheck/docs/pdf/. |
-| ZIP agregado | superada | 52 miembros ATOM, 24245 entradas/versiones; todos procesados. No son otras tantas licitaciones iniciales del día. |
-| Consulta PSCP | superada | 257/257 filas de la consulta recuperadas; no equivale a histórico íntegro ni a todas las versiones del territorio. |
-| RTVA | superada | Perfil y respuesta oficial de buscador confirman 25/11; pasa de pendiente a excluido. rtva-detail.json y rtva-search.json. |
-| Cobertura nacional | pendiente | PLACSP alojadas, menores íntegros, restantes consultas territoriales e históricos. Nuevos timeouts documentados, no tratados como cero coincidencias. |
-| Datos contractuales abiertos | pendiente | TED/cierre ICUB; zona/VEC/pago/escala Mobility; aplicación por componentes y denominador cero Reus; véanse fichas. |
-| OCR | pendiente | Los PDF revisados tenían texto extraíble. No se ejecutó OCR real; solo prueba simulada de derivación a revisión. |
+| Compilación y generación | superada | npm.cmd run build, código 0; artefactos generados desde el conjunto único. |
+| Reglas y seguridad | superada | 23 pruebas superadas y 0 fallidas. Incluye publicación no inicial confirmada sin inventar fecha y regresión de mezcla de publicaciones. |
+| Navegador | superada | 7 grupos; Edge/Playwright. 390/768/1440 px; seis fichas ampliadas a 390/1440, más Mobility en los tres tamaños. |
+| Filtros, errores y teclado | superada | Búsqueda, estados, cero resultados, JSON inválido, HTTP 503, URL prohibida, reintento, Escape, Tab y foco visible. |
+| Texto no confiable | superada | HTML mostrado literalmente en tarjetas y ficha. |
+| Coherencia | superada | 466 IDs en web/JSON/CSV/Markdown; CSV cuenta registros respetando comillas y saltos internos. |
+| Distribución limpia | superada | Servidor arranca desde copia de archivos versionables sin node_modules; assets y datos coinciden. Instalación, compilación y pruebas repetidas en la copia sin los originales documentales. |
+| Ventana estatal | superada | 29 páginas ATOM encadenadas hasta cruzar al 23/11. Miembros completos del ZIP parcial reutilizados con CRC. |
+| Menores | superada | 98 ATOM y 48603 entradas/versiones; archivo mensual procesado íntegramente. |
+| PDF nuevos | superada | PCAP/PPT de Burgos, Calvià y Santander; cuadro específico de Santander; especificaciones combinadas de Puerta de Hierro. Páginas críticas renderizadas e inspeccionadas. |
+| Fórmulas | superada | Calvià: 64 puntos con 40.000/50.000. Santander: 37,5 en escenario intermedio. Burgos literal: 200 donde el máximo es 100; contradicción conservada y señalada. |
+| Exhaustividad nacional | pendiente | La recepción íntegra de todas las plataformas y sus históricos no está certificada. Véase la matriz de 19 territorios; no se equipara consulta central a auditoría independiente territorial. |
+| Invox Galicia | pendiente | HTTP 500 del perfil, cuerpo vacío y error JavaScript; PPT no obtenido e importes del feed discrepantes. Se conserva como pendiente. |
+| Condiciones contractuales abiertas | pendiente | Zonas no declaradas, remisiones y discrepancias de fórmulas, importe con IVA y plazos, detalladas por ficha. |
+| OCR | pendiente | Los PDF revisados tenían texto extraíble. No se ejecutó OCR real. |
 
-Las capturas actuales se guardan en evidence/screenshots/. La revisión visual verificó legibilidad, columnas y desplazamiento horizontal móvil de las nuevas fichas. No equivale a auditoría WCAG integral.
+Se corrigió una contaminación de publicaciones al construir candidatos desde una plantilla y se añadió una prueba de regresión. Ninguna publicación de Mobility se conserva en candidatos de otros expedientes.
 
-Se corrigió la prueba del CSV para contar registros con campos multilínea. La ampliación introdujo una importación TypeScript que requería rewriteRelativeImportExtensions; se corrigió y compilación/pruebas pasan. Las verificaciones de navegador esperan ahora el resultado tras limpiar la búsqueda antes de cambiar filtros.
+El ZIP estatal completo agotó el límite de 15 minutos. No se declara descargado: el tramo necesario se recuperó posteriormente siguiendo la cadena ATOM oficial. El cribado provisional de archivos disponibles se sustituyó por los resultados de la cadena completada.
 
-Las descargas están acotadas por dominio, HTTPS, DNS público, tamaño y tiempo. Límites ampliados hasta 60 s/64 MiB tienen pruebas; no existe fijación DNS a TLS. No se usaron credenciales, no se enviaron ofertas y no se publicó el sitio. El audit de dependencias de la entrega inicial sigue en evidence/npm-audit.json; no se presenta como una auditoría de seguridad actualizada.
+Los originales y volcados con firmas/contactos permanecen fuera del repositorio. Se comparten resúmenes de pruebas, capturas, metadatos de descarga y hashes. Las imágenes de PDF usadas para revisión local no se publican. No se enviaron ofertas, no se usaron credenciales de las plataformas y no se alojó la web públicamente.

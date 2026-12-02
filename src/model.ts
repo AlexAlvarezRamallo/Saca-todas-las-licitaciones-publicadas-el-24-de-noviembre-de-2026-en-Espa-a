@@ -2,7 +2,7 @@ export type Status='incluido'|'excluido'|'pendiente';
 export type Evidence={field:string;document:string;locator:string;url:string;state:'verificado'|'pendiente'|'ausente'|'inaccesible';note?:string};
 export type Publication={kind:'licitacion'|'rectificacion'|'adjudicacion'|'formalizacion'|'evaluacion'|'desconocido';date:string|null;original:string;timezone:string|null;url:string};
 export type Criterion={name:string;points:number;calculation:string;type:'automatico'|'juicio';evidence:string};
-export type Candidate={id:string;expediente:string;authority:string;authorityId:string|null;title:string;status:Status;reason:string;source:string;officialUrl:string|null;discoveryUrl?:string;initialDate:string|null;budgetNet:number|null;budgetGross:number|null;estimatedValue:number|null;originalAmounts:Record<string,string>;scope:'si'|'no'|'pendiente';summary:string;duration:string;extensions:string;payment:string;deadline:{original:string;local:string|null;timezone:string|null;platform:string;url:string|null};publications:Publication[];lots:{id:string;title:string;budgetNet:number|null;relevant:boolean|null}[];criteria:Criterion[];priceFormula:string;variables:string;formulaCaveat:string;abnormality:string[];documents:{name:string;url:string|null;state:string}[];evidence:Evidence[];discrepancies:string[];pending:string[];version:string};
+export type Candidate={publicationReview?:'no-inicial-confirmado';id:string;expediente:string;authority:string;authorityId:string|null;title:string;status:Status;reason:string;source:string;officialUrl:string|null;discoveryUrl?:string;initialDate:string|null;budgetNet:number|null;budgetGross:number|null;estimatedValue:number|null;originalAmounts:Record<string,string>;scope:'si'|'no'|'pendiente';summary:string;duration:string;extensions:string;payment:string;deadline:{original:string;local:string|null;timezone:string|null;platform:string;url:string|null};publications:Publication[];lots:{id:string;title:string;budgetNet:number|null;relevant:boolean|null}[];criteria:Criterion[];priceFormula:string;variables:string;formulaCaveat:string;abnormality:string[];documents:{name:string;url:string|null;state:string}[];evidence:Evidence[];discrepancies:string[];pending:string[];version:string};
 export type Source={id:string;name:string;territory:string;url:string;status:'limitada'|'completa'|'no consultada';access:string;aggregation:string;limitations:string};
 export type Search={id:string;source:string;query:string;pass:1|2;date:string;pages:number[];paginationComplete:boolean;candidateIds:string[];errors:string[];channel:string};
 export type Dataset={targetDate:string;checkedAt:string;coverage:'incompleta'|'completa';methodology:string[];sources:Source[];searches:Search[];candidates:Candidate[];limitations:string[]};
@@ -10,6 +10,7 @@ export function validDate(s:string):boolean{return /^\d{4}-\d{2}-\d{2}$/.test(s)
 export function safeUrl(s:string):string{const u=new URL(s);if(u.protocol!=='https:'||u.username||u.password)throw Error('URL HTTPS requerida');return u.href;}
 export function amount(n:unknown):n is number{return typeof n==='number'&&Number.isFinite(n)&&n>=0&&Number.isSafeInteger(Math.round(n*100))&&Math.abs(n*100-Math.round(n*100))<1e-5;}
 export function classify(c:Candidate,target='2026-11-24'):Status{
+ if(c.publicationReview==='no-inicial-confirmado')return 'excluido';
  if(c.initialDate!==null&&c.initialDate!==target)return 'excluido';
  if(c.budgetNet!==null&&c.budgetNet>=70000)return 'excluido';
  if(c.scope==='no')return 'excluido';
@@ -29,6 +30,7 @@ export function counts(rows:Candidate[]):Record<Status,number>{return {incluido:
 export function validate(data:Dataset):void{
  if(!validDate(data.targetDate)||!validDate(data.checkedAt.slice(0,10))||!['incompleta','completa'].includes(data.coverage)||!Array.isArray(data.candidates)||!Array.isArray(data.sources)||!Array.isArray(data.searches))throw Error('Esquema de conjunto inválido');
  const ids=new Set<string>();for(const c of data.candidates){if(!c.id||ids.has(c.id)||!c.expediente||!c.authority||!c.title||!['incluido','excluido','pendiente'].includes(c.status)||!['si','no','pendiente'].includes(c.scope))throw Error('Identidad/estado inválido');ids.add(c.id);
+ if(c.publicationReview!==undefined&&(c.publicationReview!=='no-inicial-confirmado'||!c.evidence.some(e=>e.field==='noticeEligibility'&&e.state==='verificado')))throw Error('Revisión de publicación sin evidencia');
  for(const key of ['budgetNet','budgetGross','estimatedValue'] as const)if(c[key]!==null&&!amount(c[key]))throw Error('Importe inválido');
  if(c.initialDate!==null&&!validDate(c.initialDate))throw Error('Fecha inválida');
  if(c.officialUrl)safeUrl(c.officialUrl);if(c.discoveryUrl)safeUrl(c.discoveryUrl);if(c.deadline.url)safeUrl(c.deadline.url);

@@ -1,0 +1,10 @@
+import{readFile,writeFile}from'node:fs/promises';const p='src/review-data.ts',s=await readFile(p,'utf8'),d=JSON.parse(s.slice(s.indexOf('=')+1).trim().slice(0,-1));const rows=[
+ ['601.2026.149','recheck-ag-14','Formalización publicada el 24/11 de contrato formalizado el 20/11; negociado sin publicidad. No es convocatoria inicial.','formalizacion'],
+ ['SA-2027-95','recheck-ag-15','Publicación de adjudicación directa no menor, sin anuncio inicial de licitación en el perfil consultado.','adjudicacion'],
+ ['SA-2027-104','recheck-ag-17','Publicación de adjudicación directa no menor, sin anuncio inicial de licitación en el perfil consultado.','adjudicacion'],
+ ['MNAC-2026-210','recheck-ag-78','Formalización publicada el 24/11 de contrato formalizado el 23/11; negociado sin publicidad. No es convocatoria inicial.','formalizacion'],
+ ['A/SER-035830/2026','recheck-ag-95','El perfil oficial clasifica la publicación del 24/11 como «Contratos adjudicados por procedimientos sin publicidad»; no es convocatoria inicial.','adjudicacion'],
+ ['26_11_L1_34','recheck-ag-82','Contrato basado en acuerdo marco, formalizado el 20/10/2026. La publicación del 24/11 es posterior a la formalización y no es una convocatoria inicial.','adjudicacion']
+];
+for(const[exp,,reason,kind]of rows){const c=d.candidates.find(c=>c.expediente===exp);if(!c)throw Error(exp);const raw=JSON.parse(await readFile('evidence/national/pending/'+c.id+'.json','utf8'));c.publicationReview='no-inicial-confirmado';c.status='excluido';c.reason=reason;c.evidence.push({field:'noticeEligibility',document:'Perfil oficial consultado en navegador',locator:'Tipo de publicación, procedimiento e histórico; evidence/national/pending/'+c.id+'.json',url:raw.url,state:'verificado',note:reason});c.publications=c.publications.map(v=>v.date==='2026-11-24'?{...v,kind}:v);c.pending=c.pending.filter(v=>!/inicial|alcance|PCAP y PPT/.test(v));}
+await writeFile(p,"import type{Dataset}from'./model.js';\nexport const review:Dataset="+JSON.stringify(d,null,2)+';\n');console.log(d.candidates.reduce((n,c)=>(n[c.status]=(n[c.status]??0)+1,n),{}));
